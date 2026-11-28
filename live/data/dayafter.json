@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-28 13:52",
+ "generated_at": "2026-11-28 21:57",
  "partial": false,
  "stats": {
-  "matches_day": 97,
-  "candidates": 71,
-  "evaluated": 71,
+  "matches_day": 98,
+  "candidates": 72,
+  "evaluated": 72,
   "qualified": 16,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -16,8 +16,8 @@
    "subisce": 2,
    "mai00": 0
   },
-  "requests": 336,
-  "seconds": 70
+  "requests": 347,
+  "seconds": 81
  },
  "skipped_leagues": {},
  "rules": {
@@ -332,12 +332,12 @@
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.94 (casa 1.52 + ospite 1.42) ≥ 2.7"
+    "xg": "xG atteso prematch 2.90 (casa 1.48 + ospite 1.42) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 2.94,
-     "exp_home": 1.52,
+     "total": 2.9,
+     "exp_home": 1.48,
      "exp_away": 1.42,
      "method": "casa/trasferta",
      "season": "2026/2027"
