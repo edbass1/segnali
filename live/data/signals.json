@@ -10891,5 +10891,75 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "5105060-xg",
+  "type": "xg",
+  "time": "2026-11-29 18:17",
+  "ts": 1795972655,
+  "league": "Eliteserien",
+  "country": "NOR",
+  "leagueId": 59,
+  "home": "Brann",
+  "away": "Kristiansund",
+  "matchId": 5105060,
+  "reason": "xG atteso prematch 3.53 (casa 2.11 + ospite 1.42) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    "0.27",
+    "0.29"
+   ],
+   "poss": [
+    78,
+    22
+   ],
+   "shots": [
+    7,
+    4
+   ],
+   "sot": [
+    3,
+    1
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": [
+    17,
+    6
+   ],
+   "corners": [
+    5,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.fotmob.com/match/5105060",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.527,
+   "exp_home": 2.107,
+   "exp_away": 1.42,
+   "h_for": 1.967,
+   "h_ag": 1.592,
+   "a_for": 1.248,
+   "a_ag": 2.246,
+   "method": "casa/trasferta",
+   "season": "2026"
+  },
+  "telegram": true
  }
 ]
