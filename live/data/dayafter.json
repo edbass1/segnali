@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-11-29 02:58",
+ "generated_at": "2026-11-29 10:53",
  "partial": false,
  "stats": {
   "matches_day": 137,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 452,
-  "seconds": 86
+  "seconds": 104
  },
  "skipped_leagues": {},
  "rules": {
@@ -338,48 +338,6 @@
    }
   },
   {
-   "matchId": 5837295,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Cambridge United",
-   "away": "Leicester City",
-   "url": "https://www.fotmob.com/match/5837295",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.85 (casa 1.26 + ospite 1.59) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.85,
-     "exp_home": 1.26,
-     "exp_away": 1.59,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 14,
-     "conceded": 15,
-     "no00": 16
-    },
-    "away": {
-     "n": 16,
-     "scored": 14,
-     "conceded": 10,
-     "no00": 15
-    }
-   }
-  },
-  {
    "matchId": 5837296,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-01T19:45:00.000Z",
@@ -418,6 +376,48 @@
      "scored": 9,
      "conceded": 9,
      "no00": 12
+    }
+   }
+  },
+  {
+   "matchId": 5837295,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "league": "League One",
+   "country": "ENG",
+   "leagueId": 108,
+   "home": "Cambridge United",
+   "away": "Leicester City",
+   "url": "https://www.fotmob.com/match/5837295",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.85 (casa 1.26 + ospite 1.59) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.85,
+     "exp_home": 1.26,
+     "exp_away": 1.59,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 16,
+     "scored": 14,
+     "conceded": 15,
+     "no00": 16
+    },
+    "away": {
+     "n": 16,
+     "scored": 14,
+     "conceded": 10,
+     "no00": 15
     }
    }
   },
@@ -464,48 +464,6 @@
    }
   },
   {
-   "matchId": 5837301,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Plymouth Argyle",
-   "away": "Bromley",
-   "url": "https://www.fotmob.com/match/5837301",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.10 (casa 1.89 + ospite 1.21) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.1,
-     "exp_home": 1.89,
-     "exp_away": 1.21,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 10,
-     "conceded": 13,
-     "no00": 16
-    },
-    "away": {
-     "n": 16,
-     "scored": 11,
-     "conceded": 14,
-     "no00": 16
-    }
-   }
-  },
-  {
    "matchId": 5837300,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-01T19:45:00.000Z",
@@ -544,6 +502,48 @@
      "scored": 11,
      "conceded": 12,
      "no00": 14
+    }
+   }
+  },
+  {
+   "matchId": 5837301,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "league": "League One",
+   "country": "ENG",
+   "leagueId": 108,
+   "home": "Plymouth Argyle",
+   "away": "Bromley",
+   "url": "https://www.fotmob.com/match/5837301",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.10 (casa 1.89 + ospite 1.21) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.1,
+     "exp_home": 1.89,
+     "exp_away": 1.21,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 17,
+     "scored": 10,
+     "conceded": 13,
+     "no00": 16
+    },
+    "away": {
+     "n": 16,
+     "scored": 11,
+     "conceded": 14,
+     "no00": 16
     }
    }
   },
@@ -674,48 +674,6 @@
    }
   },
   {
-   "matchId": 5838069,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Grimsby Town",
-   "away": "Colchester United",
-   "url": "https://www.fotmob.com/match/5838069",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.17 (casa 2.24 + ospite 0.94) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.17,
-     "exp_home": 2.24,
-     "exp_away": 0.94,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 12,
-     "no00": 15
-    },
-    "away": {
-     "n": 16,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 15
-    }
-   }
-  },
-  {
    "matchId": 5838071,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-01T19:45:00.000Z",
@@ -754,6 +712,48 @@
      "scored": 15,
      "conceded": 12,
      "no00": 16
+    }
+   }
+  },
+  {
+   "matchId": 5838069,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-01T19:45:00.000Z",
+   "league": "League Two",
+   "country": "ENG",
+   "leagueId": 109,
+   "home": "Grimsby Town",
+   "away": "Colchester United",
+   "url": "https://www.fotmob.com/match/5838069",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.17 (casa 2.24 + ospite 0.94) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.17,
+     "exp_home": 2.24,
+     "exp_away": 0.94,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 17,
+     "scored": 13,
+     "conceded": 12,
+     "no00": 15
+    },
+    "away": {
+     "n": 16,
+     "scored": 12,
+     "conceded": 13,
+     "no00": 15
     }
    }
   },
