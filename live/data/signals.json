@@ -10874,8 +10874,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "2-0",
   "url": "https://www.fotmob.com/match/5804308",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -10890,7 +10890,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-11-29 18:25"
  },
  {
   "id": "5105060-xg",
