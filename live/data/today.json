@@ -1,23 +1,23 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29 10:50",
+ "generated_at": "2026-11-29 19:33",
  "partial": true,
  "stats": {
-  "matches_day": 362,
-  "candidates": 312,
-  "evaluated": 261,
-  "qualified": 71,
+  "matches_day": 360,
+  "candidates": 303,
+  "evaluated": 238,
+  "qualified": 64,
   "errors": 0,
-  "not_evaluated_budget": 47,
+  "not_evaluated_budget": 61,
   "by_type": {
-   "storico": 8,
-   "xg": 57,
-   "segna": 9,
+   "storico": 7,
+   "xg": 53,
+   "segna": 6,
    "subisce": 9,
    "mai00": 1
   },
-  "requests": 2049,
-  "seconds": 431
+  "requests": 1911,
+  "seconds": 434
  },
  "skipped_leagues": {
   "USA USL Super League": "femminile"
@@ -433,8 +433,8 @@
    "home": "FC Orenburg",
    "away": "Rodina",
    "url": "https://www.fotmob.com/match/5847245",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -475,8 +475,8 @@
    "home": "ADO Den Haag",
    "away": "FC Utrecht",
    "url": "https://www.fotmob.com/match/5781821",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-4",
    "types": [
     "xg",
     "subisce"
@@ -529,8 +529,8 @@
    "home": "Udinese",
    "away": "Fiorentina",
    "url": "https://www.fotmob.com/match/5749768",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg",
     "subisce"
@@ -583,8 +583,8 @@
    "home": "Ayutthaya United FC",
    "away": "Rayong FC",
    "url": "https://www.fotmob.com/match/1000017796",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "storico"
    ],
@@ -627,8 +627,8 @@
    "home": "Swansea City",
    "away": "Cardiff City",
    "url": "https://www.fotmob.com/match/5836966",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -669,8 +669,8 @@
    "home": "Everton",
    "away": "Liverpool",
    "url": "https://www.fotmob.com/match/5795528",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -711,8 +711,8 @@
    "home": "Eintracht Braunschweig",
    "away": "Wolfsburg",
    "url": "https://www.fotmob.com/match/5881736",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -753,8 +753,8 @@
    "home": "Magdeburg",
    "away": "Energie Cottbus",
    "url": "https://www.fotmob.com/match/5881741",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -795,8 +795,8 @@
    "home": "St.Truiden",
    "away": "Genk",
    "url": "https://www.fotmob.com/match/5811825",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-3",
    "types": [
     "xg"
    ],
@@ -837,8 +837,8 @@
    "home": "Valencia",
    "away": "Osasuna",
    "url": "https://www.fotmob.com/match/5868150",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -879,8 +879,8 @@
    "home": "Granada",
    "away": "AD Ceuta FC",
    "url": "https://www.fotmob.com/match/5868563",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "subisce"
    ],
@@ -915,54 +915,6 @@
    }
   },
   {
-   "matchId": 5911978,
-   "kickoff": "14:00",
-   "kickoff_utc": "2026-11-29T13:00:00.000Z",
-   "league": "Regionalliga North",
-   "country": "GER",
-   "leagueId": 512,
-   "home": "1. FC Phönix Lübeck",
-   "away": "Kickers Emden",
-   "url": "https://www.fotmob.com/match/5911978",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: 90 partite di campionato consecutive senza 0-0 (ultimo 0-0: 12/05/2023 vs SV Atlas Delmenhorst); Casa: 3 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 90,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "12/05/2023",
-      "opp": "SV Atlas Delmenhorst",
-      "home": true
-     },
-     "other_zz": 3,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 18,
-     "scored": 16,
-     "conceded": 11,
-     "no00": 17
-    },
-    "away": {
-     "n": 19,
-     "scored": 18,
-     "conceded": 17,
-     "no00": 19
-    }
-   }
-  },
-  {
    "matchId": 5804305,
    "kickoff": "14:00",
    "kickoff_utc": "2026-11-29T13:00:00.000Z",
@@ -972,8 +924,8 @@
    "home": "Luzern",
    "away": "Lugano",
    "url": "https://www.fotmob.com/match/5804305",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -1014,8 +966,8 @@
    "home": "Lyngby",
    "away": "Viborg",
    "url": "https://www.fotmob.com/match/5739558",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-4",
    "types": [
     "xg"
    ],
@@ -1056,8 +1008,8 @@
    "home": "Randers FC",
    "away": "AC Horsens",
    "url": "https://www.fotmob.com/match/5739557",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1098,8 +1050,8 @@
    "home": "Eyüpspor",
    "away": "Başakşehir",
    "url": "https://www.fotmob.com/match/5904813",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-5",
    "types": [
     "xg",
     "subisce"
@@ -1152,8 +1104,8 @@
    "home": "Ried",
    "away": "Hartberg",
    "url": "https://www.fotmob.com/match/5846032",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -1194,8 +1146,8 @@
    "home": "Sturm Graz",
    "away": "WSG Tirol",
    "url": "https://www.fotmob.com/match/5846034",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -1236,8 +1188,8 @@
    "home": "Fredrikstad",
    "away": "Aalesund",
    "url": "https://www.fotmob.com/match/5105061",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-3",
    "types": [
     "xg"
    ],
@@ -1278,8 +1230,8 @@
    "home": "Stabæk",
    "away": "Odds Ballklubb",
    "url": "https://www.fotmob.com/match/6736172",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "storico"
    ],
@@ -1326,8 +1278,8 @@
    "home": "Feyenoord",
    "away": "Ajax",
    "url": "https://www.fotmob.com/match/5781817",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg",
     "segna"
@@ -1380,8 +1332,8 @@
    "home": "Fortuna Sittard",
    "away": "SC Heerenveen",
    "url": "https://www.fotmob.com/match/5781814",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -1422,8 +1374,8 @@
    "home": "ŁKS Łódź",
    "away": "Lechia Gdańsk",
    "url": "https://www.fotmob.com/match/5862001",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "storico"
    ],
@@ -1470,8 +1422,8 @@
    "home": "Marumo Gallants",
    "away": "Richards Bay",
    "url": "https://www.fotmob.com/match/5955131",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "subisce"
    ],
@@ -1515,8 +1467,8 @@
    "home": "Lech Poznań",
    "away": "Pogoń Szczecin",
    "url": "https://www.fotmob.com/match/5804052",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-3",
    "types": [
     "xg"
    ],
@@ -1557,8 +1509,8 @@
    "home": "Degerfors",
    "away": "Örgryte",
    "url": "https://www.fotmob.com/match/5107673",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1599,8 +1551,8 @@
    "home": "Djurgården",
    "away": "Häcken",
    "url": "https://www.fotmob.com/match/5107669",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1632,48 +1584,6 @@
    }
   },
   {
-   "matchId": 5107676,
-   "kickoff": "15:00",
-   "kickoff_utc": "2026-11-29T14:00:00.000Z",
-   "league": "Allsvenskan",
-   "country": "SWE",
-   "leagueId": 67,
-   "home": "Halmstads BK",
-   "away": "Mjällby",
-   "url": "https://www.fotmob.com/match/5107676",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.10 (casa 1.51 + ospite 1.59) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.1,
-     "exp_home": 1.51,
-     "exp_away": 1.59,
-     "method": "casa/trasferta",
-     "season": "2026"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 29,
-     "scored": 16,
-     "conceded": 26,
-     "no00": 29
-    },
-    "away": {
-     "n": 29,
-     "scored": 16,
-     "conceded": 23,
-     "no00": 25
-    }
-   }
-  },
-  {
    "matchId": 5107672,
    "kickoff": "15:00",
    "kickoff_utc": "2026-11-29T14:00:00.000Z",
@@ -1683,8 +1593,8 @@
    "home": "Elfsborg",
    "away": "GAIS",
    "url": "https://www.fotmob.com/match/5107672",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1716,6 +1626,48 @@
    }
   },
   {
+   "matchId": 5107676,
+   "kickoff": "15:00",
+   "kickoff_utc": "2026-11-29T14:00:00.000Z",
+   "league": "Allsvenskan",
+   "country": "SWE",
+   "leagueId": 67,
+   "home": "Halmstads BK",
+   "away": "Mjällby",
+   "url": "https://www.fotmob.com/match/5107676",
+   "finished": true,
+   "score": "2-1",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.10 (casa 1.51 + ospite 1.59) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.1,
+     "exp_home": 1.51,
+     "exp_away": 1.59,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 29,
+     "scored": 16,
+     "conceded": 26,
+     "no00": 29
+    },
+    "away": {
+     "n": 29,
+     "scored": 16,
+     "conceded": 23,
+     "no00": 25
+    }
+   }
+  },
+  {
    "matchId": 5107670,
    "kickoff": "15:00",
    "kickoff_utc": "2026-11-29T14:00:00.000Z",
@@ -1725,8 +1677,8 @@
    "home": "IFK Göteborg",
    "away": "Sirius",
    "url": "https://www.fotmob.com/match/5107670",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "storico",
     "xg"
@@ -1782,8 +1734,8 @@
    "home": "Malmö FF",
    "away": "Brommapojkarna",
    "url": "https://www.fotmob.com/match/5107671",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1824,8 +1776,8 @@
    "home": "Västerås SK",
    "away": "Hammarby",
    "url": "https://www.fotmob.com/match/5107674",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico",
     "xg"
@@ -1881,19 +1833,19 @@
    "home": "East Bengal FC",
    "away": "Mohun Bagan SG",
    "url": "https://www.fotmob.com/match/6362026",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.46 (casa 1.85 + ospite 1.61) ≥ 2.7"
+    "xg": "xG atteso prematch 3.25 (casa 1.71 + ospite 1.55) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.46,
-     "exp_home": 1.85,
-     "exp_away": 1.61,
+     "total": 3.25,
+     "exp_home": 1.71,
+     "exp_away": 1.55,
      "method": "media generale",
      "season": "2026/2027"
     }
@@ -1923,8 +1875,8 @@
    "home": "Auxerre",
    "away": "Marseille",
    "url": "https://www.fotmob.com/match/5803001",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1965,8 +1917,8 @@
    "home": "Sassuolo",
    "away": "Napoli",
    "url": "https://www.fotmob.com/match/5749766",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg",
     "subisce"
@@ -2010,48 +1962,6 @@
    }
   },
   {
-   "matchId": 5795527,
-   "kickoff": "15:05",
-   "kickoff_utc": "2026-11-29T14:05:00.000Z",
-   "league": "Premier League",
-   "country": "ENG",
-   "leagueId": 47,
-   "home": "Crystal Palace",
-   "away": "Hull City",
-   "url": "https://www.fotmob.com/match/5795527",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.92 (casa 1.42 + ospite 1.50) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.92,
-     "exp_home": 1.42,
-     "exp_away": 1.5,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 11,
-     "scored": 6,
-     "conceded": 10,
-     "no00": 10
-    },
-    "away": {
-     "n": 11,
-     "scored": 8,
-     "conceded": 7,
-     "no00": 10
-    }
-   }
-  },
-  {
    "matchId": 5795526,
    "kickoff": "15:05",
    "kickoff_utc": "2026-11-29T14:05:00.000Z",
@@ -2061,8 +1971,8 @@
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
    "url": "https://www.fotmob.com/match/5795526",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -2094,6 +2004,48 @@
    }
   },
   {
+   "matchId": 5795527,
+   "kickoff": "15:05",
+   "kickoff_utc": "2026-11-29T14:05:00.000Z",
+   "league": "Premier League",
+   "country": "ENG",
+   "leagueId": 47,
+   "home": "Crystal Palace",
+   "away": "Hull City",
+   "url": "https://www.fotmob.com/match/5795527",
+   "finished": true,
+   "score": "2-3",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.92 (casa 1.42 + ospite 1.50) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.92,
+     "exp_home": 1.42,
+     "exp_away": 1.5,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 11,
+     "scored": 6,
+     "conceded": 10,
+     "no00": 10
+    },
+    "away": {
+     "n": 11,
+     "scored": 8,
+     "conceded": 7,
+     "no00": 10
+    }
+   }
+  },
+  {
    "matchId": 5795529,
    "kickoff": "15:05",
    "kickoff_utc": "2026-11-29T14:05:00.000Z",
@@ -2103,8 +2055,8 @@
    "home": "Fulham",
    "away": "AFC Bournemouth",
    "url": "https://www.fotmob.com/match/5795529",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -2145,8 +2097,8 @@
    "home": "Freiburg",
    "away": "RB Leipzig",
    "url": "https://www.fotmob.com/match/5881235",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg",
     "segna"
@@ -2199,8 +2151,8 @@
    "home": "Krylya Sovetov Samara",
    "away": "Dynamo Moscow",
    "url": "https://www.fotmob.com/match/5847243",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -2241,8 +2193,8 @@
    "home": "Royal Antwerp",
    "away": "Anderlecht",
    "url": "https://www.fotmob.com/match/5811818",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -2283,8 +2235,8 @@
    "home": "Virton",
    "away": "FCV Dender EH",
    "url": "https://www.fotmob.com/match/1000015519",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -2325,8 +2277,8 @@
    "home": "Inter Lagos",
    "away": "Bendel Insurance",
    "url": "https://www.fotmob.com/match/6103192",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "subisce"
    ],
@@ -2361,51 +2313,6 @@
    }
   },
   {
-   "matchId": 5974758,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-11-29T15:00:00.000Z",
-   "league": "National Division",
-   "country": "LUX",
-   "leagueId": 229,
-   "home": "Atert Bissen",
-   "away": "FC Differdange 03",
-   "url": "https://www.fotmob.com/match/5974758",
-   "finished": false,
-   "score": null,
-   "types": [
-    "segna"
-   ],
-   "reasons": {
-    "segna": "Ospite ha segnato almeno 1 gol in 13/13 partite di campionato 2026/27; Casa in 12/13 (92%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "segna": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 13,
-     "strong_n": 13,
-     "strong_pct": 100,
-     "other_k": 12,
-     "other_n": 13,
-     "other_pct": 92
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 13,
-     "scored": 12,
-     "conceded": 9,
-     "no00": 13
-    },
-    "away": {
-     "n": 13,
-     "scored": 13,
-     "conceded": 6,
-     "no00": 13
-    }
-   }
-  },
-  {
    "matchId": 5974763,
    "kickoff": "16:00",
    "kickoff_utc": "2026-11-29T15:00:00.000Z",
@@ -2415,8 +2322,8 @@
    "home": "Una Strassen",
    "away": "Swift Hesperange",
    "url": "https://www.fotmob.com/match/5974763",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "subisce",
     "mai00"
@@ -2472,8 +2379,8 @@
    "home": "Heart of Midlothian",
    "away": "Celtic",
    "url": "https://www.fotmob.com/match/5793984",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "xg",
     "segna"
@@ -2526,8 +2433,8 @@
    "home": "FC København",
    "away": "FC Midtjylland",
    "url": "https://www.fotmob.com/match/5739556",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "segna"
    ],
@@ -2571,8 +2478,8 @@
    "home": "Deportivo A Coruña",
    "away": "Barcelona",
    "url": "https://www.fotmob.com/match/5868143",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-5",
    "types": [
     "storico",
     "xg"
@@ -2628,8 +2535,8 @@
    "home": "Mallorca",
    "away": "Castellón",
    "url": "https://www.fotmob.com/match/5868566",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -2670,8 +2577,8 @@
    "home": "Sion",
    "away": "Young Boys",
    "url": "https://www.fotmob.com/match/5804307",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg",
     "segna"
@@ -2724,8 +2631,8 @@
    "home": "Thun",
    "away": "St. Gallen",
    "url": "https://www.fotmob.com/match/5804308",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -2766,8 +2673,8 @@
    "home": "PEC Zwolle",
    "away": "AZ Alkmaar",
    "url": "https://www.fotmob.com/match/5781813",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -2808,8 +2715,8 @@
    "home": "Keçiörengücü",
    "away": "Kayserispor",
    "url": "https://www.fotmob.com/match/5908714",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "segna"
    ],
@@ -2853,8 +2760,8 @@
    "home": "Salzburg",
    "away": "LASK",
    "url": "https://www.fotmob.com/match/5846033",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -2886,48 +2793,6 @@
    }
   },
   {
-   "matchId": 5105060,
-   "kickoff": "17:00",
-   "kickoff_utc": "2026-11-29T16:00:00.000Z",
-   "league": "Eliteserien",
-   "country": "NOR",
-   "leagueId": 59,
-   "home": "Brann",
-   "away": "Kristiansund",
-   "url": "https://www.fotmob.com/match/5105060",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.53 (casa 2.11 + ospite 1.42) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.53,
-     "exp_home": 2.11,
-     "exp_away": 1.42,
-     "method": "casa/trasferta",
-     "season": "2026"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 27,
-     "scored": 23,
-     "conceded": 24,
-     "no00": 26
-    },
-    "away": {
-     "n": 27,
-     "scored": 20,
-     "conceded": 23,
-     "no00": 26
-    }
-   }
-  },
-  {
    "matchId": 5105062,
    "kickoff": "17:00",
    "kickoff_utc": "2026-11-29T16:00:00.000Z",
@@ -2937,8 +2802,8 @@
    "home": "Sandefjord",
    "away": "Tromsø",
    "url": "https://www.fotmob.com/match/5105062",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -2970,6 +2835,48 @@
    }
   },
   {
+   "matchId": 5105060,
+   "kickoff": "17:00",
+   "kickoff_utc": "2026-11-29T16:00:00.000Z",
+   "league": "Eliteserien",
+   "country": "NOR",
+   "leagueId": 59,
+   "home": "Brann",
+   "away": "Kristiansund",
+   "url": "https://www.fotmob.com/match/5105060",
+   "finished": true,
+   "score": "2-0",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.53 (casa 2.11 + ospite 1.42) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.53,
+     "exp_home": 2.11,
+     "exp_away": 1.42,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 27,
+     "scored": 23,
+     "conceded": 24,
+     "no00": 26
+    },
+    "away": {
+     "n": 27,
+     "scored": 20,
+     "conceded": 23,
+     "no00": 26
+    }
+   }
+  },
+  {
    "matchId": 5105063,
    "kickoff": "17:00",
    "kickoff_utc": "2026-11-29T16:00:00.000Z",
@@ -2979,8 +2886,8 @@
    "home": "Start",
    "away": "Sarpsborg 08",
    "url": "https://www.fotmob.com/match/5105063",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -3008,231 +2915,6 @@
      "scored": 19,
      "conceded": 22,
      "no00": 25
-    }
-   }
-  },
-  {
-   "matchId": 5909219,
-   "kickoff": "17:00",
-   "kickoff_utc": "2026-11-29T16:00:00.000Z",
-   "league": "Premier League",
-   "country": "UKR",
-   "leagueId": 441,
-   "home": "Karpaty",
-   "away": "Polissya Zhytomyr",
-   "url": "https://www.fotmob.com/match/5909219",
-   "finished": false,
-   "score": null,
-   "types": [
-    "segna"
-   ],
-   "reasons": {
-    "segna": "Ospite ha segnato almeno 1 gol in 12/12 partite di campionato 2026/27; Casa in 10/12 (83%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "segna": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 12,
-     "strong_n": 12,
-     "strong_pct": 100,
-     "other_k": 10,
-     "other_n": 12,
-     "other_pct": 83
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 12,
-     "scored": 10,
-     "conceded": 6,
-     "no00": 11
-    },
-    "away": {
-     "n": 12,
-     "scored": 12,
-     "conceded": 7,
-     "no00": 12
-    }
-   }
-  },
-  {
-   "matchId": 5904818,
-   "kickoff": "17:00",
-   "kickoff_utc": "2026-11-29T16:00:00.000Z",
-   "league": "Süper Lig",
-   "country": "TUR",
-   "leagueId": 71,
-   "home": "Fenerbahçe",
-   "away": "Erzurumspor FK",
-   "url": "https://www.fotmob.com/match/5904818",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.37 (casa 2.24 + ospite 1.13) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.37,
-     "exp_home": 2.24,
-     "exp_away": 1.13,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 12,
-     "scored": 11,
-     "conceded": 6,
-     "no00": 11
-    },
-    "away": {
-     "n": 12,
-     "scored": 7,
-     "conceded": 8,
-     "no00": 11
-    }
-   }
-  },
-  {
-   "matchId": 5803008,
-   "kickoff": "17:15",
-   "kickoff_utc": "2026-11-29T16:15:00.000Z",
-   "league": "Ligue 1",
-   "country": "FRA",
-   "leagueId": 53,
-   "home": "Toulouse",
-   "away": "Rennes",
-   "url": "https://www.fotmob.com/match/5803008",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.90 (casa 2.35 + ospite 1.55) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.9,
-     "exp_home": 2.35,
-     "exp_away": 1.55,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 11,
-     "scored": 7,
-     "conceded": 9,
-     "no00": 10
-    },
-    "away": {
-     "n": 11,
-     "scored": 10,
-     "conceded": 9,
-     "no00": 11
-    }
-   }
-  },
-  {
-   "matchId": 5881237,
-   "kickoff": "17:30",
-   "kickoff_utc": "2026-11-29T16:30:00.000Z",
-   "league": "Bundesliga",
-   "country": "GER",
-   "leagueId": 54,
-   "home": "Hoffenheim",
-   "away": "Augsburg",
-   "url": "https://www.fotmob.com/match/5881237",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg",
-    "segna"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 4.38 (casa 2.49 + ospite 1.89) ≥ 2.7",
-    "segna": "Ospite ha segnato almeno 1 gol in 10/10 partite di campionato 2026/27; Casa in 8/10 (80%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "xg": {
-     "total": 4.38,
-     "exp_home": 2.49,
-     "exp_away": 1.89,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    },
-    "segna": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 10,
-     "strong_n": 10,
-     "strong_pct": 100,
-     "other_k": 8,
-     "other_n": 10,
-     "other_pct": 80
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 10,
-     "scored": 8,
-     "conceded": 9,
-     "no00": 10
-    },
-    "away": {
-     "n": 10,
-     "scored": 10,
-     "conceded": 9,
-     "no00": 10
-    }
-   }
-  },
-  {
-   "matchId": 5804053,
-   "kickoff": "17:30",
-   "kickoff_utc": "2026-11-29T16:30:00.000Z",
-   "league": "Ekstraklasa",
-   "country": "POL",
-   "leagueId": 196,
-   "home": "Legia Warszawa",
-   "away": "Wieczysta Kraków",
-   "url": "https://www.fotmob.com/match/5804053",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.31 (casa 1.74 + ospite 1.56) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.31,
-     "exp_home": 1.74,
-     "exp_away": 1.56,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 15,
-     "scored": 14,
-     "conceded": 10,
-     "no00": 14
-    },
-    "away": {
-     "n": 15,
-     "scored": 12,
-     "conceded": 14,
-     "no00": 15
     }
    }
   }
