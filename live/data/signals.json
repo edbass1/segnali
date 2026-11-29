@@ -10750,5 +10750,75 @@
   },
   "telegram": true,
   "resolved": "2026-11-28 03:53"
+ },
+ {
+  "id": "5868566-xg",
+  "type": "xg",
+  "time": "2026-11-29 17:43",
+  "ts": 1795970604,
+  "league": "LaLiga2",
+  "country": "ESP",
+  "leagueId": 140,
+  "home": "Mallorca",
+  "away": "Castellón",
+  "matchId": 5868566,
+  "reason": "xG atteso prematch 2.78 (casa 1.39 + ospite 1.38) ≥ 2.7",
+  "minute": 68,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 68,
+   "phase": "68",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    "0.16",
+    "0.47"
+   ],
+   "poss": [
+    27,
+    73
+   ],
+   "shots": [
+    5,
+    9
+   ],
+   "sot": [
+    0,
+    3
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": [
+    3,
+    10
+   ],
+   "corners": [
+    2,
+    2
+   ],
+   "red": [
+    1,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.fotmob.com/match/5868566",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.775,
+   "exp_home": 1.392,
+   "exp_away": 1.383,
+   "h_for": 1.843,
+   "h_ag": 1.06,
+   "a_for": 1.706,
+   "a_ag": 0.941,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
