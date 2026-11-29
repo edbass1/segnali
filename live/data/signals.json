@@ -10820,5 +10820,75 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "5804308-xg",
+  "type": "xg",
+  "time": "2026-11-29 17:48",
+  "ts": 1795970908,
+  "league": "Super League",
+  "country": "SUI",
+  "leagueId": 69,
+  "home": "Thun",
+  "away": "St. Gallen",
+  "matchId": 5804308,
+  "reason": "xG atteso prematch 3.41 (casa 1.53 + ospite 1.89) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    "0.83",
+    "0.79"
+   ],
+   "poss": [
+    57,
+    43
+   ],
+   "shots": [
+    9,
+    10
+   ],
+   "sot": [
+    2,
+    3
+   ],
+   "big": [
+    3,
+    0
+   ],
+   "box": [
+    17,
+    14
+   ],
+   "corners": [
+    4,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.fotmob.com/match/5804308",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.414,
+   "exp_home": 1.525,
+   "exp_away": 1.888,
+   "h_for": 1.437,
+   "h_ag": 2.015,
+   "a_for": 1.761,
+   "a_ag": 1.614,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]

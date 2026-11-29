@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-11-29 17:43",
+ "last_scan": "2026-11-29 17:48",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -31,6 +31,9 @@
   "5909217": {},
   "5868566": {
    "xg": "2026-11-29 17:43"
+  },
+  "5804308": {
+   "xg": "2026-11-29 17:48"
   }
  },
  "checked": {
@@ -165,15 +168,26 @@
     "subisce": false,
     "mai00": false
    }
+  },
+  "5804308": {
+   "t": 1795970908,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
   }
  },
- "live_count": 72,
+ "live_count": 71,
  "candidates_last": 1,
- "requests_last": 14,
- "last_write": "2026-11-29 17:43",
- "last_write_ts": 1795970604,
+ "requests_last": 20,
+ "last_write": "2026-11-29 17:48",
+ "last_write_ts": 1795970908,
  "telegram": {
-  "last_try": "2026-11-29 17:43",
+  "last_try": "2026-11-29 17:48",
   "ok": true,
   "error": ""
  },
@@ -181,6 +195,6 @@
   "remaining": "478",
   "used": "22",
   "last_cost": "0",
-  "time": "2026-11-29 17:43"
+  "time": "2026-11-29 17:48"
  }
 }
