@@ -11027,5 +11027,75 @@
    }
   },
   "telegram": true
+ },
+ {
+  "id": "5846033-xg",
+  "type": "xg",
+  "time": "2026-11-29 18:19",
+  "ts": 1795972767,
+  "league": "Bundesliga",
+  "country": "AUT",
+  "leagueId": 38,
+  "home": "Salzburg",
+  "away": "LASK",
+  "matchId": 5846033,
+  "reason": "xG atteso prematch 3.70 (casa 1.88 + ospite 1.82) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    "0.36",
+    "1.12"
+   ],
+   "poss": [
+    52,
+    48
+   ],
+   "shots": [
+    8,
+    12
+   ],
+   "sot": [
+    3,
+    3
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": [
+    9,
+    22
+   ],
+   "corners": [
+    2,
+    9
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.fotmob.com/match/5846033",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.696,
+   "exp_home": 1.88,
+   "exp_away": 1.816,
+   "h_for": 2.74,
+   "h_ag": 0.76,
+   "a_for": 2.872,
+   "a_ag": 1.02,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
