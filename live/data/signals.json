@@ -10961,5 +10961,71 @@
    "season": "2026"
   },
   "telegram": true
+ },
+ {
+  "id": "5909219-segna",
+  "type": "segna",
+  "time": "2026-11-29 18:18",
+  "ts": 1795972698,
+  "league": "Premier League",
+  "country": "UKR",
+  "leagueId": 441,
+  "home": "Karpaty",
+  "away": "Polissya Zhytomyr",
+  "matchId": 5909219,
+  "reason": "Ospite ha segnato almeno 1 gol in 12/12 partite di campionato 2026/27; Casa in 10/12 (83%) [solo campionato in corso, min. 9 partite per squadra]",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    42,
+    58
+   ],
+   "shots": [
+    4,
+    6
+   ],
+   "sot": [
+    2,
+    2
+   ],
+   "big": null,
+   "box": null,
+   "corners": [
+    2,
+    5
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.fotmob.com/match/5909219",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "season": "2026/27",
+   "strong": "away",
+   "home": {
+    "n": 12,
+    "scored": 10,
+    "conceded": 6,
+    "no00": 11
+   },
+   "away": {
+    "n": 12,
+    "scored": 12,
+    "conceded": 7,
+    "no00": 12
+   }
+  },
+  "telegram": true
  }
 ]
