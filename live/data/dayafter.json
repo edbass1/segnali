@@ -1,23 +1,23 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-11-30 01:41",
+ "generated_at": "2026-11-30 10:25",
  "partial": false,
  "stats": {
-  "matches_day": 126,
-  "candidates": 51,
-  "evaluated": 49,
-  "qualified": 17,
-  "errors": 2,
+  "matches_day": 121,
+  "candidates": 46,
+  "evaluated": 46,
+  "qualified": 18,
+  "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
    "storico": 2,
-   "xg": 16,
+   "xg": 17,
    "segna": 1,
    "subisce": 1,
    "mai00": 0
   },
-  "requests": 323,
-  "seconds": 80
+  "requests": 352,
+  "seconds": 89
  },
  "skipped_leagues": {},
  "rules": {
@@ -35,6 +35,48 @@
  },
  "matches": [
   {
+   "matchId": 1000022861,
+   "kickoff": "01:00",
+   "kickoff_utc": "2026-12-02T00:00:00.000Z",
+   "league": "Liga MX - Apertura - Semi-finals",
+   "country": "MEX",
+   "leagueId": 230,
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "url": "https://www.fotmob.com/match/1000022861",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.27 (casa 1.77 + ospite 1.50) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.27,
+     "exp_home": 1.77,
+     "exp_away": 1.5,
+     "method": "casa/trasferta",
+     "season": "2026/2027 - Apertura"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 19,
+     "scored": 17,
+     "conceded": 13,
+     "no00": 18
+    },
+    "away": {
+     "n": 19,
+     "scored": 16,
+     "conceded": 16,
+     "no00": 19
+    }
+   }
+  },
+  {
    "matchId": 5868239,
    "kickoff": "19:00",
    "kickoff_utc": "2026-12-02T18:00:00.000Z",
@@ -50,13 +92,13 @@
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.11 (casa 1.24 + ospite 1.88) ≥ 2.7"
+    "xg": "xG atteso prematch 3.11 (casa 1.23 + ospite 1.87) ≥ 2.7"
    },
    "info": {
     "xg": {
      "total": 3.11,
-     "exp_home": 1.24,
-     "exp_away": 1.88,
+     "exp_home": 1.23,
+     "exp_away": 1.87,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }
@@ -371,48 +413,6 @@
    }
   },
   {
-   "matchId": 5793992,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-02T19:45:00.000Z",
-   "league": "Premiership",
-   "country": "SCO",
-   "leagueId": 64,
-   "home": "Rangers",
-   "away": "Dundee United",
-   "url": "https://www.fotmob.com/match/5793992",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.65 (casa 2.42 + ospite 1.23) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.65,
-     "exp_home": 2.42,
-     "exp_away": 1.23,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 15,
-     "scored": 15,
-     "conceded": 9,
-     "no00": 15
-    },
-    "away": {
-     "n": 14,
-     "scored": 11,
-     "conceded": 10,
-     "no00": 14
-    }
-   }
-  },
-  {
    "matchId": 5793991,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-02T19:45:00.000Z",
@@ -451,6 +451,48 @@
      "scored": 11,
      "conceded": 14,
      "no00": 15
+    }
+   }
+  },
+  {
+   "matchId": 5793992,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-02T19:45:00.000Z",
+   "league": "Premiership",
+   "country": "SCO",
+   "leagueId": 64,
+   "home": "Rangers",
+   "away": "Dundee United",
+   "url": "https://www.fotmob.com/match/5793992",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.65 (casa 2.42 + ospite 1.23) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.65,
+     "exp_home": 2.42,
+     "exp_away": 1.23,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 15,
+     "scored": 15,
+     "conceded": 9,
+     "no00": 15
+    },
+    "away": {
+     "n": 14,
+     "scored": 11,
+     "conceded": 10,
+     "no00": 14
     }
    }
   },
