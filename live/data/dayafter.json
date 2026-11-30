@@ -1,11 +1,11 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-11-30 10:25",
+ "generated_at": "2026-11-30 23:53",
  "partial": false,
  "stats": {
-  "matches_day": 121,
-  "candidates": 46,
-  "evaluated": 46,
+  "matches_day": 126,
+  "candidates": 48,
+  "evaluated": 47,
   "qualified": 18,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -16,10 +16,12 @@
    "subisce": 1,
    "mai00": 0
   },
-  "requests": 352,
-  "seconds": 89
+  "requests": 356,
+  "seconds": 88
  },
- "skipped_leagues": {},
+ "skipped_leagues": {
+  "DEN A-Liga": "femminile"
+ },
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -50,13 +52,13 @@
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.27 (casa 1.77 + ospite 1.50) ≥ 2.7"
+    "xg": "xG atteso prematch 3.27 (casa 1.76 + ospite 1.51) ≥ 2.7"
    },
    "info": {
     "xg": {
      "total": 3.27,
-     "exp_home": 1.77,
-     "exp_away": 1.5,
+     "exp_home": 1.76,
+     "exp_away": 1.51,
      "method": "casa/trasferta",
      "season": "2026/2027 - Apertura"
     }
@@ -470,13 +472,13 @@
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.65 (casa 2.42 + ospite 1.23) ≥ 2.7"
+    "xg": "xG atteso prematch 3.68 (casa 2.44 + ospite 1.24) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.65,
-     "exp_home": 2.42,
-     "exp_away": 1.23,
+     "total": 3.68,
+     "exp_home": 2.44,
+     "exp_away": 1.24,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }

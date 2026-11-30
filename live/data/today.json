@@ -1,11 +1,11 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-30 10:22",
+ "generated_at": "2026-11-30 23:50",
  "partial": false,
  "stats": {
-  "matches_day": 99,
-  "candidates": 70,
-  "evaluated": 70,
+  "matches_day": 98,
+  "candidates": 69,
+  "evaluated": 69,
   "qualified": 16,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -16,8 +16,8 @@
    "subisce": 2,
    "mai00": 0
   },
-  "requests": 555,
-  "seconds": 132
+  "requests": 551,
+  "seconds": 129
  },
  "skipped_leagues": {},
  "rules": {
@@ -134,8 +134,8 @@
    "home": "Sardarapat",
    "away": "Ararat Armenia",
    "url": "https://www.fotmob.com/match/5973014",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-4",
    "types": [
     "segna"
    ],
@@ -179,8 +179,8 @@
    "home": "Athens Kallithea FC",
    "away": "Zakynthos APS",
    "url": "https://www.fotmob.com/match/6140277",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "subisce"
    ],
@@ -224,8 +224,8 @@
    "home": "Gandzasar",
    "away": "Alashkert FC",
    "url": "https://www.fotmob.com/match/5973011",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-6",
    "types": [
     "storico",
     "subisce"
@@ -284,8 +284,8 @@
    "home": "Göztepe",
    "away": "Trabzonspor",
    "url": "https://www.fotmob.com/match/5904816",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -326,8 +326,8 @@
    "home": "Fakel",
    "away": "Spartak Moscow",
    "url": "https://www.fotmob.com/match/5847241",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -368,8 +368,8 @@
    "home": "Lecce",
    "away": "Atalanta",
    "url": "https://www.fotmob.com/match/5749765",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -410,8 +410,8 @@
    "home": "Korona Kielce",
    "away": "Cracovia",
    "url": "https://www.fotmob.com/match/5804051",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -452,8 +452,8 @@
    "home": "Lillestrøm",
    "away": "Hamarkameratene",
    "url": "https://www.fotmob.com/match/5105064",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -494,8 +494,8 @@
    "home": "OB",
    "away": "Nordsjælland",
    "url": "https://www.fotmob.com/match/5739554",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -536,8 +536,8 @@
    "home": "Beşiktaş",
    "away": "Galatasaray",
    "url": "https://www.fotmob.com/match/5904819",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -578,8 +578,8 @@
    "home": "Real Oviedo",
    "away": "Celta Fortuna",
    "url": "https://www.fotmob.com/match/5868567",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -620,8 +620,8 @@
    "home": "Catanzaro",
    "away": "Avellino",
    "url": "https://www.fotmob.com/match/5967172",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -662,8 +662,8 @@
    "home": "Cagliari",
    "away": "Milan",
    "url": "https://www.fotmob.com/match/5749761",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -704,8 +704,8 @@
    "home": "Benfica",
    "away": "Famalicão",
    "url": "https://www.fotmob.com/match/5887688",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-0",
    "types": [
     "xg"
    ],
