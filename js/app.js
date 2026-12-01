@@ -61,9 +61,9 @@ async function getJSON(url) {
   for (let i = 0; i < 3; i++) {
     try {
       const r = await fetch(i ? url + (url.includes('?') ? '&' : '?') + '_=' + i : url);
-      if (!r.ok) throw new Error('FotMob HTTP ' + r.status);
+      if (!r.ok) { const er = new Error('FotMob HTTP ' + r.status); er.status = r.status; throw er; }
       return await r.json();
-    } catch (e) { last = e; await new Promise(res => setTimeout(res, 400 * (i + 1))); }
+    } catch (e) { last = e; if (e.status === 401 || e.status === 403) break; await new Promise(res => setTimeout(res, 400 * (i + 1))); }
   }
   throw last;
 }
@@ -108,11 +108,34 @@ function xgRows(tbl) {
   });
   return out;
 }
+async function leagueFromArchive(id) {
+  let ar;
+  try { const r = await fetch('data/fotmob/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }); if (!r.ok) return null; ar = await r.json(); }
+  catch (e) { return null; }
+  if (!ar || !ar.matches) return null;
+  const matches = Object.entries(ar.matches).map(([mid, m]) => ({
+    id: String(mid), t: m.t, h: String(m.h), a: String(m.a), hn: m.hn, an: m.an, hg: m.hg, ag: m.ag, lid: String(id), ln: ar.name,
+  })).filter(m => isFinite(m.t));
+  return {
+    id: String(id), name: ar.name || '', country: ar.country || '', type: 'league', gender: 'male',
+    season: ar.season || '', latest: ar.season || '', matches,
+    xg: (ar.xg || []).map(r => ({ id: String(r.id), played: r.played, xg: +r.xg, xga: +r.xga })),
+    fromArchive: true, archiveUpdated: ar.updated || '',
+  };
+}
 async function getLeague(id) {
   const key = 'sg:l:' + id;
   const hit = cacheGet(key);
   if (hit) return hit;
-  const d = await getJSON(API + 'leagues?id=' + encodeURIComponent(id));
+  let d;
+  try { d = await getJSON(API + 'leagues?id=' + encodeURIComponent(id)); }
+  catch (e) {
+    // FotMob ora chiede un header firmato (x-mas): dal browser /leagues risponde 401.
+    // Uso l'archivio che GitHub Actions tiene in data/fotmob/<id>.json.
+    const out = await leagueFromArchive(id);
+    if (out) { cacheSet(key, out, 3 * 3600e3); return out; }
+    throw e;
+  }
   const det = d.details || {};
   const out = {
     id: String(id), name: det.name || '', country: det.country || '', type: det.type || '', gender: det.gender || 'male',
@@ -481,7 +504,7 @@ async function analyze() {
     render();
   } catch (e) {
     $('prog').hidden = true;
-    $('out').innerHTML = `<section class="card bad"><h2>Non sono riuscito a leggere i dati</h2><p>${esc(e.message || e)}</p><p class="def">FotMob va letto dal browser. Se il messaggio parla di rete o di CORS, riprova tra un minuto.</p></section>`;
+    $('out').innerHTML = `<section class="card bad"><h2>Non sono riuscito a leggere i dati</h2><p>${esc(e.message || e)}</p><p class="def">FotMob ora blocca le richieste dirette dal browser (401). Il sito usa l'archivio salvato nel repo; se il campionato non è nell'archivio non posso leggerlo.</p></section>`;
   } finally {
     $('go').disabled = false;
   }
