@@ -250,11 +250,14 @@ def main():
             print(f"scoperta parziale: {type(e).__name__}: {e}", flush=True)
         print(f"candidati: {len(found)}", flush=True)
         jobs = []
+        peek_ok = peek_fail = 0
         for lid in found:
             try:
                 info = peek(lid)
+                peek_ok += 1
             except Exception as e:
                 print(f"  anteprima {lid}: {type(e).__name__}", flush=True)
+                peek_fail += 1
                 continue
             if not info or info["missing"] <= 0:
                 continue
@@ -262,7 +265,12 @@ def main():
         jobs.sort(key=lambda j: (0 if j["id"] == 147 else 1, j["missing"], j["id"]))
         ids = [j["id"] for j in jobs]
         print("da aggiornare:", ", ".join(f"{j['id']} {j['name']} ({j['missing']})" for j in jobs[:18]), flush=True)
+        if peek_fail and not peek_ok:
+            # FotMob rifiuta tutto (es. 401 x-mas): non toccare l'archivio buono.
+            print("FotMob non risponde (nessuna lettura riuscita): archivio lasciato com'è.", flush=True)
+            return
     budget = a.budget
+    done_ok = 0
     for lid in ids:
         if budget <= 0:
             print("budget esaurito", flush=True)
@@ -270,8 +278,12 @@ def main():
         try:
             used = one(lid, max_new=min(a.per_league, budget)) or 0
             budget -= used
+            done_ok += 1
         except Exception as e:
             print(f"  ERRORE {lid}: {type(e).__name__}: {e}", flush=True)
+    if ids and not done_ok:
+        print("Nessun campionato aggiornato: archivio lasciato com'è.", flush=True)
+        return
     write_index()
 
 
