@@ -11151,8 +11151,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/premier-league-7/bournemouth-brighton-50-38-7#id=4741981",
   "over05": 1.4,
   "over05_note": null,
@@ -11167,6 +11167,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-02 23:04"
  }
 ]
