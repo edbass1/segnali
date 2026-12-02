@@ -11101,5 +11101,72 @@
   },
   "telegram": true,
   "resolved": "2026-11-29 23:54"
+ },
+ {
+  "id": "1004741981-xg",
+  "type": "xg",
+  "time": "2026-12-02 22:31",
+  "ts": 1796247106,
+  "league": "Premier League",
+  "country": "ENG",
+  "leagueId": 47,
+  "home": "Bournemouth",
+  "away": "Brighton",
+  "matchId": 1004741981,
+  "reason": "xG atteso prematch 3.31 (casa 1.90 + ospite 1.42) ≥ 2.7",
+  "minute": 61,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 61,
+   "phase": "61'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.55,
+    0.82
+   ],
+   "poss": [
+    48,
+    52
+   ],
+   "shots": [
+    8,
+    9
+   ],
+   "sot": [
+    2,
+    3
+   ],
+   "big": [
+    2,
+    2
+   ],
+   "box": null,
+   "corners": [
+    1,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/premier-league-7/bournemouth-brighton-50-38-7#id=4741981",
+  "over05": 1.4,
+  "over05_note": null,
+  "details": {
+   "total": 3.313,
+   "exp_home": 1.895,
+   "exp_away": 1.418,
+   "h_for": 2.182,
+   "h_ag": 1.14,
+   "a_for": 1.697,
+   "a_ag": 1.608,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
