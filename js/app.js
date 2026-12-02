@@ -108,10 +108,29 @@ function xgRows(tbl) {
   });
   return out;
 }
+// Archivio unito: data/fotmob/<id>.json (FotMob, congelato al 1/12/2026) + data/s365/<id>.json
+// (partite successive da 365Scores, squadre già riportate agli id FotMob). Tabella xG: quella unita di s365.
+const _arch = new Map();
+async function loadArchive(id) {
+  if (_arch.has(String(id))) return _arch.get(String(id));
+  const one = async dir => {
+    try { const r = await fetch(dir + encodeURIComponent(id) + '.json', { cache: 'no-cache' }); return r.ok ? await r.json() : null; }
+    catch (e) { return null; }
+  };
+  const [fm, s] = await Promise.all([one('data/fotmob/'), one('data/s365/')]);
+  let out = fm || s;
+  if (fm && s) {
+    const seen = new Set(Object.values(fm.matches || {}).map(m => romeDay(m.t) + '|' + m.h + '|' + m.a));
+    const extra = {};
+    Object.entries(s.matches || {}).forEach(([k, m]) => { if (!seen.has(romeDay(m.t) + '|' + m.h + '|' + m.a)) extra[k] = m; });
+    out = Object.assign({}, fm, { matches: Object.assign({}, fm.matches || {}, extra), xg: (s.xg && s.xg.length) ? s.xg : fm.xg,
+      updated: s.updated || fm.updated, source: 'FotMob + 365Scores' });
+  }
+  _arch.set(String(id), out);
+  return out;
+}
 async function leagueFromArchive(id) {
-  let ar;
-  try { const r = await fetch('data/fotmob/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' }); if (!r.ok) return null; ar = await r.json(); }
-  catch (e) { return null; }
+  const ar = await loadArchive(id);
   if (!ar || !ar.matches) return null;
   const matches = Object.entries(ar.matches).map(([mid, m]) => ({
     id: String(mid), t: m.t, h: String(m.h), a: String(m.a), hn: m.hn, an: m.an, hg: m.hg, ag: m.ag, lid: String(id), ln: ar.name,
@@ -127,15 +146,11 @@ async function getLeague(id) {
   const key = 'sg:l:' + id;
   const hit = cacheGet(key);
   if (hit) return hit;
-  let d;
-  try { d = await getJSON(API + 'leagues?id=' + encodeURIComponent(id)); }
-  catch (e) {
-    // FotMob ora chiede un header firmato (x-mas): dal browser /leagues risponde 401.
-    // Uso l'archivio che GitHub Actions tiene in data/fotmob/<id>.json.
-    const out = await leagueFromArchive(id);
-    if (out) { cacheSet(key, out, 3 * 3600e3); return out; }
-    throw e;
-  }
+  // FotMob dal 1/12/2026 chiede un header firmato (x-mas) e /leagues risponde 401:
+  // prima l'archivio unito (FotMob congelato + 365Scores), FotMob solo se l'archivio non c'è.
+  const arch = await leagueFromArchive(id);
+  if (arch) { cacheSet(key, arch, 3600e3); return arch; }
+  const d = await getJSON(API + 'leagues?id=' + encodeURIComponent(id));
   const det = d.details || {};
   const out = {
     id: String(id), name: det.name || '', country: det.country || '', type: det.type || '', gender: det.gender || 'male',
@@ -387,7 +402,7 @@ function render() {
   if (source === 'fotmob') {
     const lg = (ss && ss.league) || {};
     html += `<section class="card"><h2>Tempi dei gol, tutte le squadre</h2>
-      <p class="def">Calcolati sul minuto di ogni gol di questo campionato, stagione in corso. Fonte: archivio FotMob del ${esc((ss.updated || '').replace('T', ' ').replace('Z', ' UTC'))}, ${lg.matches || '–'} partite, ${ (fmTeams || []).length } squadre. Vale anche per Serie C e per i campionati minori: non è la tabella di SoccerStats, che in pubblico ne mostra solo 5.</p>
+      <p class="def">Calcolati sul minuto di ogni gol di questo campionato, stagione in corso. Fonte: archivio FotMob (fino al 1/12/2026) + 365Scores, aggiornato il ${esc((ss.updated || '').replace('T', ' ').replace('Z', ' UTC'))}, ${lg.matches || '–'} partite, ${ (fmTeams || []).length } squadre. Vale anche per Serie C e per i campionati minori: non è la tabella di SoccerStats, che in pubblico ne mostra solo 5.</p>
       <p>Nel campionato, almeno un gol nel secondo tempo: <b>${pct(lg.p2h)}</b>. Almeno un gol dopo il 60′: <b>${pct(lg.p60)}</b>.</p>
       <div class="duo">${fmCard(home.id, home.name)}${fmCard(away.id, away.name)}</div>
     </section>`;
@@ -446,8 +461,7 @@ async function analyze() {
     const hComp = rowsOf(hid), aComp = rowsOf(aid);
     let archive = null;
     try {
-      const ar = await fetch('data/fotmob/' + league.id + '.json');
-      if (ar.ok) archive = await ar.json();
+      archive = await loadArchive(league.id);
     } catch (e) {}
     const idsDet = [...new Set(hComp.concat(aComp).map(m => m.id))];
     const detMap = new Map();

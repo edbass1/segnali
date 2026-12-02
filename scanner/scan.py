@@ -16,6 +16,8 @@ Solo libreria standard Python 3.
 """
 import argparse, concurrent.futures, datetime, difflib, html, json, os, re, sys, threading, time, unicodedata, urllib.parse, urllib.request, urllib.error
 from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import s365  # FotMob -> 365Scores (dicembre 2026)
 
 # ============================ CONFIG ============================
 CFG = {
@@ -94,7 +96,13 @@ CACHE_DIR = os.path.join(ROOT, "scanner", ".cache")
 CACHE_F = os.path.join(CACHE_DIR, "cache.json")
 TODAY_F = os.path.join(DATA, "today.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-FM = "https://www.fotmob.com/api/data"
+FM = "https://www.fotmob.com/api/data"   # non più usato: FotMob risponde 401 dal 1/12/2026
+_STORE = []
+def store():
+    """Archivio FotMob congelato + partite nuove 365Scores (scanner/s365.py)."""
+    with _LOCK:
+        if not _STORE: _STORE.append(s365.Store())
+        return _STORE[0]
 TYPES = ["storico", "xg", "segna", "subisce", "mai00"]
 TYPE_NAMES = {"storico": "STORICO GOL (serie senza 0-0)", "xg": "xG", "segna": "SEGNA SEMPRE", "subisce": "SUBISCE SEMPRE", "mai00": "MAI 0-0"}
 TYPE_ICONS = {"storico": "📚", "xg": "📈", "segna": "⚽", "subisce": "🥅", "mai00": "🚫"}
@@ -165,41 +173,21 @@ def parse_score(st):
     except Exception: return None
 
 def league_season(lid, season=None):
-    """Calendario compatto di una stagione di campionato + meta. Ritorna dict o None."""
+    """Calendario compatto di una stagione di campionato + meta (archivio congelato + 365). Ritorna dict."""
     key = f"{lid}|{season or 'cur'}"
     if key in _RUNCACHE: return _RUNCACHE[key]
-    with keylock("ls|" + key): return _league_season(lid, season, key)
-
-def _league_season(lid, season, key):
-    if key in _RUNCACHE: return _RUNCACHE[key]
-    cached = cget("season", key, CFG["PAST_SEASON_TTL_D"] * 86400)
-    if cached and (cached.get("past") or ts() - CACHE["season"][key]["t"] < CFG["CUR_SEASON_TTL_H"] * 3600):
-        _RUNCACHE[key] = cached; return cached
-    url = f"{FM}/leagues?id={lid}"
-    if season: url += "&season=" + urllib.parse.quote(season)
-    d = get(url)
-    det = d.get("details", {})
-    sel = det.get("selectedSeason") or season
-    ms = []
-    for m in (d.get("fixtures") or {}).get("allMatches") or []:
-        st = m.get("status") or {}
-        if not st.get("finished") or st.get("cancelled") or st.get("awarded"): continue
-        sc = parse_score(st)
-        if not sc: continue
-        ms.append([st.get("utcTime", ""), int(m["id"]), int(m["home"]["id"]), m["home"]["name"],
-                   int(m["away"]["id"]), m["away"]["name"], sc[0], sc[1], int(lid)])
-    xg = {}
-    for tbl in iter_tables(d.get("table")):
-        for r in tbl.get("xg") or []:
-            try: xg[str(r.get("teamId") or r.get("id"))] = [r["xg"], r["xgConceded"], r["played"]]
-            except Exception: pass
-    out = {"meta": {"id": int(lid), "type": det.get("type"), "name": det.get("name"), "country": det.get("country"),
-                    "gender": det.get("gender"), "latest": det.get("latestSeason"), "seasons": d.get("allAvailableSeasons") or []},
-           "season": sel, "past": bool(season and det.get("latestSeason") and season != det.get("latestSeason")),
-           "matches": ms, "xg": xg}
-    cput("season", key, out); cput("meta", lid, out["meta"])
-    _RUNCACHE[key] = out
-    return out
+    with keylock("ls|" + key):
+        if key in _RUNCACHE: return _RUNCACHE[key]
+        st = store()
+        meta = st.league_meta(lid)
+        if season is None or season == (meta or {}).get("latest"):
+            out = {"meta": meta or {"id": int(lid), "type": None}, "season": st.season_label(lid), "past": False,
+                   "matches": st.current_rows(lid), "xg": st.xg_table(lid)}
+        else:
+            out = ((st.frozen.get("season") or {}).get(key) or {}).get("v")
+            if not out: raise KeyError(f"stagione {season} del campionato {lid} non presente nell'archivio congelato")
+        _RUNCACHE[key] = out
+        return out
 
 def iter_tables(t):
     for blk in t or []:
@@ -209,9 +197,7 @@ def iter_tables(t):
             if isinstance(sub.get("table"), dict): yield sub["table"]
 
 def league_meta(lid):
-    m = cget("meta", lid, CFG["LEAGUE_META_TTL_D"] * 86400)
-    if m: return m
-    return league_season(lid)["meta"]
+    return store().league_meta(lid) or {"id": lid, "type": None}
 
 def league_ok(meta, name=""):
     """Solo campionati nazionali maschili senior."""
@@ -226,38 +212,54 @@ def team_history(tid):
     """Ultime partite di campionato (tutte le stagioni disponibili) per squadra. Lista ordinata per data."""
     with keylock(f"team|{tid}"): return _team_history(tid)
 
+_TEAMIDX = {}
+def _team_index():
+    """tid -> chiavi stagioni (cache congelata) e campionati correnti in cui compare."""
+    with _LOCK:
+        if _TEAMIDX: return _TEAMIDX
+        st = store(); past, cur = {}, {}
+        for key, e in (st.frozen.get("season") or {}).items():
+            for m in (e.get("v") or {}).get("matches") or []:
+                for t in (m[2], m[4]): past.setdefault(int(t), set()).add(key)
+        for lid in st.league_ids():
+            for m in st.current_rows(lid):
+                for t in (m[2], m[4]): cur.setdefault(int(t), set()).add(lid)
+        _TEAMIDX["past"], _TEAMIDX["cur"] = past, cur
+        return _TEAMIDX
+
 def _team_history(tid):
-    c = cget("team", tid, CFG["TEAM_TTL_H"] * 3600)
-    if c and c.get("v") == 2: return c
-    t = get(f"{FM}/teams?id={tid}")
-    name = (t.get("details") or {}).get("name")
-    ts_list = (t.get("stats") or {}).get("tournamentSeasons") or []
-    cands = []
-    for s in ts_list:
-        nm = s.get("leagueName") or s.get("name") or ""
-        if EXCLUDE_NAME_RE.search(nm): continue
-        try: cands.append((season_year(s.get("season")), str(s.get("season")), int(s.get("parentLeagueId")), nm))
-        except Exception: pass
-    cands.sort(key=lambda x: -x[0])
-    pool, used, skipped = {}, [], []
-    for yr, season, lid, nm in cands[: CFG["HIST_MAX_SEASONS"] + 4]:
-        if len(used) >= CFG["HIST_MAX_SEASONS"]: break
-        meta = cget("meta", lid, CFG["LEAGUE_META_TTL_D"] * 86400)
-        if meta and not league_ok(meta)[0]: skipped.append(nm); continue
-        try:
-            ls = league_season(lid, season if season != (meta or {}).get("latest") else None)
-        except Exception as e:
-            skipped.append(f"{nm} {season} (errore)"); continue
-        if not league_ok(ls["meta"])[0]: skipped.append(nm); continue
+    """Storico campionato: storico FotMob congelato (o stagioni congelate) + stagione corrente (FotMob + 365)."""
+    k = f"team|{tid}"
+    if k in _RUNCACHE: return _RUNCACHE[k]
+    st, tid = store(), int(tid)
+    idx = _team_index()
+    pool, used, skipped, name = {}, [], [], None
+    def add(m):
+        pool.setdefault((m[0][:10], int(m[2]), int(m[4])), list(m))
+    fr = ((st.frozen.get("team") or {}).get(str(tid)) or {}).get("v")
+    if fr:
+        name = fr.get("name"); used += list(fr.get("seasons") or [])
+        for m in fr.get("matches") or []: add(m)
+    else:
+        for key in sorted(idx["past"].get(tid, ()), key=lambda x: x.split("|")[1], reverse=True):
+            v = (st.frozen["season"][key] or {}).get("v") or {}
+            if not league_ok(v.get("meta"))[0]: skipped.append((v.get("meta") or {}).get("name") or key); continue
+            n0 = len(pool)
+            for m in v.get("matches") or []:
+                if tid in (m[2], m[4]): add(m)
+            used.append(f"{(v.get('meta') or {}).get('name')} {v.get('season')}: {len(pool) - n0}")
+    for lid in sorted(idx["cur"].get(tid, ())):
+        meta = st.league_meta(lid)
+        if not league_ok(meta)[0]: continue
         n0 = len(pool)
-        for m in ls["matches"]:
-            if tid in (m[2], m[4]): pool[m[1]] = m
-        used.append(f"{nm} {season}: {len(pool) - n0}")
-        has00 = any(m[6] + m[7] == 0 for m in pool.values())
-        if len(pool) >= CFG["HIST_N"] + 3 and (has00 or len(pool) >= CFG["HIST_STREAK_CAP"] + 3): break
+        for m in st.current_rows(lid):
+            if tid in (m[2], m[4]):
+                add(m)
+                if not name: name = m[3] if m[2] == tid else m[5]
+        if len(pool) > n0: used.append(f"{meta.get('name')} {st.season_label(lid)} (archivio+365): +{len(pool) - n0}")
     hist = sorted(pool.values(), key=lambda m: m[0])
-    out = {"v": 2, "id": tid, "name": name, "matches": hist, "seasons": used, "skipped": skipped}
-    cput("team", tid, out)
+    out = {"v": 3, "id": tid, "name": name, "matches": hist, "seasons": used, "skipped": skipped}
+    _RUNCACHE[k] = out
     return out
 
 def hist_stats(h, tid, n):
@@ -306,21 +308,12 @@ def match_xg(mid):
     with keylock(f"mxg|{mid}"): return _match_xg(mid)
 
 def _match_xg(mid):
-    c = cget("mxg", mid, 400 * 86400)
-    if c is not None: return c
-    md = get(f"{FM}/matchDetails?matchId={mid}")
-    st = md_stats(md)
-    v = None
-    if "expected_goals" in st:
-        try: v = [float(st["expected_goals"][0]), float(st["expected_goals"][1])]
-        except Exception: v = None
-    cput("mxg", mid, v)
-    return v
+    return store().match_xg(mid)
 
 def xg_expected(lid, hid, aid, cutoff="9999"):
     """xG atteso prematch dalla sola stagione corrente di campionato."""
     ls = league_season(lid)
-    if not ls["xg"]: return {"ok": False, "why": "campionato senza xG su FotMob"}
+    if not ls["xg"]: return {"ok": False, "why": "campionato senza xG in archivio"}
     out = {"ok": True, "season": ls["season"]}
     hx, ax = ls["xg"].get(str(hid)), ls["xg"].get(str(aid))
     if not hx or not ax or not hx[2] or not ax[2]:
@@ -373,7 +366,8 @@ def evaluate(md, force=False):
     home, away = g["homeTeam"], g["awayTeam"]
     hid, aid = int(home["id"]), int(away["id"])
     lid = int(g.get("parentLeagueId") or g.get("leagueId"))
-    ev = {"matchId": int(g["matchId"]), "lid": lid, "home": home["name"], "away": away["name"], "hid": hid, "aid": aid}
+    ev = {"matchId": int(g["matchId"]), "lid": lid, "home": home["name"], "away": away["name"], "hid": hid, "aid": aid,
+          "url": s365.match_url(g["matchId"], g.get("url"))}
     meta = league_meta(lid)
     ok, why = league_ok(meta, g.get("leagueName"))
     ev["league"] = g.get("leagueName") or meta.get("name"); ev["country"] = meta.get("country") or g.get("countryCode")
@@ -406,15 +400,12 @@ def evaluate(md, force=False):
     # H2H (solo campionato)
     league_ids = {lid} | {m[8] for m in hh["matches"]} | {m[8] for m in ha["matches"]}
     h2h = []
-    for m in ((md.get("content") or {}).get("h2h") or {}).get("matches") or []:
-        st = m.get("status") or {}
-        if not st.get("finished"): continue
-        try: lgid = int(m["league"]["id"])
-        except Exception: continue
-        if lgid not in league_ids: continue
-        sc = parse_score(st)
-        if not sc: continue
-        h2h.append({"date": (st.get("utcTime") or "")[:10], "home": m["home"]["name"], "away": m["away"]["name"], "h": sc[0], "a": sc[1]})
+    seen_h2h = set()
+    for m in hh["matches"]:   # H2H ricostruito dallo storico (FotMob congelato + 365)
+        if {int(m[2]), int(m[4])} != {hid, aid} or m[8] not in league_ids: continue
+        if m[0][:10] in seen_h2h: continue
+        seen_h2h.add(m[0][:10])
+        h2h.append({"date": m[0][:10], "home": m[3], "away": m[5], "h": m[6], "a": m[7]})
     h2h.sort(key=lambda x: x["date"], reverse=True)
     ev["h2h"] = h2h[: CFG["H2H_N"]]
     return ev
@@ -467,6 +458,28 @@ def live_snapshot(md):
     return {"minute": live_minute(s), "phase": re.sub(r"[^\w+' ]", "", str((s.get("liveTime") or {}).get("short") or "")), "finished": bool(s.get("finished")), "score": s.get("scoreStr"), "xg": pair("expected_goals"),
             "poss": pair("BallPossesion"), "shots": pair("total_shots"), "sot": pair("ShotsOnTarget"),
             "big": pair("big_chance"), "box": pair("touches_opp_box"), "corners": pair("corners"), "red": red}
+
+def live_snapshot_365(m):
+    """Statistiche live 365Scores nello stesso formato di live_snapshot (FotMob)."""
+    st = m.get("status") or {}
+    snap = {"minute": live_minute(st), "phase": re.sub(r"[^\w+' ]", "", str((st.get("liveTime") or {}).get("short") or "")),
+            "finished": bool(st.get("finished")), "score": st.get("scoreStr"), "xg": None, "poss": None, "shots": None,
+            "sot": None, "big": None, "box": None, "corners": None, "red": [0, 0]}
+    try:
+        g = {"id": m["gid"], "homeCompetitor": {"id": m["c_h"]}, "awayCompetitor": {"id": m["c_a"]}}
+        S = s365.game_stats(g)
+    except Exception as e:
+        log(f"   statistiche 365 non disponibili: {e}"); S = {}
+    for k, kk in (("xg", "expected_goals"), ("poss", "BallPossesion"), ("shots", "total_shots"), ("sot", "ShotsOnTarget"),
+                  ("big", "big_chance"), ("box", "touches_opp_box"), ("corners", "corners")):
+        if S.get(kk): snap[k] = S[kk]
+    if S.get("red_cards"): snap["red"] = [int(S["red_cards"][0]), int(S["red_cards"][1])]
+    return snap
+
+def fm_like(g, comp=None):
+    m = s365.fm_like(store(), g, comp)
+    m["c_h"], m["c_a"] = g["homeCompetitor"]["id"], g["awayCompetitor"]["id"]
+    return m
 
 # ---------------------------------------------------------------- messages
 def reason_text(ev, typ):
@@ -558,7 +571,7 @@ def build_message(ev, live, types, test=False, odds=None):
         for m in ev["h2h"][:5]:
             L.append(f"   {m['date']} {esc(m['home'])} {m['h']}-{m['a']} {esc(m['away'])}")
     L.append("")
-    L.append(f'🔗 <a href="https://www.fotmob.com/match/{ev["matchId"]}">Apri su FotMob</a>')
+    L.append(f'🔗 <a href="{ev.get("url") or s365.match_url(ev["matchId"])}">Apri la partita</a>')
     return "\n".join(L)
 
 TG_STATUS = {}
@@ -710,17 +723,13 @@ def odds_line(od):
 
 # ---------------------------------------------------------------- live scan
 def live_matches():
-    today = now_utc().astimezone(ROME)
-    dates = [today]
-    if today.hour < 4: dates.insert(0, today - datetime.timedelta(days=1))
+    """Partite in corso da 365Scores (formato FotMob-like, id = s365.OFF + id 365)."""
+    games, comps = s365.current_games()
     out = {}
-    for d in dates:
-        j = get(f"{FM}/matches?date={d.strftime('%Y%m%d')}&timezone=Europe%2FRome")
-        for L in j.get("leagues") or []:
-            for m in L.get("matches") or []:
-                m["_league"] = {"ccode": L.get("ccode"), "name": L.get("name"), "id": L.get("id"),
-                                "pid": L.get("primaryId") or L.get("id")}
-                out[int(m["id"])] = m
+    for g in games:
+        if g.get("sportId", 1) != 1: continue
+        m = fm_like(g, comps.get(g.get("competitionId")))
+        out[int(m["id"])] = m
     return out
 
 def signal_record(ev, live, typ, odds=None):
@@ -729,7 +738,7 @@ def signal_record(ev, live, typ, odds=None):
            "home": ev["home"], "away": ev["away"], "matchId": ev["matchId"],
            "reason": reason_text(ev, typ), "minute": live.get("minute"), "score_at_signal": live.get("score"),
            "stats": live, "status": "pending", "final": None,
-           "url": f"https://www.fotmob.com/match/{ev['matchId']}",
+           "url": ev.get("url") or s365.match_url(ev["matchId"]),
            "over05": (odds or {}).get("price"), "over05_note": None if (odds or {}).get("price") else (odds or {}).get("reason")}
     if typ == "storico":
         rec["details"] = {k: {kk: ev["hist"][k].get(kk) for kk in ("streak", "complete", "capped", "last00", "n", "zz", "avail")}
@@ -752,10 +761,13 @@ def resolve_pending(signals, lm, dry):
         m = lm.get(int(s["matchId"]))
         st = None
         if m: st = m.get("status") or {}
-        elif ts() - s.get("ts", 0) > 2.5 * 3600:
-            try: st = get(f"{FM}/matchDetails?matchId={s['matchId']}")["header"]["status"]
+        elif ts() - s.get("ts", 0) > 2.5 * 3600 and int(s["matchId"]) >= s365.OFF:
+            try: st = fm_like(s365.game_detail(int(s["matchId"]) - s365.OFF))["status"]
             except Exception: st = None
-        if not st: continue
+        if not st:
+            if int(s["matchId"]) < s365.OFF and ts() - s.get("ts", 0) > CFG["PENDING_GIVEUP_H"] * 3600:
+                s["status"] = "void"; s["void_reason"] = "FotMob non più leggibile (401)"; changed = True
+            continue
         if st.get("cancelled"):
             s["status"] = "void"; changed = True; continue
         if not st.get("finished"):
@@ -795,28 +807,18 @@ def add_daily_catchup_matches(lm, state):
             # Un margine ampio per recuperare ritardi del feed; il minuto reale viene verificato sotto.
             if elapsed < 52 or elapsed > 78:
                 continue
-            md = get(f"{FM}/matchDetails?matchId={mid}")
-            g = md.get("general") or {}
-            st = (md.get("header") or {}).get("status") or {}
+            if mid < s365.OFF: continue      # vecchi id FotMob: non più leggibili
+            lm_entry = fm_like(s365.game_detail(mid - s365.OFF))
+            st = lm_entry.get("status") or {}
             minute = live_minute(st)
             score = parse_score(st)
             if st.get("finished") or st.get("cancelled") or minute is None:
                 continue
             if not (CFG["MIN_FROM"] <= minute <= CFG["MIN_TO"]) or score != (0, 0):
                 continue
-            h = g.get("homeTeam") or {}
-            a = g.get("awayTeam") or {}
-            if not h.get("id") or not a.get("id"):
+            if not lm_entry["home"].get("id") or not lm_entry["away"].get("id") or not lm_entry["_league"].get("pid"):
                 continue
-            lid = int(g.get("parentLeagueId") or g.get("leagueId") or e.get("leagueId") or 0)
-            lm[mid] = {
-                "id": mid,
-                "home": {"id": h["id"], "name": h.get("name") or e.get("home"), "score": 0},
-                "away": {"id": a["id"], "name": a.get("name") or e.get("away"), "score": 0},
-                "status": dict(st, started=True),
-                "_league": {"ccode": e.get("country"), "name": e.get("league"),
-                            "id": lid, "pid": int(g.get("parentLeagueId") or g.get("leagueId") or lid)}
-            }
+            lm[mid] = lm_entry
             added += 1
             log(f"recuperata da matchDetails: {e.get('home')} - {e.get('away')} ({minute}', 0-0)")
         except Exception as ex:
@@ -844,6 +846,9 @@ def scan(dry=False):
         mn = live_minute(st)
         if mn is None or not (CFG["MIN_FROM"] <= mn <= CFG["MIN_TO"]): continue
         if (m["_league"]["ccode"] or "").upper() == "INT": continue
+        if m["_league"].get("ko"): continue
+        if not m["_league"].get("pid") or not m["home"].get("id") or not m["away"].get("id"):
+            log(f"- non abbinata all'archivio: {m['_league']['name']}: {m['home']['name']} - {m['away']['name']}"); continue
         if EXCLUDE_NAME_RE.search(m["_league"]["name"] or ""): continue
         if str(mid) in state["checked"]: continue
         if EXCLUDE_RESERVE_TEAMS and (RESERVE_TEAM_RE.search(m["home"].get("name") or "") or RESERVE_TEAM_RE.search(m["away"].get("name") or "")):
@@ -859,11 +864,11 @@ def scan(dry=False):
             ok, why = league_ok(meta, m["_league"]["name"])
             if not ok:
                 log(f"   scartata: {why}"); state["checked"][str(mid)] = {"t": int(ts()), "r": why}; continue
-            md = get(f"{FM}/matchDetails?matchId={mid}")
+            md = pseudo_md(m)
             ev = evaluate(md)
             if not ev["league_ok"]:
                 log(f"   scartata: {ev['league_why']}"); state["checked"][str(mid)] = {"t": int(ts()), "r": ev["league_why"]}; continue
-            snap = live_snapshot(md)
+            snap = live_snapshot_365(m)
             if snap.get("minute") is None: snap["minute"] = live_minute(m["status"])
             if snap.get("score") and parse_score({"scoreStr": snap["score"]}) not in (None, (0, 0)):
                 log("   non più 0-0"); continue
@@ -920,21 +925,23 @@ def rules_dict():
 
 # ---------------------------------------------------------------- partite del giorno (--daily)
 def day_matches(day):
-    """Partite FotMob della data (YYYYMMDD, calendario ora italiana) in campionati nazionali candidati."""
-    j = get(f"{FM}/matches?date={day}&timezone=Europe%2FRome")
-    out, n_all = [], 0
-    for L in j.get("leagues") or []:
-        for m in L.get("matches") or []:
-            n_all += 1
-            st = m.get("status") or {}
-            if st.get("cancelled") or st.get("awarded"): continue
-            if (L.get("ccode") or "").upper() == "INT": continue
-            if EXCLUDE_NAME_RE.search(L.get("name") or ""): continue
-            if EXCLUDE_RESERVE_TEAMS and (RESERVE_TEAM_RE.search(m["home"].get("name") or "") or RESERVE_TEAM_RE.search(m["away"].get("name") or "")):
-                continue
-            m["_league"] = {"ccode": L.get("ccode"), "name": L.get("name"), "id": L.get("id"),
-                            "pid": L.get("primaryId") or L.get("parentLeagueId") or L.get("id")}
-            out.append(m)
+    """Partite 365Scores della data (YYYYMMDD, ora italiana) in campionati nazionali abbinati all'archivio."""
+    games, comps = s365.day_games(day)
+    out, n_all, unmapped = [], 0, 0
+    for g in games:
+        if g.get("sportId", 1) != 1: continue
+        n_all += 1
+        c = comps.get(g.get("competitionId")) or {}
+        if EXCLUDE_NAME_RE.search(c.get("name") or "") or EXCLUDE_NAME_RE.search(g.get("competitionDisplayName") or ""): continue
+        m = fm_like(g, c)
+        st = m.get("status") or {}
+        if st.get("cancelled") or st.get("awarded") or m["_league"].get("ko"): continue
+        if not m["_league"].get("pid") or not m["home"].get("id") or not m["away"].get("id"):
+            unmapped += 1; continue
+        if EXCLUDE_RESERVE_TEAMS and (RESERVE_TEAM_RE.search(m["home"].get("name") or "") or RESERVE_TEAM_RE.search(m["away"].get("name") or "")):
+            continue
+        out.append(m)
+    log(f"partite non abbinate all'archivio (campionato o squadre): {unmapped}")
     out.sort(key=lambda m: ((m.get("status") or {}).get("utcTime") or "", m["_league"]["name"] or ""))
     return out, n_all
 
@@ -945,7 +952,7 @@ def pseudo_md(m):
                         "awayTeam": {"id": m["away"]["id"], "name": m["away"]["name"]},
                         "parentLeagueId": m["_league"]["pid"], "leagueId": m["_league"]["id"],
                         "leagueName": m["_league"]["name"], "countryCode": m["_league"]["ccode"],
-                        "matchTimeUTCDate": (m.get("status") or {}).get("utcTime")},
+                        "matchTimeUTCDate": (m.get("status") or {}).get("utcTime"), "url": m.get("url")},
             "header": {}, "content": {}}
 
 def daily_entry(ev, m, hits):
@@ -957,7 +964,7 @@ def daily_entry(ev, m, hits):
     finished = bool(st.get("finished"))
     e = {"matchId": ev["matchId"], "kickoff": ko.strftime("%H:%M") if ko else None,
          "kickoff_utc": st.get("utcTime"), "league": ev["league"], "country": ev["country"], "leagueId": ev["lid"],
-         "home": ev["home"], "away": ev["away"], "url": f"https://www.fotmob.com/match/{ev['matchId']}",
+         "home": ev["home"], "away": ev["away"], "url": ev.get("url") or s365.match_url(ev["matchId"]),
          "finished": finished, "score": f"{score[0]}-{score[1]}" if score is not None else None,
          "types": hits, "reasons": {t: reason_text(ev, t) for t in hits}, "info": {}}
     if "storico" in hits:
@@ -1043,9 +1050,12 @@ def daily(day=None, out_path=None, budget_min=None):
 def test(mids, send=False, save=False, odds=False):
     for mid in mids:
         log(f"\n================ TEST matchId {mid} ================")
-        md = get(f"{FM}/matchDetails?matchId={mid}")
-        ev = evaluate(md, force=True)
-        snap = live_snapshot(md)
+        gid = int(mid) - s365.OFF if int(mid) >= s365.OFF else int(mid)   # accetta id 365Scores
+        m = fm_like(s365.game_detail(gid))
+        if not m["_league"].get("pid") or not m["home"].get("id") or not m["away"].get("id"):
+            log(f"partita non abbinata all'archivio: {m['_league']} {m['home']} {m['away']}"); continue
+        ev = evaluate(pseudo_md(m), force=True)
+        snap = live_snapshot_365(m)
         log(f"{ev['country']} | {ev['league']} (lid {ev['lid']}) | campionato valido: {ev['league_ok']} {ev['league_why']}")
         log(f"{ev['home']} - {ev['away']}  stato: {snap['score']}  min {snap['minute']}")
         for side in ("home", "away"):

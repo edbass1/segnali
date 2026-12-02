@@ -8,6 +8,7 @@ on:
       - '.github/workflows/daily.yml'
       - 'scanner/archive.py'
       - 'scanner/scan.py'
+      - 'scanner/s365.py'
       - 'live/archive.js'
       - 'live/index.html'
   workflow_dispatch:
@@ -31,6 +32,8 @@ jobs:
       - name: Collega la vista archivio alla pagina
         run: |
           grep -q 'archive.js' live/index.html || sed -i '/<\/body>/i <script src="archive.js"></script>' live/index.html
+      - name: Partite nuove da 365Scores (FotMob risponde 401 dal 1/12/2026)
+        run: python scanner/s365.py update || echo "::warning::aggiornamento 365Scores non riuscito"
       - name: Aggiorna partite di oggi, domani e dopodomani
         run: |
           TODAY=$(TZ=Europe/Rome date '+%Y%m%d')
@@ -45,7 +48,7 @@ jobs:
         run: |
           git config user.name "segnali-bot"
           git config user.email "segnali-bot@users.noreply.github.com"
-          git add live/index.html live/data/today.json live/data/tomorrow.json live/data/dayafter.json live/data/archive/
+          git add data/s365/ live/index.html live/data/today.json live/data/tomorrow.json live/data/dayafter.json live/data/archive/
           if git diff --cached --quiet; then echo "nessuna modifica"; exit 0; fi
           git commit -m "live: aggiorna calendario 3 giorni e archivio $(TZ=Europe/Rome date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3; do

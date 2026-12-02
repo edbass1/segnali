@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Archivio completo giornaliero FotMob: aggiorna risultati, intervallo e storico per data."""
-import datetime, json, os, re, time, urllib.request, urllib.error
+import datetime, json, os, re, sys, time, urllib.request, urllib.error
 from zoneinfo import ZoneInfo
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import s365  # FotMob risponde 401 dal 1/12/2026: partite e intervalli da 365Scores
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "live", "data")
@@ -133,7 +135,7 @@ def fixture_to_entry(m, league, old=None):
         "country": league.get("ccode") or league.get("country") or "",
         "home": (m.get("home") or {}).get("name") or m.get("homeTeam", {}).get("name") or "Casa",
         "away": (m.get("away") or {}).get("name") or m.get("awayTeam", {}).get("name") or "Ospite",
-        "url": f"https://www.fotmob.com/match/{mid}", "status": status,
+        "url": s365.match_url(mid, m.get("url")) if mid.isdigit() else m.get("url"), "status": status,
         "score": score_text(sc), "final": score_text(sc) if finished else None,
         "ht_score": ht, "ht_checked": bool(old.get("ht_checked", False)), "types": old.get("types") or [], "info": old.get("info") or {}, "reasons": old.get("reasons") or {},
         "started": bool(st.get("started")), "finished": finished
@@ -200,9 +202,15 @@ def main():
     old_by_id = {str(m.get("matchId")): m for m in old_doc.get("matches", [])}
     today_doc = load(TODAY, {})
     today_by_id = {str(m.get("matchId")): m for m in today_doc.get("matches", [])}
-    data = get(f"{FM}/matches?date={day_api}&timezone=Europe%2FRome")
+    store = s365.Store()
+    games, comps = s365.day_games(day_api)
+    leagues = {}
+    for g in games:
+        m = s365.fm_like(store, g, comps.get(g.get("competitionId")))
+        lg = leagues.setdefault(m["_league"]["c365"], {"name": m["_league"]["name"], "ccode": m["_league"]["ccode"], "matches": []})
+        lg["matches"].append(m)
     fixtures = []
-    for league in data.get("leagues") or []:
+    for league in leagues.values():
         if not eligible_league(league):
             continue
         for m in league.get("matches") or []:
@@ -233,8 +241,9 @@ def main():
     for m in fixtures:
         if not m.get("finished") or m.get("ht_checked") or not m.get("matchId"): continue
         try:
-            md = get(f"{FM}/matchDetails?matchId={m['matchId']}")
-            ht = halftime_score(md)
+            if int(m["matchId"]) < s365.OFF:      # vecchi id FotMob: non più leggibili
+                m["ht_checked"] = True; continue
+            ht = s365.ht_score(s365.game_detail(int(m["matchId"]) - s365.OFF))
             m["ht_score"] = score_text(ht) if ht is not None else None
             m["ht_checked"] = True
             time.sleep(0.12)
@@ -249,15 +258,13 @@ def main():
     if not os.path.exists(yesterday_path):
         try:
             yd = datetime.datetime.strptime(yesterday, "%Y-%m-%d").replace(tzinfo=ROME)
-            ydata = get(f"{FM}/matches?date={yd.strftime('%Y%m%d')}&timezone=Europe%2FRome")
             yfixtures = []
             # Non inserire partite generiche senza una statistica che ne documenti la qualificazione.
             yfixtures = []
             for match in yfixtures:
                 if not match.get("finished") or not match.get("matchId"): continue
                 try:
-                    md = get(f"{FM}/matchDetails?matchId={match['matchId']}")
-                    ht = halftime_score(md)
+                    ht = s365.ht_score(s365.game_detail(int(match["matchId"]) - s365.OFF))
                     match["ht_score"] = score_text(ht) if ht is not None else None
                     match["ht_checked"] = True
                     time.sleep(0.12)

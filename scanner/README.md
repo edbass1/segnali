@@ -19,3 +19,11 @@ Test locali:
     python3 scanner/scan.py --daily --date 20261028 --out /tmp/domani.json   # altra data / altro file
     python3 scanner/scan.py --test 5781783       # valuta forzatamente una partita
     python3 scanner/scan.py --test 5781783 --send  # + invia 1 messaggio 🧪 TEST
+
+## Dal 2 dicembre 2026: 365Scores al posto di FotMob
+FotMob risponde 401 (header firmato `x-mas`) e non viene aggirato. Versione "intermedia":
+- `data/fotmob/<lid>.json` e `data/fotmob/frozen_cache.json.gz` = archivio FotMob **congelato** (stagione corrente fino al 1/12/2026, stagioni passate e storici squadre recuperati dalle cache delle Actions con `scanner/freeze_cache.py`).
+- `scanner/s365.py update` (nel workflow "Archivio completo", ogni 30 min) abbina campionati e squadre 365Scores agli id FotMob per nome e scrive le partite nuove in `data/s365/<lid>.json` (stesso formato) + `data/s365/map.json` (abbinamenti e non abbinati). `python scanner/s365.py report` mostra la copertura.
+- Abbinamenti manuali: `scanner/aliases_365.json` (`comps`: id competizione 365 -> id campionato FotMob o null; `teams`: id squadra 365 -> id squadra FotMob).
+- Live e partite del giorno: 365Scores; le partite nuove hanno `matchId` = 1000000000 + id 365Scores. `--test` accetta l'id 365Scores.
+- Limiti: solo i campionati presenti nell'archivio FotMob; xG di 365Scores solo nei campionati principali; storici delle squadre senza voce congelata ricostruiti dalle stagioni in cache.

@@ -1,0 +1,5 @@
+{
+ "_nota": "Abbinamenti manuali 365Scores -> FotMob. comps: id competizione 365 -> id campionato FotMob (null = ignora). teams: id squadra 365 -> id squadra FotMob.",
+ "comps": {"7712": null},
+ "teams": {}
+}
