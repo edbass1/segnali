@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-01 07:21",
+ "last_scan": "2026-12-02 21:08",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -13,145 +13,13 @@
   "mai00_strong": 100,
   "mai00_other": 90
  },
- "sent": {
-  "5868566": {
-   "xg": "2026-11-29 17:43"
-  },
-  "5804308": {
-   "xg": "2026-11-29 17:48"
-  },
-  "5943307": {},
-  "5884593": {},
-  "5796398": {},
-  "5105060": {
-   "xg": "2026-11-29 18:17"
-  },
-  "5909219": {
-   "segna": "2026-11-29 18:18"
-  },
-  "5846033": {
-   "xg": "2026-11-29 18:19"
-  },
-  "5955132": {},
-  "1000015042": {}
- },
- "checked": {
-  "5868566": {
-   "t": 1795970604,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5804308": {
-   "t": 1795970908,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5943307": {
-   "t": 1795971023,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5884593": {
-   "t": 1795972520,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5796398": {
-   "t": 1795972580,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5105060": {
-   "t": 1795972655,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5909219": {
-   "t": 1795972698,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": true,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5846033": {
-   "t": 1795972767,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "5955132": {
-   "t": 1795972822,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1000015042": {
-   "t": 1795972878,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  }
- },
- "live_count": 0,
+ "sent": {},
+ "checked": {},
+ "live_count": 43,
  "candidates_last": 0,
- "requests_last": 1,
- "last_write": "2026-12-01 07:21",
- "last_write_ts": 1796106070,
+ "requests_last": 0,
+ "last_write": "2026-12-02 21:08",
+ "last_write_ts": 1796242126,
  "telegram": {
   "last_try": "2026-11-29 23:54",
   "ok": true,
