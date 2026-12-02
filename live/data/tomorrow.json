@@ -1,23 +1,23 @@
 {
- "date": "2026-12-01",
- "generated_at": "2026-11-30 23:52",
+ "date": "2026-12-03",
+ "generated_at": "2026-12-02 21:09",
  "partial": false,
  "stats": {
-  "matches_day": 138,
-  "candidates": 67,
-  "evaluated": 67,
-  "qualified": 24,
+  "matches_day": 137,
+  "candidates": 44,
+  "evaluated": 44,
+  "qualified": 9,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 4,
-   "xg": 19,
+   "storico": 2,
+   "xg": 7,
    "segna": 0,
-   "subisce": 2,
+   "subisce": 1,
    "mai00": 0
   },
-  "requests": 462,
-  "seconds": 113
+  "requests": 0,
+  "seconds": 4
  },
  "skipped_leagues": {},
  "rules": {
@@ -35,33 +35,216 @@
  },
  "matches": [
   {
-   "matchId": 5975463,
-   "kickoff": "18:00",
-   "kickoff_utc": "2026-12-01T17:00:00.000Z",
-   "league": "Cyprus League",
-   "country": "CYP",
-   "leagueId": 136,
-   "home": "AEK Larnaca",
-   "away": "AEL Limassol",
-   "url": "https://www.fotmob.com/match/5975463",
+   "matchId": 1004632568,
+   "kickoff": "01:30",
+   "kickoff_utc": "2026-12-03T00:30:00Z",
+   "league": "Brasileirão Série A",
+   "country": "BRA",
+   "leagueId": 268,
+   "home": "Gremio",
+   "away": "Mirassol",
+   "url": "https://www.365scores.com/football/match/brasileirao-serie-a-113/gremio-mirassol-1218-1269-113#id=4632568",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.84 (casa 1.51 + ospite 1.32) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.84,
+     "exp_home": 1.51,
+     "exp_away": 1.32,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 37,
+     "scored": 26,
+     "conceded": 27,
+     "no00": 32
+    },
+    "away": {
+     "n": 37,
+     "scored": 26,
+     "conceded": 32,
+     "no00": 36
+    }
+   }
+  },
+  {
+   "matchId": 1004632573,
+   "kickoff": "01:30",
+   "kickoff_utc": "2026-12-03T00:30:00Z",
+   "league": "Brasileirão Série A",
+   "country": "BRA",
+   "leagueId": 268,
+   "home": "Palmeiras",
+   "away": "Coritiba",
+   "url": "https://www.365scores.com/football/match/brasileirao-serie-a-113/palmeiras-coritiba-1222-1212-113#id=4632573",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.78 (casa 1.78 + ospite 1.00) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.78,
+     "exp_home": 1.78,
+     "exp_away": 1.0,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 37,
+     "scored": 31,
+     "conceded": 21,
+     "no00": 32
+    },
+    "away": {
+     "n": 37,
+     "scored": 24,
+     "conceded": 29,
+     "no00": 36
+    }
+   }
+  },
+  {
+   "matchId": 1004632575,
+   "kickoff": "01:30",
+   "kickoff_utc": "2026-12-03T00:30:00Z",
+   "league": "Brasileirão Série A",
+   "country": "BRA",
+   "leagueId": 268,
+   "home": "Vasco da Gama",
+   "away": "Vitoria",
+   "url": "https://www.365scores.com/football/match/brasileirao-serie-a-113/vasco-da-gama-vitoria-1227-1228-113#id=4632575",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.88 (casa 1.88 + ospite 1.00) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.88,
+     "exp_home": 1.88,
+     "exp_away": 1.0,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 37,
+     "scored": 26,
+     "conceded": 31,
+     "no00": 35
+    },
+    "away": {
+     "n": 37,
+     "scored": 26,
+     "conceded": 26,
+     "no00": 35
+    }
+   }
+  },
+  {
+   "matchId": 1004632576,
+   "kickoff": "01:30",
+   "kickoff_utc": "2026-12-03T00:30:00Z",
+   "league": "Brasileirão Série A",
+   "country": "BRA",
+   "leagueId": 268,
+   "home": "Flamengo",
+   "away": "Chapecoense",
+   "url": "https://www.365scores.com/football/match/brasileirao-serie-a-113/flamengo-chapecoense-1215-7387-113#id=4632576",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico",
+    "xg"
+   ],
+   "reasons": {
+    "storico": "Casa: 50 partite di campionato consecutive senza 0-0 (ultimo 0-0: 02/10/2025 vs Cruzeiro); Ospite: 1 0-0 nelle ultime 50 di campionato",
+    "xg": "xG atteso prematch 2.75 (casa 2.03 + ospite 0.71) ≥ 2.7"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 50,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "02/10/2025",
+      "opp": "Cruzeiro",
+      "home": true
+     },
+     "other_zz": 1,
+     "other_n": 50
+    },
+    "xg": {
+     "total": 2.75,
+     "exp_home": 2.03,
+     "exp_away": 0.71,
+     "method": "casa/trasferta",
+     "season": "2026"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 37,
+     "scored": 35,
+     "conceded": 23,
+     "no00": 37
+    },
+    "away": {
+     "n": 37,
+     "scored": 24,
+     "conceded": 34,
+     "no00": 36
+    }
+   }
+  },
+  {
+   "matchId": 1004874823,
+   "kickoff": "01:30",
+   "kickoff_utc": "2026-12-03T00:30:00Z",
+   "league": "División Profesional",
+   "country": "BOL",
+   "leagueId": 144,
+   "home": "Oriente Petrolero",
+   "away": "Bolívar",
+   "url": "https://www.365scores.com/football/match/division-profesional-5055/oriente-petrolero-bolivar-7641-7278-5055#id=4874823",
    "finished": false,
    "score": null,
    "types": [
     "storico"
    ],
    "reasons": {
-    "storico": "Casa: 73 partite di campionato consecutive senza 0-0 (ultimo 0-0: 09/11/2024 @ Enosis Paralimni); Ospite: 1 0-0 nelle ultime 50 di campionato"
+    "storico": "Casa: 55 partite di campionato consecutive senza 0-0 (ultimo 0-0: 04/04/2025 vs Universitario de Vinto); Ospite: 1 0-0 nelle ultime 50 di campionato"
    },
    "info": {
     "storico": {
      "strong": "home",
-     "streak": 73,
+     "streak": 55,
      "complete": true,
      "capped": false,
      "last00": {
-      "date": "09/11/2024",
-      "opp": "Enosis Paralimni",
-      "home": false
+      "date": "04/04/2025",
+      "opp": "Universitario de Vinto",
+      "home": true
      },
      "other_zz": 1,
      "other_n": 50
@@ -69,36 +252,120 @@
    },
    "cur": {
     "home": {
-     "n": 11,
-     "scored": 10,
-     "conceded": 7,
-     "no00": 11
+     "n": 27,
+     "scored": 23,
+     "conceded": 20,
+     "no00": 27
     },
     "away": {
-     "n": 11,
+     "n": 27,
+     "scored": 24,
+     "conceded": 19,
+     "no00": 26
+    }
+   }
+  },
+  {
+   "matchId": 1004789413,
+   "kickoff": "15:40",
+   "kickoff_utc": "2026-12-03T14:40:00Z",
+   "league": "Saudi League",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Al Shabab Riyadh",
+   "away": "Al Ettifaq",
+   "url": "https://www.365scores.com/football/match/saudi-league-649/al-shabab-riyadh-al-ettifaq-8945-8943-649#id=4789413",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.16 (casa 1.65 + ospite 1.51) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.16,
+     "exp_home": 1.65,
+     "exp_away": 1.51,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 12,
      "scored": 9,
      "conceded": 8,
+     "no00": 10
+    },
+    "away": {
+     "n": 13,
+     "scored": 11,
+     "conceded": 8,
+     "no00": 12
+    }
+   }
+  },
+  {
+   "matchId": 1004789412,
+   "kickoff": "15:45",
+   "kickoff_utc": "2026-12-03T14:45:00Z",
+   "league": "Saudi League",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Al Taawoun",
+   "away": "Abha Club",
+   "url": "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-abha-club-8941-14898-649#id=4789412",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.04 (casa 1.59 + ospite 1.44) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.04,
+     "exp_home": 1.59,
+     "exp_away": 1.44,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 13,
+     "scored": 6,
+     "conceded": 10,
+     "no00": 10
+    },
+    "away": {
+     "n": 12,
+     "scored": 6,
+     "conceded": 11,
      "no00": 11
     }
    }
   },
   {
-   "matchId": 1000015327,
-   "kickoff": "18:45",
-   "kickoff_utc": "2026-12-01T17:45:00.000Z",
-   "league": "Ligat ha'Al",
-   "country": "ISR",
-   "leagueId": 127,
-   "home": "Hapoel Jerusalem FC",
-   "away": "Hapoel Haifa",
-   "url": "https://www.fotmob.com/match/1000015327",
+   "matchId": 1004788687,
+   "kickoff": "18:00",
+   "kickoff_utc": "2026-12-03T17:00:00Z",
+   "league": "Cyta Championship",
+   "country": "CYP",
+   "leagueId": 136,
+   "home": "Krasava Ypsonas",
+   "away": "Nea Salamis",
+   "url": "https://www.365scores.com/football/match/cyta-championship-160/krasava-ypsonas-nea-salamis-67218-7284-160#id=4788687",
    "finished": false,
    "score": null,
    "types": [
     "subisce"
    ],
    "reasons": {
-    "subisce": "Casa ha subito almeno 1 gol in 11/11 partite di campionato 2026/27 (Ospite: 10/11) [solo campionato in corso, min. 9 partite per squadra]"
+    "subisce": "Casa ha subito almeno 1 gol in 11/11 partite di campionato 2026/27 (Ospite: 9/11) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "subisce": {
@@ -107,973 +374,65 @@
      "strong_k": 11,
      "strong_n": 11,
      "strong_pct": 100,
-     "other_k": 10,
+     "other_k": 9,
      "other_n": 11,
-     "other_pct": 91
+     "other_pct": 82
     }
    },
    "cur": {
     "home": {
      "n": 11,
-     "scored": 9,
+     "scored": 8,
      "conceded": 11,
      "no00": 11
     },
     "away": {
      "n": 11,
      "scored": 8,
-     "conceded": 10,
+     "conceded": 9,
      "no00": 10
     }
    }
   },
   {
-   "matchId": 5837297,
-   "kickoff": "20:00",
-   "kickoff_utc": "2026-12-01T19:00:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Leyton Orient",
-   "away": "Peterborough United",
-   "url": "https://www.fotmob.com/match/5837297",
+   "matchId": 1004789419,
+   "kickoff": "18:30",
+   "kickoff_utc": "2026-12-03T17:30:00Z",
+   "league": "Saudi League",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Al Hilal Riyadh",
+   "away": "Diriyah",
+   "url": "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-diriyah-5457-13801-649#id=4789419",
    "finished": false,
    "score": null,
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.21 (casa 1.58 + ospite 1.63) ≥ 2.7"
+    "xg": "xG atteso prematch 3.81 (casa 2.37 + ospite 1.45) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.21,
-     "exp_home": 1.58,
-     "exp_away": 1.63,
+     "total": 3.81,
+     "exp_home": 2.37,
+     "exp_away": 1.45,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }
    },
    "cur": {
     "home": {
-     "n": 15,
-     "scored": 12,
-     "conceded": 9,
-     "no00": 14
-    },
-    "away": {
-     "n": 15,
-     "scored": 9,
-     "conceded": 13,
-     "no00": 14
-    }
-   }
-  },
-  {
-   "matchId": 5837291,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Barnsley",
-   "away": "Wycombe Wanderers",
-   "url": "https://www.fotmob.com/match/5837291",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.20 (casa 1.60 + ospite 1.59) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.2,
-     "exp_home": 1.6,
-     "exp_away": 1.59,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 11,
-     "conceded": 15,
-     "no00": 15
-    },
-    "away": {
-     "n": 16,
-     "scored": 16,
-     "conceded": 13,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5837292,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Blackpool",
-   "away": "Luton Town",
-   "url": "https://www.fotmob.com/match/5837292",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.21 (casa 1.38 + ospite 1.83) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.21,
-     "exp_home": 1.38,
-     "exp_away": 1.83,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 15
-    },
-    "away": {
-     "n": 16,
-     "scored": 15,
-     "conceded": 14,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5837293,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Bradford City",
-   "away": "Milton Keynes Dons",
-   "url": "https://www.fotmob.com/match/5837293",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.88 (casa 1.48 + ospite 1.41) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.88,
-     "exp_home": 1.48,
-     "exp_away": 1.41,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
+     "n": 12,
      "scored": 11,
      "conceded": 6,
-     "no00": 13
+     "no00": 12
     },
     "away": {
-     "n": 16,
-     "scored": 12,
-     "conceded": 12,
-     "no00": 13
-    }
-   }
-  },
-  {
-   "matchId": 5837294,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Burton Albion",
-   "away": "Wigan Athletic",
-   "url": "https://www.fotmob.com/match/5837294",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.11 (casa 1.53 + ospite 1.58) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.11,
-     "exp_home": 1.53,
-     "exp_away": 1.58,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 14,
-     "no00": 16
-    },
-    "away": {
-     "n": 17,
-     "scored": 9,
-     "conceded": 14,
-     "no00": 15
-    }
-   }
-  },
-  {
-   "matchId": 5837295,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Cambridge United",
-   "away": "Leicester City",
-   "url": "https://www.fotmob.com/match/5837295",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.85 (casa 1.26 + ospite 1.59) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.85,
-     "exp_home": 1.26,
-     "exp_away": 1.59,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 14,
-     "conceded": 15,
-     "no00": 16
-    },
-    "away": {
-     "n": 16,
-     "scored": 14,
-     "conceded": 10,
-     "no00": 15
-    }
-   }
-  },
-  {
-   "matchId": 5837296,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Huddersfield Town",
-   "away": "Stevenage",
-   "url": "https://www.fotmob.com/match/5837296",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.81 (casa 1.70 + ospite 1.11) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.81,
-     "exp_home": 1.7,
-     "exp_away": 1.11,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 14,
-     "conceded": 12,
-     "no00": 15
-    },
-    "away": {
-     "n": 15,
-     "scored": 9,
+     "n": 13,
+     "scored": 8,
      "conceded": 9,
      "no00": 12
-    }
-   }
-  },
-  {
-   "matchId": 5837298,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Mansfield Town",
-   "away": "Stockport County",
-   "url": "https://www.fotmob.com/match/5837298",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.01 (casa 1.35 + ospite 1.66) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.01,
-     "exp_home": 1.35,
-     "exp_away": 1.66,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 15,
-     "scored": 9,
-     "conceded": 12,
-     "no00": 13
-    },
-    "away": {
-     "n": 17,
-     "scored": 14,
-     "conceded": 11,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5837300,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Oxford United",
-   "away": "Sheffield Wednesday",
-   "url": "https://www.fotmob.com/match/5837300",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.10 (casa 1.66 + ospite 1.44) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.1,
-     "exp_home": 1.66,
-     "exp_away": 1.44,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 15,
-     "scored": 14,
-     "conceded": 10,
-     "no00": 14
-    },
-    "away": {
-     "n": 17,
-     "scored": 11,
-     "conceded": 12,
-     "no00": 14
-    }
-   }
-  },
-  {
-   "matchId": 5837301,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Plymouth Argyle",
-   "away": "Bromley",
-   "url": "https://www.fotmob.com/match/5837301",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.10 (casa 1.89 + ospite 1.21) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.1,
-     "exp_home": 1.89,
-     "exp_away": 1.21,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 10,
-     "conceded": 13,
-     "no00": 16
-    },
-    "away": {
-     "n": 16,
-     "scored": 11,
-     "conceded": 14,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5838064,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Barnet",
-   "away": "Rotherham United",
-   "url": "https://www.fotmob.com/match/5838064",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.79 (casa 1.66 + ospite 1.14) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.79,
-     "exp_home": 1.66,
-     "exp_away": 1.14,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 16,
-     "scored": 15,
-     "conceded": 15,
-     "no00": 15
-    },
-    "away": {
-     "n": 16,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 15
-    }
-   }
-  },
-  {
-   "matchId": 5838065,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Cheltenham Town",
-   "away": "Rochdale",
-   "url": "https://www.fotmob.com/match/5838065",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.09 (casa 1.62 + ospite 1.47) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.09,
-     "exp_home": 1.62,
-     "exp_away": 1.47,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 16,
-     "no00": 17
-    },
-    "away": {
-     "n": 17,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5838068,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Gillingham",
-   "away": "Swindon Town",
-   "url": "https://www.fotmob.com/match/5838068",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.96 (casa 1.73 + ospite 1.22) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.96,
-     "exp_home": 1.73,
-     "exp_away": 1.22,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 15
-    },
-    "away": {
-     "n": 17,
-     "scored": 8,
-     "conceded": 15,
-     "no00": 15
-    }
-   }
-  },
-  {
-   "matchId": 5838071,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Northampton Town",
-   "away": "Fleetwood Town",
-   "url": "https://www.fotmob.com/match/5838071",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.89 (casa 1.73 + ospite 1.16) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.89,
-     "exp_home": 1.73,
-     "exp_away": 1.16,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 10,
-     "conceded": 13,
-     "no00": 16
-    },
-    "away": {
-     "n": 17,
-     "scored": 15,
-     "conceded": 12,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5838069,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Grimsby Town",
-   "away": "Colchester United",
-   "url": "https://www.fotmob.com/match/5838069",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.17 (casa 2.24 + ospite 0.94) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.17,
-     "exp_home": 2.24,
-     "exp_away": 0.94,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 12,
-     "no00": 15
-    },
-    "away": {
-     "n": 16,
-     "scored": 12,
-     "conceded": 13,
-     "no00": 15
-    }
-   }
-  },
-  {
-   "matchId": 5838070,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Newport County",
-   "away": "Walsall",
-   "url": "https://www.fotmob.com/match/5838070",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.99 (casa 1.57 + ospite 1.43) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.99,
-     "exp_home": 1.57,
-     "exp_away": 1.43,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 12,
-     "no00": 15
-    },
-    "away": {
-     "n": 15,
-     "scored": 11,
-     "conceded": 7,
-     "no00": 11
-    }
-   }
-  },
-  {
-   "matchId": 5838072,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Oldham Athletic",
-   "away": "Bristol Rovers",
-   "url": "https://www.fotmob.com/match/5838072",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.74 (casa 1.60 + ospite 1.13) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.74,
-     "exp_home": 1.6,
-     "exp_away": 1.13,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 11,
-     "conceded": 13,
-     "no00": 16
-    },
-    "away": {
-     "n": 17,
-     "scored": 12,
-     "conceded": 11,
-     "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 5907150,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "National League North",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Harborough Town FC",
-   "away": "Radcliffe",
-   "url": "https://www.fotmob.com/match/5907150",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: 52 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/10/2025 vs Bedford Town); Casa: 3 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 52,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "18/10/2025",
-      "opp": "Bedford Town",
-      "home": true
-     },
-     "other_zz": 3,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 12,
-     "conceded": 14,
-     "no00": 16
-    },
-    "away": {
-     "n": 18,
-     "scored": 10,
-     "conceded": 16,
-     "no00": 18
-    }
-   }
-  },
-  {
-   "matchId": 5953535,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-01T19:45:00.000Z",
-   "league": "Southern Premier Division Central",
-   "country": "ENG",
-   "leagueId": 8947,
-   "home": "Alvechurch",
-   "away": "Hitchin Town",
-   "url": "https://www.fotmob.com/match/5953535",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: 61 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/04/2024 vs Stourbridge); Casa: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 61,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "27/04/2024",
-      "opp": "Stourbridge",
-      "home": true
-     },
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 18,
-     "scored": 13,
-     "conceded": 11,
-     "no00": 16
-    },
-    "away": {
-     "n": 19,
-     "scored": 14,
-     "conceded": 17,
-     "no00": 19
-    }
-   }
-  },
-  {
-   "matchId": 5837302,
-   "kickoff": "21:00",
-   "kickoff_utc": "2026-12-01T20:00:00.000Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Reading",
-   "away": "Doncaster Rovers",
-   "url": "https://www.fotmob.com/match/5837302",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.29 (casa 2.08 + ospite 1.21) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.29,
-     "exp_home": 2.08,
-     "exp_away": 1.21,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 12,
-     "conceded": 12,
-     "no00": 15
-    },
-    "away": {
-     "n": 15,
-     "scored": 12,
-     "conceded": 11,
-     "no00": 14
-    }
-   }
-  },
-  {
-   "matchId": 5795539,
-   "kickoff": "21:00",
-   "kickoff_utc": "2026-12-01T20:00:00.000Z",
-   "league": "Premier League",
-   "country": "ENG",
-   "leagueId": 47,
-   "home": "Coventry City",
-   "away": "Ipswich Town",
-   "url": "https://www.fotmob.com/match/5795539",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg",
-    "subisce"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.32 (casa 1.81 + ospite 1.50) ≥ 2.7",
-    "subisce": "Ospite ha subito almeno 1 gol in 12/12 partite di campionato 2026/27 (Casa: 11/12) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "xg": {
-     "total": 3.32,
-     "exp_home": 1.81,
-     "exp_away": 1.5,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    },
-    "subisce": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 12,
-     "strong_n": 12,
-     "strong_pct": 100,
-     "other_k": 11,
-     "other_n": 12,
-     "other_pct": 92
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 12,
-     "scored": 6,
-     "conceded": 11,
-     "no00": 12
-    },
-    "away": {
-     "n": 12,
-     "scored": 9,
-     "conceded": 12,
-     "no00": 12
-    }
-   }
-  },
-  {
-   "matchId": 1000022388,
-   "kickoff": "22:15",
-   "kickoff_utc": "2026-12-01T21:15:00.000Z",
-   "league": "Primera División",
-   "country": "BOL",
-   "leagueId": 144,
-   "home": "Real Tomayapo",
-   "away": "Guabirá",
-   "url": "https://www.fotmob.com/match/1000022388",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: almeno 57 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 3 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 57,
-     "complete": false,
-     "capped": false,
-     "last00": null,
-     "other_zz": 3,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 27,
-     "scored": 17,
-     "conceded": 20,
-     "no00": 25
-    },
-    "away": {
-     "n": 27,
-     "scored": 21,
-     "conceded": 23,
-     "no00": 27
     }
    }
   }
