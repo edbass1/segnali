@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Scanner segnali live (FotMob) -> Telegram + storico in live/data/.
+"""Scanner segnali live (365Scores) -> Telegram + storico in live/data/.
 
 Uso:
   python scanner/scan.py                 # scansione normale (cron)
@@ -17,7 +17,7 @@ Solo libreria standard Python 3.
 import argparse, concurrent.futures, datetime, difflib, html, json, os, re, sys, threading, time, unicodedata, urllib.parse, urllib.request, urllib.error
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import s365  # FotMob -> 365Scores (dicembre 2026)
+import s365  # Fonte live e dati correnti: 365Scores
 
 # ============================ CONFIG ============================
 CFG = {
@@ -55,7 +55,7 @@ CFG = {
     "DAILY_BUDGET_MIN": 45,      # tempo massimo di calcolo: poi scrive il file parziale
     "DAILY_DELAY": 0.25,         # pausa extra tra una partita e l'altra (s)
     "DAILY_SAVE_EVERY": 25,
-    "DAILY_WORKERS": 4,          # partite valutate in parallelo (richieste FotMob contemporanee)      # salva la cache ogni N partite (job interrotto = lavoro non perso)
+    "DAILY_WORKERS": 4,          # partite valutate in parallelo (richieste 365Scores contemporanee)      # salva la cache ogni N partite (job interrotto = lavoro non perso)
 }
 DEFAULT_CHAT_ID = "621551511"
 EXCLUDE_NAME_RE = re.compile(
@@ -69,7 +69,7 @@ EXCLUDE_RESERVE_TEAMS = True     # esclude squadre riserve/B (es. "Brann 2", "Jo
 ODDS_BOOKMAKER = "paddypower"        # uso interno: il bookmaker non viene mai mostrato
 ODDS_MARKET = "alternate_totals"     # 1 credito per chiamata
 ODDS_TIME_TOL_H = 3                  # tolleranza orario d'inizio per abbinare l'evento
-# lega FotMob (id) -> sport key The Odds API (solo campionati nazionali)
+# ID legacy dei campionati -> sport key The Odds API (solo campionati nazionali)
 ODDS_SPORT = {
     112: "soccer_argentina_primera_division", 113: "soccer_australia_aleague", 38: "soccer_austria_bundesliga",
     40: "soccer_belgium_first_div", 268: "soccer_brazil_campeonato", 8814: "soccer_brazil_serie_b",
@@ -96,10 +96,9 @@ CACHE_DIR = os.path.join(ROOT, "scanner", ".cache")
 CACHE_F = os.path.join(CACHE_DIR, "cache.json")
 TODAY_F = os.path.join(DATA, "today.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-FM = "https://www.fotmob.com/api/data"   # non più usato: FotMob risponde 401 dal 1/12/2026
 _STORE = []
 def store():
-    """Archivio FotMob congelato + partite nuove 365Scores (scanner/s365.py)."""
+    """Archivio storico congelato + partite nuove 365Scores (scanner/s365.py)."""
     with _LOCK:
         if not _STORE: _STORE.append(s365.Store())
         return _STORE[0]
@@ -162,7 +161,7 @@ def prune_cache():
         L = lim.get(b, 86400 * 30)
         for k in [k for k, e in d.items() if ts() - e["t"] > L]: del d[k]
 
-# ---------------------------------------------------------------- FotMob helpers
+# ---------------------------------------------------------------- compatibilità archivio storico
 def season_year(s):
     m = re.match(r"(\d{4})", str(s or "")); return int(m.group(1)) if m else 0
 
@@ -228,7 +227,7 @@ def _team_index():
         return _TEAMIDX
 
 def _team_history(tid):
-    """Storico campionato: storico FotMob congelato (o stagioni congelate) + stagione corrente (FotMob + 365)."""
+    """Storico campionato: archivio storico congelato + stagione corrente aggiornata da 365Scores."""
     k = f"team|{tid}"
     if k in _RUNCACHE: return _RUNCACHE[k]
     st, tid = store(), int(tid)
@@ -401,7 +400,7 @@ def evaluate(md, force=False):
     league_ids = {lid} | {m[8] for m in hh["matches"]} | {m[8] for m in ha["matches"]}
     h2h = []
     seen_h2h = set()
-    for m in hh["matches"]:   # H2H ricostruito dallo storico (FotMob congelato + 365)
+    for m in hh["matches"]:   # H2H ricostruito dallo storico conservato + 365Scores
         if {int(m[2]), int(m[4])} != {hid, aid} or m[8] not in league_ids: continue
         if m[0][:10] in seen_h2h: continue
         seen_h2h.add(m[0][:10])
@@ -460,7 +459,7 @@ def live_snapshot(md):
             "big": pair("big_chance"), "box": pair("touches_opp_box"), "corners": pair("corners"), "red": red}
 
 def live_snapshot_365(m):
-    """Statistiche live 365Scores nello stesso formato di live_snapshot (FotMob)."""
+    """Statistiche live 365Scores nello stesso formato interno usato dallo scanner."""
     st = m.get("status") or {}
     snap = {"minute": live_minute(st), "phase": re.sub(r"[^\w+' ]", "", str((st.get("liveTime") or {}).get("short") or "")),
             "finished": bool(st.get("finished")), "score": st.get("scoreStr"), "xg": None, "poss": None, "shots": None,
@@ -766,7 +765,7 @@ def resolve_pending(signals, lm, dry):
             except Exception: st = None
         if not st:
             if int(s["matchId"]) < s365.OFF and ts() - s.get("ts", 0) > CFG["PENDING_GIVEUP_H"] * 3600:
-                s["status"] = "void"; s["void_reason"] = "FotMob non più leggibile (401)"; changed = True
+                s["status"] = "void"; s["void_reason"] = "partita precedente alla migrazione: esito non più verificabile"; changed = True
             continue
         if st.get("cancelled"):
             s["status"] = "void"; changed = True; continue
@@ -789,7 +788,7 @@ def resolve_pending(signals, lm, dry):
     return changed
 
 def add_daily_catchup_matches(lm, state):
-    """Recupera partite candidate prematch se FotMob le omette dalla lista live.
+    """Recupera partite candidate prematch se il feed live 365Scores le omette.
     Consulta matchDetails solo vicino alla finestra 60-70', senza inviare alert retroattivi."""
     day = now_utc().astimezone(ROME).strftime("%Y-%m-%d")
     daily_data = load_json(TODAY_F, {})
@@ -1104,7 +1103,7 @@ def main():
         elif a.test: test(a.test, send=a.send, odds=a.odds)
         else:
             try: scan(dry=a.dry_run)
-            except Exception as e:   # errore di rete/FotMob: non far fallire il workflow, riprova al prossimo giro
+            except Exception as e:   # errore di rete/365Scores: non far fallire il workflow, riprova al prossimo giro
                 log(f"ERRORE scansione: {type(e).__name__}: {e}")
     finally:
         prune_cache(); save_json(CACHE_F, CACHE, compact=True)

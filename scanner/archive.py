@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Archivio completo giornaliero FotMob: aggiorna risultati, intervallo e storico per data."""
+"""Archivio completo giornaliero da 365Scores, mantenendo lo storico già salvato."""
 import datetime, json, os, re, sys, time, urllib.request, urllib.error
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import s365  # FotMob risponde 401 dal 1/12/2026: partite e intervalli da 365Scores
+import s365  # Fonte corrente: 365Scores
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "live", "data")
 ARCHIVE = os.path.join(DATA, "archive")
 INDEX = os.path.join(ARCHIVE, "index.json")
 TODAY = os.path.join(DATA, "today.json")
-FM = "https://www.fotmob.com/api/data"
 ROME = ZoneInfo("Europe/Rome")
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
 # Allineato ai criteri dello scanner: solo campionati nazionali senior maschili.
@@ -99,7 +98,7 @@ def halftime_score(md):
         is_goal = bool(ev.get("isGoal")) or "goal" in typ or "goal" in str(ev.get("type", "")).lower()
         if not is_goal: continue
         found_goal = True
-        # FotMob events commonly use isHome; own goals are still credited to the other side.
+        # Gli eventi storici usano isHome; gli autogol sono attribuiti alla squadra avversaria.
         home = bool(ev.get("isHome", ev.get("home", False)))
         own = bool(ev.get("ownGoal")) or "own goal" in typ
         if own: home = not home
