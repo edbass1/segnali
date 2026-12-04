@@ -1,0 +1,52 @@
+name: Migration 365Scores checks
+
+on:
+  push:
+    branches: [migrazione-365scores]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Python syntax
+        run: python -m compileall -q scanner
+      - name: JavaScript syntax
+        run: |
+          node --check js/app.js
+          node --check js/logic.mjs
+      - name: 365Scores archive and mapping smoke test
+        run: python scanner/s365.py report
+      - name: Scanner import smoke test
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "scanner")
+          import s365
+          store = s365.Store()
+          assert store.league_ids(), "No historical leagues loaded"
+          assert store.map.get("teams"), "365Scores team map is empty"
+          print("Loaded", len(store.league_ids()), "historical leagues")
+          print("Mapped", sum(len(v) for v in store.map["teams"].values()), "365Scores teams")
+          PY
+      - name: Verify preserved historical archives and no FotMob API calls
+        run: |
+          test -s data/fotmob/frozen_cache.json.gz
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          paths = [Path("js/app.js"), Path("scanner/scan.py"), Path("scanner/s365.py"), Path("scanner/archive.py")]
+          for path in paths:
+              text = path.read_text(encoding="utf-8")
+              assert "www.fotmob.com/api" not in text, f"FotMob API call remains in {path}"
+          print("Historical cache preserved; no FotMob API endpoint in current code.")
+          PY
