@@ -4,7 +4,7 @@
 - `live/data/signals.json` – storico segnali (scritto dallo scanner)
 - `live/data/state.json` – ultima scansione, regole, partite già notificate
 - `live/data/today.json` – "📅 Partite del giorno": partite di campionato di oggi che soddisfano già i requisiti prematch di almeno un segnale (generato ogni notte a mezzanotte italiana)
-- `scanner/scan.py` – scanner FotMob (solo stdlib). Config in cima al file.
+- `scanner/scan.py` – scanner live 365Scores (solo stdlib). Config in cima al file.
 - `.github/workflows/scan.yml` – cron ogni 5 minuti + avvio manuale
 - `.github/workflows/daily.yml` – partite del giorno: cron 22:00 e 23:00 UTC, lavora solo quando a Roma è mezzanotte (gestisce ora legale/solare) + avvio manuale (opzionale una data YYYYMMDD). Calcolo senza bloccare lo scanner, commit nello stesso concurrency group dello scanner. Niente Telegram, niente The Odds API.
 
@@ -20,10 +20,15 @@ Test locali:
     python3 scanner/scan.py --test 5781783       # valuta forzatamente una partita
     python3 scanner/scan.py --test 5781783 --send  # + invia 1 messaggio 🧪 TEST
 
-## Dal 2 dicembre 2026: 365Scores al posto di FotMob
-FotMob risponde 401 (header firmato `x-mas`) e non viene aggirato. Versione "intermedia":
-- `data/fotmob/<lid>.json` e `data/fotmob/frozen_cache.json.gz` = archivio FotMob **congelato** (stagione corrente fino al 1/12/2026, stagioni passate e storici squadre recuperati dalle cache delle Actions con `scanner/freeze_cache.py`).
-- `scanner/s365.py update` (nel workflow "Archivio completo", ogni 30 min) abbina campionati e squadre 365Scores agli id FotMob per nome e scrive le partite nuove in `data/s365/<lid>.json` (stesso formato) + `data/s365/map.json` (abbinamenti e non abbinati). `python scanner/s365.py report` mostra la copertura.
-- Abbinamenti manuali: `scanner/aliases_365.json` (`comps`: id competizione 365 -> id campionato FotMob o null; `teams`: id squadra 365 -> id squadra FotMob).
-- Live e partite del giorno: 365Scores; le partite nuove hanno `matchId` = 1000000000 + id 365Scores. `--test` accetta l'id 365Scores.
-- Limiti: solo i campionati presenti nell'archivio FotMob; xG di 365Scores solo nei campionati principali; storici delle squadre senza voce congelata ricostruiti dalle stagioni in cache.
+## Migrazione a 365Scores
+
+365Scores è la fonte per ricerca delle squadre, calendario, risultati, partite live e dettagli delle nuove partite. Il workflow "Archivio completo" aggiorna ogni 30 minuti:
+- `data/s365/<lid>.json`: risultati e dettagli delle partite nuove, inclusi i minuti dei gol quando verificati.
+- `data/s365/map.json`: abbinamenti tra identificativi 365Scores e identificativi storici usati dall'archivio.
+- `js/app.js` cerca le squadre nell'indice 365Scores e non interroga più API FotMob.
+
+Per non perdere i dati già raccolti, `data/fotmob/` e `frozen_cache.json.gz` restano conservati come archivio storico statico: non vengono interrogati online né aggiornati da FotMob. Gli ID storici restano temporaneamente come chiavi di compatibilità per unire le partite vecchie con quelle nuove; non sono la fonte dei dati correnti.
+
+Gli abbinamenti manuali sono in `scanner/aliases_365.json` (`comps`: id competizione 365 -> id storico; `teams`: id squadra 365 -> id storico). `python scanner/s365.py report` mostra la copertura.
+
+Limiti da verificare nei test: la migrazione mantiene solo i campionati già rappresentati nell'archivio e associati in `map.json`; gli xG forniti da 365Scores non sono disponibili in tutti i campionati. Per le partite nuove, i minuti dei gol vengono usati solo quando il dettaglio 365Scores è coerente con il punteggio finale.
