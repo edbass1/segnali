@@ -152,7 +152,7 @@ async function leagueFromArchive(id) {
   };
 }
 async function getLeague(id) {
-  const key = 'sg:l:' + id;
+  const key = 'sg:365:l:' + id;
   const hit = cacheGet(key);
   if (hit) return hit;
   // Calendari e risultati correnti sono aggiornati dal processo 365Scores.
@@ -165,7 +165,7 @@ async function getLeague(id) {
 async function getDetail(mid) {
   // I dettagli dei match nuovi sono salvati nell'archivio 365Scores;
   // per lo storico si usano i dettagli congelati. Nessuna richiesta a FotMob.
-  const key = 'sg:m:' + mid;
+  const key = 'sg:365:m:' + mid;
   const hit = cacheGet(key);
   if (hit) return hit;
   const out = { ok: false, goals: [], sc: null, xg: null, unavailable: true };
