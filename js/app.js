@@ -9,7 +9,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const n1 = x => x == null || !isFinite(x) ? '–' : (Math.round(x * 10) / 10).toFixed(1).replace('.', ',');
 const n2 = x => x == null || !isFinite(x) ? '–' : Number(x).toFixed(2).replace('.', ',');
 const pct = x => x == null || !isFinite(x) ? '–' : Math.round(x * 100) + '%';
-const API = 'https://www.fotmob.com/api/data/';
+const S365_MAP = 'data/s365/map.json';
+let _s365MapPromise = null;
 
 const EX45 = `🇮🇹 Serie A (6th vs 18th)
 Como vs Venezia
@@ -56,29 +57,37 @@ function cacheGet(k) {
 function cacheSet(k, v, ttl) {
   try { localStorage.setItem(k, JSON.stringify({ e: ttl ? Date.now() + ttl : 0, v })); } catch (e) {}
 }
-async function getJSON(url) {
-  let last;
-  for (let i = 0; i < 3; i++) {
-    try {
-      const r = await fetch(i ? url + (url.includes('?') ? '&' : '?') + '_=' + i : url);
-      if (!r.ok) { const er = new Error('FotMob HTTP ' + r.status); er.status = r.status; throw er; }
-      return await r.json();
-    } catch (e) { last = e; if (e.status === 401 || e.status === 403) break; await new Promise(res => setTimeout(res, 400 * (i + 1))); }
+async function load365Map() {
+  if (!_s365MapPromise) {
+    _s365MapPromise = fetch(S365_MAP, { cache: 'no-cache' }).then(r => {
+      if (!r.ok) throw new Error('Archivio squadre 365Scores non disponibile (HTTP ' + r.status + ')');
+      return r.json();
+    }).catch(e => { _s365MapPromise = null; throw e; });
   }
-  throw last;
+  return _s365MapPromise;
 }
 async function searchTeams(term) {
   const q = String(term || '').trim();
-  const key = 'sg:s:' + q.toLowerCase();
+  const key = 'sg:365:s:' + q.toLowerCase();
   const hit = cacheGet(key);
   if (hit) return hit;
-  const d = await getJSON(API + 'search/suggest?term=' + encodeURIComponent(q));
+  const map = await load365Map();
+  const leagueNames = new Map();
+  Object.values(map.comps || {}).forEach(c => {
+    if (c && c.lid && c.name && !leagueNames.has(String(c.lid))) leagueNames.set(String(c.lid), c.name);
+  });
   const res = new Map();
-  (Array.isArray(d) ? d : []).forEach(g => (g.suggestions || []).forEach(s => {
-    if (s.type === 'team' && !res.has(String(s.id))) res.set(String(s.id), { id: String(s.id), name: s.name, leagueId: s.leagueId != null ? String(s.leagueId) : '', leagueName: s.leagueName || '' });
-  }));
+  Object.entries(map.teams || {}).forEach(([lid, teams]) => {
+    Object.entries(teams || {}).forEach(([, entry]) => {
+      if (!entry || !entry.id) return;
+      const id = String(entry.id), name = entry.n || entry.fm;
+      if (!name) return;
+      const k = id + '|' + lid;
+      if (!res.has(k)) res.set(k, { id, name, leagueId: String(lid), leagueName: leagueNames.get(String(lid)) || '' });
+    });
+  });
   const out = [...res.values()];
-  cacheSet(key, out, 24 * 3600e3);
+  cacheSet(key, out, 12 * 3600e3);
   return out;
 }
 function parseScore(st) {
@@ -162,32 +171,13 @@ async function getLeague(id) {
   return out;
 }
 async function getDetail(mid) {
+  // I dettagli dei match nuovi sono salvati nell'archivio 365Scores;
+  // per lo storico si usano i dettagli congelati. Nessuna richiesta a FotMob.
   const key = 'sg:m:' + mid;
   const hit = cacheGet(key);
   if (hit) return hit;
-  const d = await getJSON(API + 'matchDetails?matchId=' + encodeURIComponent(mid));
-  const hd = d.header || {};
-  const evs = ((((d.content || {}).matchFacts || {}).events || {}).events) || [];
-  const goals = evs.filter(e => e.type === 'Goal').map(e => [e.time | 0, e.overloadTime | 0, e.isHome ? 1 : 0]);
-  const sc = parseScore(hd.status || {});
-  let ok = false;
-  if (sc) {
-    const gh = goals.filter(x => x[2]).length, ga = goals.length - gh;
-    ok = gh === sc[0] && ga === sc[1];
-  }
-  const per = (((d.content || {}).stats || {}).Periods) || {};
-  const xgOf = k => {
-    const P = per[k]; if (!P) return null;
-    for (const gr of P.stats || []) for (const x of (gr && gr.stats) || []) {
-      if (x && x.key === 'expected_goals' && x.stats && x.stats[0] != null && x.stats[1] != null) {
-        const a = parseFloat(x.stats[0]), b = parseFloat(x.stats[1]);
-        if (isFinite(a) && isFinite(b)) return [a, b];
-      }
-    }
-    return null;
-  };
-  const out = { ok, goals, sc, xg: xgOf('All') };
-  cacheSet(key, out, ok ? 30 * 86400e3 : 3600e3);
+  const out = { ok: false, goals: [], sc: null, xg: null, unavailable: true };
+  cacheSet(key, out, 6 * 3600e3);
   return out;
 }
 async function pool(items, n, fn) {
