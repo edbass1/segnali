@@ -38,6 +38,8 @@ jobs:
           print("Loaded", len(store.league_ids()), "historical leagues")
           print("Mapped", sum(len(v) for v in store.map["teams"].values()), "365Scores teams")
           PY
+      - name: 365Scores live feed dry-run
+        run: python scanner/scan.py --dry-run
       - name: Verify preserved historical archives and no FotMob API calls
         run: |
           test -s data/fotmob/frozen_cache.json.gz
