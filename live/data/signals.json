@@ -11169,5 +11169,69 @@
   },
   "telegram": true,
   "resolved": "2026-12-02 23:04"
+ },
+ {
+  "id": "1004735484-xg",
+  "type": "xg",
+  "time": "2026-12-04 21:17",
+  "ts": 1796415460,
+  "league": "Ligue 2",
+  "country": "FRA",
+  "leagueId": 110,
+  "home": "Dijon",
+  "away": "Sochaux",
+  "matchId": 1004735484,
+  "reason": "xG atteso prematch 3.17 (casa 1.72 + ospite 1.46) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    84,
+    16
+   ],
+   "shots": [
+    8,
+    3
+   ],
+   "sot": [
+    2,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    9,
+    0
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/ligue-2-36/dijon-sochaux-502-483-36#id=4735484",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.174,
+   "exp_home": 1.719,
+   "exp_away": 1.455,
+   "h_for": 1.76,
+   "h_ag": 1.925,
+   "a_for": 0.986,
+   "a_ag": 1.677,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
