@@ -1,9 +1,9 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04 17:19",
+ "generated_at": "2026-12-04 23:28",
  "partial": false,
  "stats": {
-  "matches_day": 242,
+  "matches_day": 240,
   "candidates": 98,
   "evaluated": 98,
   "qualified": 30,
@@ -320,8 +320,8 @@
    "home": "Gloria Popești-Leordeni",
    "away": "Concordia Chiajna",
    "url": "https://www.365scores.com/football/match/liga-2-5513/gloria-popesti-leordeni-concordia-chiajna-21119-8526-5513#id=4784593",
-   "finished": false,
-   "score": "3-0",
+   "finished": true,
+   "score": "3-1",
    "types": [
     "segna"
    ],
@@ -365,7 +365,7 @@
    "home": "BKMA Yerevan",
    "away": "Gandzasar Kapan",
    "url": "https://www.365scores.com/football/match/premier-league-5640/bkma-yerevan-gandzasar-kapan-66465-9319-5640#id=4759546",
-   "finished": false,
+   "finished": true,
    "score": "0-0",
    "types": [
     "subisce"
@@ -410,8 +410,8 @@
    "home": "Al Ahli Jeddah",
    "away": "Al Faysaly",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-faysaly-8946-8949-649#id=4789418",
-   "finished": false,
-   "score": "2-0",
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -452,7 +452,7 @@
    "home": "Al Sailiya",
    "away": "Al Duhail",
    "url": "https://www.365scores.com/football/match/doha-bank-stars-league-408/al-sailiya-al-duhail-6991-8329-408#id=4894480",
-   "finished": false,
+   "finished": true,
    "score": "1-2",
    "types": [
     "subisce",
@@ -509,8 +509,8 @@
    "home": "Wieczysta Krakow",
    "away": "Korona Kielce",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/wieczysta-krakow-korona-kielce-77656-2212-153#id=4736322",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -551,8 +551,8 @@
    "home": "Energie Cottbus",
    "away": "Osnabrück",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/energie-cottbus-osnabruck-9914-360-26#id=4757593",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -593,8 +593,8 @@
    "home": "Arminia Bielefeld",
    "away": "Dynamo Dresden",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/arminia-bielefeld-dynamo-dresden-345-396-26#id=4757594",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -635,8 +635,8 @@
    "home": "Molde",
    "away": "Viking",
    "url": "https://www.365scores.com/football/match/eliteserien-131/molde-viking-1983-1980-131#id=4637256",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-5",
    "types": [
     "storico",
     "xg"
@@ -692,8 +692,8 @@
    "home": "SCR Altach",
    "away": "Red Bull Salzburg",
    "url": "https://www.365scores.com/football/match/bundesliga-111/scr-altach-red-bull-salzburg-1745-1739-111#id=4747914",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-6",
    "types": [
     "xg"
    ],
@@ -734,8 +734,8 @@
    "home": "RFC Liege",
    "away": "K.S.C. Lokeren-Temse",
    "url": "https://www.365scores.com/football/match/challenger-pro-league-6142/rfc-liege-k.s.c.-lokeren-temse-26502-1180-6142#id=4740392",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -776,8 +776,8 @@
    "home": "Vitesse",
    "away": "VVV-Venlo",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/vitesse-vvv-venlo-697-704-58#id=4734153",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-3",
    "types": [
     "storico"
    ],
@@ -824,8 +824,8 @@
    "home": "TOP Oss",
    "away": "Almere City",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/top-oss-almere-city-716-7647-58#id=4734154",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "storico"
    ],
@@ -872,8 +872,8 @@
    "home": "Telstar",
    "away": "Groningen",
    "url": "https://www.365scores.com/football/match/eredivisie-57/telstar-groningen-719-692-57#id=4734501",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -914,8 +914,8 @@
    "home": "Grenoble",
    "away": "Guingamp",
    "url": "https://www.365scores.com/football/match/ligue-2-36/grenoble-guingamp-487-496-36#id=4735482",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -956,8 +956,8 @@
    "home": "Dijon",
    "away": "Sochaux",
    "url": "https://www.365scores.com/football/match/ligue-2-36/dijon-sochaux-502-483-36#id=4735484",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -998,8 +998,8 @@
    "home": "FC Annecy",
    "away": "Laval",
    "url": "https://www.365scores.com/football/match/ligue-2-36/fc-annecy-laval-16743-5434-36#id=4735487",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-3",
    "types": [
     "xg"
    ],
@@ -1040,8 +1040,8 @@
    "home": "Bayern Munich",
    "away": "SC Paderborn 07",
    "url": "https://www.365scores.com/football/match/bundesliga-25/bayern-munich-sc-paderborn-07-331-366-25#id=4755326",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1082,8 +1082,8 @@
    "home": "Zaglebie Lubin",
    "away": "Wisla Krakow",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/zaglebie-lubin-wisla-krakow-2213-2208-153#id=4736316",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1124,8 +1124,8 @@
    "home": "Pisa",
    "away": "Sampdoria",
    "url": "https://www.365scores.com/football/match/serie-b-18/pisa-sampdoria-248-230-18#id=4784275",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -1166,8 +1166,8 @@
    "home": "Trefelin",
    "away": "Cardiff Metropolitan",
    "url": "https://www.365scores.com/football/match/cymru-premier-5577/trefelin-cardiff-metropolitan-22664-17007-5577#id=4758103",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "subisce"
    ],
@@ -1211,8 +1211,8 @@
    "home": "Toulouse",
    "away": "PSG",
    "url": "https://www.365scores.com/football/match/ligue-1-35/toulouse-psg-482-480-35#id=4735183",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1253,8 +1253,8 @@
    "home": "Bologna",
    "away": "AS Roma",
    "url": "https://www.365scores.com/football/match/serie-a-17/bologna-as-roma-245-225-17#id=4732610",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1295,8 +1295,8 @@
    "home": "Sheffield Utd",
    "away": "West Ham United",
    "url": "https://www.365scores.com/football/match/championship-1/sheffield-utd-west-ham-united-20-113-1#id=4745996",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1337,8 +1337,8 @@
    "home": "Sporting CP",
    "away": "Maritimo",
    "url": "https://www.365scores.com/football/match/liga-portugal-73/sporting-cp-maritimo-890-892-73#id=4757222",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "storico"
    ],
