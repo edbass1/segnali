@@ -87,7 +87,7 @@ async function searchTeams(term) {
     });
   });
   const out = [...res.values()];
-  cacheSet(key, out, 12 * 3600e3);
+  cacheSet(key, out, 30 * 60e3);
   return out;
 }
 function parseScore(st) {
