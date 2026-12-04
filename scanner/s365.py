@@ -478,16 +478,25 @@ def update(days_back=4, days_fwd=4, max_new=600, budget_s=900):
                 oldest = tms if oldest is None else min(oldest, tms)
                 if g.get("statusGroup") != 4 or tms < cut: continue
                 key = str(OFF + int(g["id"]))
-                if key in doc["matches"]: continue
-                hid, aid = st.team_for(lid, g["homeCompetitor"]), st.team_for(lid, g["awayCompetitor"])
-                if not hid or not aid: continue
-                dkey = (datetime.datetime.fromtimestamp(tms / 1000, datetime.timezone.utc).strftime("%Y-%m-%d"), hid, aid)
-                if dkey in frozen_keys: continue
-                sc = score_of(g)
-                if not sc: continue
-                rec = {"t": int(tms), "h": hid, "a": aid, "hn": st.league_teams(lid).get(hid) or g["homeCompetitor"]["name"],
-                       "an": st.league_teams(lid).get(aid) or g["awayCompetitor"]["name"], "hg": sc[0], "ag": sc[1],
-                       "ok": False, "goals": [], "xg": None, "g365": int(g["id"])}
+                existing = doc["matches"].get(key)
+                if existing and existing.get("ok"): continue
+                if existing:
+                    attempts = int(existing.get("detailAttempts") or 0)
+                    last_try = float(existing.get("detailTry") or 0)
+                    if attempts >= 8 or time.time() - last_try < 30 * 60: continue
+                    rec = existing
+                else:
+                    hid, aid = st.team_for(lid, g["homeCompetitor"]), st.team_for(lid, g["awayCompetitor"])
+                    if not hid or not aid: continue
+                    dkey = (datetime.datetime.fromtimestamp(tms / 1000, datetime.timezone.utc).strftime("%Y-%m-%d"), hid, aid)
+                    if dkey in frozen_keys: continue
+                    sc = score_of(g)
+                    if not sc: continue
+                    rec = {"t": int(tms), "h": hid, "a": aid, "hn": st.league_teams(lid).get(hid) or g["homeCompetitor"]["name"],
+                           "an": st.league_teams(lid).get(aid) or g["awayCompetitor"]["name"], "hg": sc[0], "ag": sc[1],
+                           "ok": False, "goals": [], "xg": None, "g365": int(g["id"])}
+                rec["detailAttempts"] = int(rec.get("detailAttempts") or 0) + 1
+                rec["detailTry"] = int(time.time())
                 try:
                     G = game_detail(g["id"])
                     rec["goals"], rec["ok"] = goals_of(G)
@@ -497,7 +506,8 @@ def update(days_back=4, days_fwd=4, max_new=600, budget_s=900):
                         s = game_stats(G)
                         if s.get("expected_goals"): rec["xg"] = [round(x, 2) for x in s["expected_goals"]]
                 except Exception as e: log("dettaglio", g["id"], e)
-                doc["matches"][key] = rec; new += 1
+                if not existing: new += 1
+                doc["matches"][key] = rec
             prev = (d.get("paging") or {}).get("previousPage")
             if not prev or oldest is None or oldest < cut: break
             path = prev.replace("/web", "", 1) if prev.startswith("/web") else prev
