@@ -334,7 +334,7 @@ function render() {
     ${xgRow(away.name + ' · stagione', away.xg.all)}
     ${xgRow(away.name + ' · in trasferta', away.xg.away)}
     ${home.tableXg ? `<tr><td>${esc(home.name)} · archivio storico</td><td>${n2(home.tableXg.xgFor)}</td><td>${n2(home.tableXg.xgAg)}</td><td>${home.tableXg.n}</td></tr>` : ''}
-    ${away.tableXg ? `<tr><td>${esc(away.name)} · tabella FotMob</td><td>${n2(away.tableXg.xgFor)}</td><td>${n2(away.tableXg.xgAg)}</td><td>${away.tableXg.n}</td></tr>` : ''}
+    ${away.tableXg ? `<tr><td>${esc(away.name)} · archivio storico</td><td>${n2(away.tableXg.xgFor)}</td><td>${n2(away.tableXg.xgAg)}</td><td>${away.tableXg.n}</td></tr>` : ''}
     <tr><td>Live, in questo alert</td><td>${live ? n2(live[0]) : '–'}</td><td>${live ? n2(live[1]) : '–'}</td><td>oggi</td></tr>
     </tbody></table>
     <p class="def">La riga «in casa» / «in trasferta» usa gli xG delle singole partite di questo campionato. Se ce ne sono meno di 3, il consiglio usa la media della stagione. Il totale dell'archivio è senza lo split casa/trasferta.</p>
