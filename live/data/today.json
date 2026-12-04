@@ -1,17 +1,17 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04 08:29",
+ "generated_at": "2026-12-04 17:19",
  "partial": false,
  "stats": {
-  "matches_day": 238,
-  "candidates": 99,
-  "evaluated": 99,
-  "qualified": 29,
+  "matches_day": 242,
+  "candidates": 98,
+  "evaluated": 98,
+  "qualified": 30,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
    "storico": 4,
-   "xg": 22,
+   "xg": 23,
    "segna": 2,
    "subisce": 4,
    "mai00": 1
@@ -44,8 +44,8 @@
    "home": "FC Tokyo",
    "away": "Kawasaki Frontale",
    "url": "https://www.365scores.com/football/match/j1-league-147/fc-tokyo-kawasaki-frontale-2144-2143-147#id=4739543",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg",
     "segna"
@@ -98,8 +98,8 @@
    "home": "Odisha",
    "away": "Bengaluru FC",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/odisha-bengaluru-fc-21984-15462-6172#id=4865219",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -140,8 +140,8 @@
    "home": "Rayong FC",
    "away": "Sukhothai FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/rayong-fc-sukhothai-fc-12094-19397-475#id=4777461",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "5-1",
    "types": [
     "xg"
    ],
@@ -182,8 +182,8 @@
    "home": "NEOM SC",
    "away": "Al-Kholood",
    "url": "https://www.365scores.com/football/match/saudi-league-649/neom-sc-al-khlood-55793-55800-649#id=4789411",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "xg",
     "subisce"
@@ -227,6 +227,48 @@
    }
   },
   {
+   "matchId": 1004866899,
+   "kickoff": "13:45",
+   "kickoff_utc": "2026-12-04T12:45:00Z",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "leagueId": 538,
+   "home": "Ajman Club",
+   "away": "Dubai United",
+   "url": "https://www.365scores.com/football/match/uae-pro-league-549/ajman-club-dubai-united-8652-77221-549#id=4866899",
+   "finished": true,
+   "score": "1-1",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.95 (casa 1.42 + ospite 1.53) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.95,
+     "exp_home": 1.42,
+     "exp_away": 1.53,
+     "method": "media generale",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 8,
+     "scored": 7,
+     "conceded": 8,
+     "no00": 8
+    },
+    "away": {
+     "n": 8,
+     "scored": 8,
+     "conceded": 8,
+     "no00": 8
+    }
+   }
+  },
+  {
    "matchId": 1004789416,
    "kickoff": "13:55",
    "kickoff_utc": "2026-12-04T12:55:00Z",
@@ -236,8 +278,8 @@
    "home": "Al Khaleej Club",
    "away": "Ittihad Jeddah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-khaleej-club-ittihad-jeddah-12138-8593-649#id=4789416",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -279,7 +321,7 @@
    "away": "Concordia Chiajna",
    "url": "https://www.365scores.com/football/match/liga-2-5513/gloria-popesti-leordeni-concordia-chiajna-21119-8526-5513#id=4784593",
    "finished": false,
-   "score": null,
+   "score": "3-0",
    "types": [
     "segna"
    ],
@@ -324,7 +366,7 @@
    "away": "Gandzasar Kapan",
    "url": "https://www.365scores.com/football/match/premier-league-5640/bkma-yerevan-gandzasar-kapan-66465-9319-5640#id=4759546",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -369,7 +411,7 @@
    "away": "Al Faysaly",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-faysaly-8946-8949-649#id=4789418",
    "finished": false,
-   "score": null,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -411,7 +453,7 @@
    "away": "Al Duhail",
    "url": "https://www.365scores.com/football/match/doha-bank-stars-league-408/al-sailiya-al-duhail-6991-8329-408#id=4894480",
    "finished": false,
-   "score": null,
+   "score": "1-2",
    "types": [
     "subisce",
     "mai00"
