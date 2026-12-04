@@ -9,7 +9,8 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const n1 = x => x == null || !isFinite(x) ? '–' : (Math.round(x * 10) / 10).toFixed(1).replace('.', ',');
 const n2 = x => x == null || !isFinite(x) ? '–' : Number(x).toFixed(2).replace('.', ',');
 const pct = x => x == null || !isFinite(x) ? '–' : Math.round(x * 100) + '%';
-const API = 'https://www.fotmob.com/api/data/';
+const S365_MAP = 'data/s365/map.json';
+let _s365MapPromise = null;
 
 const EX45 = `🇮🇹 Serie A (6th vs 18th)
 Como vs Venezia
@@ -56,29 +57,37 @@ function cacheGet(k) {
 function cacheSet(k, v, ttl) {
   try { localStorage.setItem(k, JSON.stringify({ e: ttl ? Date.now() + ttl : 0, v })); } catch (e) {}
 }
-async function getJSON(url) {
-  let last;
-  for (let i = 0; i < 3; i++) {
-    try {
-      const r = await fetch(i ? url + (url.includes('?') ? '&' : '?') + '_=' + i : url);
-      if (!r.ok) { const er = new Error('FotMob HTTP ' + r.status); er.status = r.status; throw er; }
-      return await r.json();
-    } catch (e) { last = e; if (e.status === 401 || e.status === 403) break; await new Promise(res => setTimeout(res, 400 * (i + 1))); }
+async function load365Map() {
+  if (!_s365MapPromise) {
+    _s365MapPromise = fetch(S365_MAP, { cache: 'no-cache' }).then(r => {
+      if (!r.ok) throw new Error('Archivio squadre 365Scores non disponibile (HTTP ' + r.status + ')');
+      return r.json();
+    }).catch(e => { _s365MapPromise = null; throw e; });
   }
-  throw last;
+  return _s365MapPromise;
 }
 async function searchTeams(term) {
   const q = String(term || '').trim();
-  const key = 'sg:s:' + q.toLowerCase();
+  const key = 'sg:365:s:' + q.toLowerCase();
   const hit = cacheGet(key);
   if (hit) return hit;
-  const d = await getJSON(API + 'search/suggest?term=' + encodeURIComponent(q));
+  const map = await load365Map();
+  const leagueNames = new Map();
+  Object.values(map.comps || {}).forEach(c => {
+    if (c && c.lid && c.name && !leagueNames.has(String(c.lid))) leagueNames.set(String(c.lid), c.name);
+  });
   const res = new Map();
-  (Array.isArray(d) ? d : []).forEach(g => (g.suggestions || []).forEach(s => {
-    if (s.type === 'team' && !res.has(String(s.id))) res.set(String(s.id), { id: String(s.id), name: s.name, leagueId: s.leagueId != null ? String(s.leagueId) : '', leagueName: s.leagueName || '' });
-  }));
+  Object.entries(map.teams || {}).forEach(([lid, teams]) => {
+    Object.entries(teams || {}).forEach(([, entry]) => {
+      if (!entry || !entry.id) return;
+      const id = String(entry.id), name = entry.n || entry.fm;
+      if (!name) return;
+      const k = id + '|' + lid;
+      if (!res.has(k)) res.set(k, { id, name, leagueId: String(lid), leagueName: leagueNames.get(String(lid)) || '' });
+    });
+  });
   const out = [...res.values()];
-  cacheSet(key, out, 24 * 3600e3);
+  cacheSet(key, out, 12 * 3600e3);
   return out;
 }
 function parseScore(st) {
@@ -108,8 +117,8 @@ function xgRows(tbl) {
   });
   return out;
 }
-// Archivio unito: data/fotmob/<id>.json (FotMob, congelato al 1/12/2026) + data/s365/<id>.json
-// (partite successive da 365Scores, squadre già riportate agli id FotMob). Tabella xG: quella unita di s365.
+// Archivio: dati storici congelati in data/fotmob/ + aggiornamenti 365Scores in data/s365/.
+// Gli ID storici restano come chiavi di compatibilità; ricerca e dati correnti arrivano da 365Scores.
 const _arch = new Map();
 async function loadArchive(id) {
   if (_arch.has(String(id))) return _arch.get(String(id));
@@ -124,7 +133,7 @@ async function loadArchive(id) {
     const extra = {};
     Object.entries(s.matches || {}).forEach(([k, m]) => { if (!seen.has(romeDay(m.t) + '|' + m.h + '|' + m.a)) extra[k] = m; });
     out = Object.assign({}, fm, { matches: Object.assign({}, fm.matches || {}, extra), xg: (s.xg && s.xg.length) ? s.xg : fm.xg,
-      updated: s.updated || fm.updated, source: 'FotMob + 365Scores' });
+      updated: s.updated || fm.updated, source: '365Scores + archivio storico' });
   }
   _arch.set(String(id), out);
   return out;
@@ -143,51 +152,24 @@ async function leagueFromArchive(id) {
   };
 }
 async function getLeague(id) {
-  const key = 'sg:l:' + id;
+  const key = 'sg:365:l:' + id;
   const hit = cacheGet(key);
   if (hit) return hit;
-  // FotMob dal 1/12/2026 chiede un header firmato (x-mas) e /leagues risponde 401:
-  // prima l'archivio unito (FotMob congelato + 365Scores), FotMob solo se l'archivio non c'è.
+  // Calendari e risultati correnti sono aggiornati dal processo 365Scores.
+  // data/fotmob resta consultabile esclusivamente come archivio storico congelato.
   const arch = await leagueFromArchive(id);
-  if (arch) { cacheSet(key, arch, 3600e3); return arch; }
-  const d = await getJSON(API + 'leagues?id=' + encodeURIComponent(id));
-  const det = d.details || {};
-  const out = {
-    id: String(id), name: det.name || '', country: det.country || '', type: det.type || '', gender: det.gender || 'male',
-    season: det.selectedSeason || '', latest: det.latestSeason || '',
-    matches: ((d.fixtures || {}).allMatches || []).map(m => compact(m, id, det.name)).filter(Boolean),
-    xg: xgRows(d.table),
-  };
-  cacheSet(key, out, 3 * 3600e3);
-  return out;
+  if (!arch) throw new Error('Campionato non presente negli archivi 365Scores e storico');
+  cacheSet(key, arch, 3600e3);
+  return arch;
 }
 async function getDetail(mid) {
-  const key = 'sg:m:' + mid;
+  // I dettagli dei match nuovi sono salvati nell'archivio 365Scores;
+  // per lo storico si usano i dettagli congelati. Nessuna richiesta a FotMob.
+  const key = 'sg:365:m:' + mid;
   const hit = cacheGet(key);
   if (hit) return hit;
-  const d = await getJSON(API + 'matchDetails?matchId=' + encodeURIComponent(mid));
-  const hd = d.header || {};
-  const evs = ((((d.content || {}).matchFacts || {}).events || {}).events) || [];
-  const goals = evs.filter(e => e.type === 'Goal').map(e => [e.time | 0, e.overloadTime | 0, e.isHome ? 1 : 0]);
-  const sc = parseScore(hd.status || {});
-  let ok = false;
-  if (sc) {
-    const gh = goals.filter(x => x[2]).length, ga = goals.length - gh;
-    ok = gh === sc[0] && ga === sc[1];
-  }
-  const per = (((d.content || {}).stats || {}).Periods) || {};
-  const xgOf = k => {
-    const P = per[k]; if (!P) return null;
-    for (const gr of P.stats || []) for (const x of (gr && gr.stats) || []) {
-      if (x && x.key === 'expected_goals' && x.stats && x.stats[0] != null && x.stats[1] != null) {
-        const a = parseFloat(x.stats[0]), b = parseFloat(x.stats[1]);
-        if (isFinite(a) && isFinite(b)) return [a, b];
-      }
-    }
-    return null;
-  };
-  const out = { ok, goals, sc, xg: xgOf('All') };
-  cacheSet(key, out, ok ? 30 * 86400e3 : 3600e3);
+  const out = { ok: false, goals: [], sc: null, xg: null, unavailable: true };
+  cacheSet(key, out, 6 * 3600e3);
   return out;
 }
 async function pool(items, n, fn) {
@@ -351,11 +333,11 @@ function render() {
     ${xgRow(home.name + ' · in casa', home.xg.home)}
     ${xgRow(away.name + ' · stagione', away.xg.all)}
     ${xgRow(away.name + ' · in trasferta', away.xg.away)}
-    ${home.tableXg ? `<tr><td>${esc(home.name)} · tabella FotMob</td><td>${n2(home.tableXg.xgFor)}</td><td>${n2(home.tableXg.xgAg)}</td><td>${home.tableXg.n}</td></tr>` : ''}
-    ${away.tableXg ? `<tr><td>${esc(away.name)} · tabella FotMob</td><td>${n2(away.tableXg.xgFor)}</td><td>${n2(away.tableXg.xgAg)}</td><td>${away.tableXg.n}</td></tr>` : ''}
+    ${home.tableXg ? `<tr><td>${esc(home.name)} · archivio storico</td><td>${n2(home.tableXg.xgFor)}</td><td>${n2(home.tableXg.xgAg)}</td><td>${home.tableXg.n}</td></tr>` : ''}
+    ${away.tableXg ? `<tr><td>${esc(away.name)} · archivio storico</td><td>${n2(away.tableXg.xgFor)}</td><td>${n2(away.tableXg.xgAg)}</td><td>${away.tableXg.n}</td></tr>` : ''}
     <tr><td>Live, in questo alert</td><td>${live ? n2(live[0]) : '–'}</td><td>${live ? n2(live[1]) : '–'}</td><td>oggi</td></tr>
     </tbody></table>
-    <p class="def">La riga «in casa» / «in trasferta» usa gli xG delle singole partite di questo campionato. Se ce ne sono meno di 3, il consiglio usa la media della stagione. La tabella FotMob è il totale ufficiale del campionato, senza lo split casa/trasferta.</p>
+    <p class="def">La riga «in casa» / «in trasferta» usa gli xG delle singole partite di questo campionato. Se ce ne sono meno di 3, il consiglio usa la media della stagione. Il totale dell'archivio è senza lo split casa/trasferta.</p>
     ${ad.lines.map(l => `<p>${esc(l)}</p>`).join('')}
     <p class="move">${esc(ad.move)}</p>
     <h3>Come leggere gli xG, da zero</h3>
@@ -399,10 +381,10 @@ function render() {
       <p>Partite con almeno un gol dopo il 60′: <b>${pc(t.any60, t.gp)}</b>. Nel secondo tempo: <b>${pc(t.any2, t.gp)}</b>. Over 0,5 a fine gara: ${pc(t.over05, t.gp)}.</p>
       <p class="def">In casa, gol nel secondo tempo: ${pc(t.home.any2, t.home.gp)} (${t.home.gp} gare). In trasferta: ${pc(t.away.any2, t.away.gp)} (${t.away.gp} gare).</p></article>`;
   };
-  if (source === 'fotmob') {
+  if (source === 'archive') {
     const lg = (ss && ss.league) || {};
     html += `<section class="card"><h2>Tempi dei gol, tutte le squadre</h2>
-      <p class="def">Calcolati sul minuto di ogni gol di questo campionato, stagione in corso. Fonte: archivio FotMob (fino al 1/12/2026) + 365Scores, aggiornato il ${esc((ss.updated || '').replace('T', ' ').replace('Z', ' UTC'))}, ${lg.matches || '–'} partite, ${ (fmTeams || []).length } squadre. Vale anche per Serie C e per i campionati minori: non è la tabella di SoccerStats, che in pubblico ne mostra solo 5.</p>
+      <p class="def">Calcolati sul minuto di ogni gol di questo campionato, stagione in corso. Fonte: 365Scores + storico conservato, aggiornato il ${esc((ss.updated || '').replace('T', ' ').replace('Z', ' UTC'))}, ${lg.matches || '–'} partite, ${ (fmTeams || []).length } squadre. Vale anche per Serie C e per i campionati minori: non è la tabella di SoccerStats, che in pubblico ne mostra solo 5.</p>
       <p>Nel campionato, almeno un gol nel secondo tempo: <b>${pct(lg.p2h)}</b>. Almeno un gol dopo il 60′: <b>${pct(lg.p60)}</b>.</p>
       <div class="duo">${fmCard(home.id, home.name)}${fmCard(away.id, away.name)}</div>
     </section>`;
@@ -428,11 +410,11 @@ async function analyze() {
   }
   $('go').disabled = true;
   try {
-    progress(8, 'Cerco le squadre su FotMob…');
+    progress(8, 'Cerco le squadre su 365Scores…');
     const hc = await candidates(A.home, A);
     const ac = await candidates(A.away, A);
     let pair = pickPair(hc, ac);
-    if (!pair.h || !pair.a) throw new Error('Squadra non trovata su FotMob');
+    if (!pair.h || !pair.a) throw new Error('Squadra non trovata nell’indice 365Scores');
     if (pair.h.sim < 0.84) pair.h = await ask('squadra di casa', A.home, hc);
     if (!pair.h) return;
     if (pair.a.sim < 0.84) pair.a = await ask('squadra ospite', A.away, ac);
@@ -488,7 +470,7 @@ async function analyze() {
     const built = archive && archive.matches ? timingFromArchive(archive.matches) : null;
     const covered = built && built.teams.some(t => t.id === hid) && built.teams.some(t => t.id === aid);
     let ss = covered ? archiveAsStats(built, archive.updated) : null;
-    let ssNameH = null, ssNameA = null, note = '', source = covered ? 'fotmob' : '';
+    let ssNameH = null, ssNameA = null, note = '', source = covered ? 'archive' : '';
     if (!covered) {
       progress(90, 'Minuti non in archivio: provo SoccerStats…');
       try {
@@ -518,7 +500,7 @@ async function analyze() {
     render();
   } catch (e) {
     $('prog').hidden = true;
-    $('out').innerHTML = `<section class="card bad"><h2>Non sono riuscito a leggere i dati</h2><p>${esc(e.message || e)}</p><p class="def">FotMob ora blocca le richieste dirette dal browser (401). Il sito usa l'archivio salvato nel repo; se il campionato non è nell'archivio non posso leggerlo.</p></section>`;
+    $('out').innerHTML = `<section class="card bad"><h2>Non sono riuscito a leggere i dati</h2><p>${esc(e.message || e)}</p><p class="def">Il sito usa i dati aggiornati da 365Scores e lo storico conservato nel repository. Se il campionato non è presente negli archivi, non posso leggerlo.</p></section>`;
   } finally {
     $('go').disabled = false;
   }

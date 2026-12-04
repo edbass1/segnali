@@ -337,7 +337,7 @@ def match_url(mid, url=None):
     if url: return url
     mid = int(mid)
     if mid >= OFF: return f"https://www.365scores.com/football/match/x-x-x-x-x#id={mid - OFF}"
-    return f"https://www.fotmob.com/match/{mid}"
+    return "https://www.365scores.com/football"
 
 def fm_like(store, g, comp=None):
     """Partita 365 nel formato usato dallo scanner (come la lista /matches di FotMob)."""
