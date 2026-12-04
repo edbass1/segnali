@@ -32,7 +32,7 @@ jobs:
       - name: Collega la vista archivio alla pagina
         run: |
           grep -q 'archive.js' live/index.html || sed -i '/<\/body>/i <script src="archive.js"></script>' live/index.html
-      - name: Partite nuove da 365Scores (FotMob risponde 401 dal 1/12/2026)
+      - name: Partite nuove e aggiornamento mappa da 365Scores
         run: python scanner/s365.py update || echo "::warning::aggiornamento 365Scores non riuscito"
       - name: Aggiorna partite di oggi, domani e dopodomani
         run: |
