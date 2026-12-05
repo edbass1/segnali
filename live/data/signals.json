@@ -11216,8 +11216,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/ligue-2-36/dijon-sochaux-502-483-36#id=4735484",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -11232,6 +11232,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-05 02:58"
  }
 ]
