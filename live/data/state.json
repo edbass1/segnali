@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-05 20:15",
+ "last_scan": "2026-12-05 20:16",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -24,7 +24,8 @@
   },
   "1004741963": {},
   "1004758107": {},
-  "1004754752": {}
+  "1004754752": {},
+  "1004745189": {}
  },
  "checked": {
   "1004803621": {
@@ -103,13 +104,24 @@
     "subisce": false,
     "mai00": false
    }
+  },
+  "1004745189": {
+   "t": 1796498186,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
   }
  },
- "live_count": 36,
+ "live_count": 35,
  "candidates_last": 1,
  "requests_last": 0,
- "last_write": "2026-12-05 20:15",
- "last_write_ts": 1796498125,
+ "last_write": "2026-12-05 20:16",
+ "last_write_ts": 1796498186,
  "telegram": {
   "last_try": "2026-12-05 11:51",
   "ok": true,
