@@ -1,9 +1,9 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05 05:36",
+ "generated_at": "2026-12-05 14:59",
  "partial": false,
  "stats": {
-  "matches_day": 610,
+  "matches_day": 612,
   "candidates": 360,
   "evaluated": 360,
   "qualified": 116,
@@ -44,8 +44,8 @@
    "home": "Kofu",
    "away": "Sagan Tosu",
    "url": "https://www.365scores.com/football/match/j2-league-148/kofu-sagan-tosu-2166-2163-148#id=4739997",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "subisce"
    ],
@@ -89,8 +89,8 @@
    "home": "FC Anyang",
    "away": "Gwangju FC",
    "url": "https://www.365scores.com/football/match/k-league-1-618/fc-anyang-gwangju-fc-11471-9826-618#id=4885453",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -131,8 +131,8 @@
    "home": "Gimcheon Sangmu FC",
    "away": "Pohang Steelers",
    "url": "https://www.365scores.com/football/match/k-league-1-618/gimcheon-sangmu-fc-pohang-steelers-9823-9822-618#id=4885455",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-1",
    "types": [
     "xg"
    ],
@@ -173,8 +173,8 @@
    "home": "V-Varen Nagasaki",
    "away": "Shimizu S-Pulse",
    "url": "https://www.365scores.com/football/match/j1-league-147/v-varen-nagasaki-shimizu-s-pulse-10304-2156-147#id=4739534",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -215,8 +215,8 @@
    "home": "Persijap Jepara",
    "away": "Arema FC",
    "url": "https://www.365scores.com/football/match/super-league-5431/persijap-jepara-arema-fc-10393-10064-5431#id=4808688",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-4",
    "types": [
     "subisce"
    ],
@@ -260,8 +260,8 @@
    "home": "Western Sydney Wanderers",
    "away": "Perth Glory FC",
    "url": "https://www.365scores.com/football/match/a-league-151/western-sydney-wanderers-perth-glory-fc-9949-2204-151#id=4773519",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -302,8 +302,8 @@
    "home": "Dumbravita",
    "away": "Metalul Buzau",
    "url": "https://www.365scores.com/football/match/liga-2-5513/dumbravita-metalul-buzau-71215-53498-5513#id=4784589",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -347,8 +347,8 @@
    "home": "Akron Tolyatti",
    "away": "FC Orenburg",
    "url": "https://www.365scores.com/football/match/premier-liga-89/akron-tolyatti-fc-orenburg-56889-1128-89#id=4745465",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -389,8 +389,8 @@
    "home": "Chonburi FC",
    "away": "Rasisalai United",
    "url": "https://www.365scores.com/football/match/premier-league-475/chonburi-fc-rasi-salai-united-7752-96409-475#id=4778569",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-2",
    "types": [
     "xg",
     "subisce"
@@ -443,8 +443,8 @@
    "home": "Náxara Cd",
    "away": "Calamocha",
    "url": "https://www.365scores.com/football/match/segunda-rfef-7741/naxara-cd-calamocha-17938-53763-7741#id=4899977",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -488,8 +488,8 @@
    "home": "Sisaket FC",
    "away": "Lamphun Warrior",
    "url": "https://www.365scores.com/football/match/premier-league-475/sisaket-fc-lamphun-warrior-7756-24633-475#id=4777460",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -530,8 +530,8 @@
    "home": "Karlsruher",
    "away": "Holstein Kiel",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/karlsruher-holstein-kiel-336-430-26#id=4757595",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -572,8 +572,8 @@
    "home": "FC Nürnberg",
    "away": "VfL Bochum",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/fc-nurnberg-vfl-bochum-346-343-26#id=4757596",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "xg"
    ],
@@ -614,8 +614,8 @@
    "home": "FC Kaiserslautern",
    "away": "Greuther Fürth",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/fc-kaiserslautern-greuther-furth-364-353-26#id=4757597",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "xg"
    ],
@@ -657,7 +657,7 @@
    "away": "CSKA Moscow",
    "url": "https://www.365scores.com/football/match/premier-liga-89/rodina-moscow-cska-moscow-57389-1077-89#id=4745466",
    "finished": false,
-   "score": null,
+   "score": "7-3",
    "types": [
     "xg"
    ],
@@ -699,7 +699,7 @@
    "away": "Millwall",
    "url": "https://www.365scores.com/football/match/championship-1/watford-fc-millwall-4-45-1#id=4745994",
    "finished": false,
-   "score": null,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -741,7 +741,7 @@
    "away": "Derby",
    "url": "https://www.365scores.com/football/match/championship-1/middlesbrough-derby-115-3-1#id=4745998",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -783,7 +783,7 @@
    "away": "Swansea",
    "url": "https://www.365scores.com/football/match/championship-1/bristol-city-swansea-6-28-1#id=4746003",
    "finished": false,
-   "score": null,
+   "score": "2-4",
    "types": [
     "xg"
    ],
@@ -825,7 +825,7 @@
    "away": "Blackburn Rovers",
    "url": "https://www.365scores.com/football/match/championship-1/bolton-blackburn-rovers-118-112-1#id=4746004",
    "finished": false,
-   "score": null,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -867,7 +867,7 @@
    "away": "Liverpool",
    "url": "https://www.365scores.com/football/match/premier-league-7/chelsea-liverpool-106-108-7#id=4741968",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -909,7 +909,7 @@
    "away": "Shams Azar Qazvin",
    "url": "https://www.365scores.com/football/match/persian-gulf-pro-league-561/malavan-shams-azar-qazvin-9346-69116-561#id=4891619",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -954,7 +954,7 @@
    "away": "Deportivo A Coruña",
    "url": "https://www.365scores.com/football/match/laliga-11/racing-santander-deportivo-la-coruna-137-148-11#id=4750765",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg",
     "subisce"
@@ -1008,7 +1008,7 @@
    "away": "Ironi Tiberias",
    "url": "https://www.365scores.com/football/match/premier-league-42/maccabi-tel-aviv-ironi-tiberias-566-606-42#id=4739268",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1050,7 +1050,7 @@
    "away": "Hallescher FC",
    "url": "https://www.365scores.com/football/match/regionalliga-6251/rot-weiss-erfurt-hallescher-fc-394-6145-6251#id=4764543",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "segna"
    ],
@@ -1095,7 +1095,7 @@
    "away": "Sg Barockstadt Fulda-Lehnerz",
    "url": "https://www.365scores.com/football/match/regionalliga-6251/sv-sandhausen-sg-barockstadt-fulda-lehnerz-411-71152-6251#id=4770419",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico"
    ],
@@ -1143,7 +1143,7 @@
    "away": "Alanyaspor",
    "url": "https://www.365scores.com/football/match/super-lig-78/amedspor-alanyaspor-26968-1009-78#id=4763729",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -1185,7 +1185,7 @@
    "away": "Widzew Lodz",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/cracovia-krakow-widzew-lodz-2215-2222-153#id=4736321",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -1227,7 +1227,7 @@
    "away": "Amiens",
    "url": "https://www.365scores.com/football/match/ligue-3-357/bourg-peronnas-amiens-520-497-357#id=4803620",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -2824,6 +2824,51 @@
    }
   },
   {
+   "matchId": 1004780627,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-05T15:00:00Z",
+   "league": "Non League Premier",
+   "country": "ENG",
+   "leagueId": 8947,
+   "home": "Bury Town",
+   "away": "Anstey Nomads",
+   "url": "https://www.365scores.com/football/match/non-league-premier-5677/bury-town-anstey-nomads-13021-31171-5677#id=4780627",
+   "finished": false,
+   "score": null,
+   "types": [
+    "segna"
+   ],
+   "reasons": {
+    "segna": "Ospite ha segnato almeno 1 gol in 18/18 partite di campionato 2026/27; Casa in 19/21 (90%) [solo campionato in corso, min. 9 partite per squadra]"
+   },
+   "info": {
+    "segna": {
+     "strong": "away",
+     "season": "2026/27",
+     "strong_k": 18,
+     "strong_n": 18,
+     "strong_pct": 100,
+     "other_k": 19,
+     "other_n": 21,
+     "other_pct": 90
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 21,
+     "scored": 19,
+     "conceded": 14,
+     "no00": 21
+    },
+    "away": {
+     "n": 18,
+     "scored": 18,
+     "conceded": 15,
+     "no00": 18
+    }
+   }
+  },
+  {
    "matchId": 1004780626,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-05T15:00:00Z",
@@ -2879,51 +2924,6 @@
      "n": 18,
      "scored": 18,
      "conceded": 14,
-     "no00": 18
-    }
-   }
-  },
-  {
-   "matchId": 1004780627,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-05T15:00:00Z",
-   "league": "Non League Premier",
-   "country": "ENG",
-   "leagueId": 8947,
-   "home": "Bury Town",
-   "away": "Anstey Nomads",
-   "url": "https://www.365scores.com/football/match/non-league-premier-5677/bury-town-anstey-nomads-13021-31171-5677#id=4780627",
-   "finished": false,
-   "score": null,
-   "types": [
-    "segna"
-   ],
-   "reasons": {
-    "segna": "Ospite ha segnato almeno 1 gol in 18/18 partite di campionato 2026/27; Casa in 19/21 (90%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "segna": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 18,
-     "strong_n": 18,
-     "strong_pct": 100,
-     "other_k": 19,
-     "other_n": 21,
-     "other_pct": 90
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 21,
-     "scored": 19,
-     "conceded": 14,
-     "no00": 21
-    },
-    "away": {
-     "n": 18,
-     "scored": 18,
-     "conceded": 15,
      "no00": 18
     }
    }
