@@ -11278,8 +11278,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/liga-2-5513/dumbravita-metalul-buzau-71215-53498-5513#id=4784589",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -11299,6 +11299,7 @@
     "no00": 13
    }
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-05 11:51"
  }
 ]
