@@ -11234,5 +11234,71 @@
   },
   "telegram": true,
   "resolved": "2026-12-05 02:58"
+ },
+ {
+  "id": "1004784589-subisce",
+  "type": "subisce",
+  "time": "2026-12-05 11:16",
+  "ts": 1796465773,
+  "league": "Liga 2 - Regular Season",
+  "country": "ROU",
+  "leagueId": 9113,
+  "home": "Dumbravita",
+  "away": "Metalul Buzau",
+  "matchId": 1004784589,
+  "reason": "Casa ha subito almeno 1 gol in 15/15 partite di campionato 2026/27 (Ospite: 7/15) [solo campionato in corso, min. 9 partite per squadra]",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    49,
+    51
+   ],
+   "shots": [
+    5,
+    9
+   ],
+   "sot": [
+    2,
+    3
+   ],
+   "big": null,
+   "box": null,
+   "corners": [
+    6,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/liga-2-5513/dumbravita-metalul-buzau-71215-53498-5513#id=4784589",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "season": "2026/27",
+   "strong": "home",
+   "home": {
+    "n": 15,
+    "scored": 9,
+    "conceded": 15,
+    "no00": 15
+   },
+   "away": {
+    "n": 15,
+    "scored": 12,
+    "conceded": 7,
+    "no00": 13
+   }
+  },
+  "telegram": true
  }
 ]
