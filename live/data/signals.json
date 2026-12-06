@@ -11365,5 +11365,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004736317-xg",
+  "type": "xg",
+  "time": "2026-12-06 18:47",
+  "ts": 1796579231,
+  "league": "Ekstraklasa",
+  "country": "POL",
+  "leagueId": 196,
+  "home": "Piast Gliwice",
+  "away": "Jagiellonia",
+  "matchId": 1004736317,
+  "reason": "xG atteso prematch 3.58 (casa 1.71 + ospite 1.87) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    58,
+    42
+   ],
+   "shots": [
+    6,
+    11
+   ],
+   "sot": [
+    2,
+    4
+   ],
+   "big": [
+    0,
+    4
+   ],
+   "box": null,
+   "corners": [
+    1,
+    5
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/ekstraklasa-153/piast-gliwice-jagiellonia-2226-2220-153#id=4736317",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.582,
+   "exp_home": 1.712,
+   "exp_away": 1.87,
+   "h_for": 1.505,
+   "h_ag": 1.869,
+   "a_for": 1.871,
+   "a_ag": 1.919,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
