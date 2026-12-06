@@ -11301,5 +11301,69 @@
   },
   "telegram": true,
   "resolved": "2026-12-05 11:51"
+ },
+ {
+  "id": "1004747919-xg",
+  "type": "xg",
+  "time": "2026-12-06 18:19",
+  "ts": 1796577550,
+  "league": "Bundesliga",
+  "country": "AUT",
+  "leagueId": 38,
+  "home": "Sturm Graz",
+  "away": "Austria Vienna",
+  "matchId": 1004747919,
+  "reason": "xG atteso prematch 3.10 (casa 1.88 + ospite 1.23) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    44,
+    56
+   ],
+   "shots": [
+    11,
+    5
+   ],
+   "sot": [
+    3,
+    0
+   ],
+   "big": [
+    2,
+    0
+   ],
+   "box": null,
+   "corners": [
+    7,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/bundesliga-111/sturm-graz-austria-vienna-1741-1740-111#id=4747919",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.104,
+   "exp_home": 1.877,
+   "exp_away": 1.227,
+   "h_for": 2.123,
+   "h_ag": 1.45,
+   "a_for": 1.004,
+   "a_ag": 1.631,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
