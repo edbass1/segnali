@@ -11348,8 +11348,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-0",
   "url": "https://www.365scores.com/football/match/bundesliga-111/sturm-graz-austria-vienna-1741-1740-111#id=4747919",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -11364,7 +11364,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-06 18:54"
  },
  {
   "id": "1004736317-xg",
