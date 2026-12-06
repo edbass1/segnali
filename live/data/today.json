@@ -1,11 +1,11 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06 03:56",
+ "generated_at": "2026-12-06 12:16",
  "partial": false,
  "stats": {
-  "matches_day": 452,
-  "candidates": 247,
-  "evaluated": 247,
+  "matches_day": 456,
+  "candidates": 251,
+  "evaluated": 251,
   "qualified": 71,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -44,8 +44,8 @@
    "home": "Wellington Phoenix",
    "away": "Adelaide United FC",
    "url": "https://www.365scores.com/football/match/a-league-151/wellington-phoenix-adelaide-united-fc-2207-2200-151#id=4773520",
-   "finished": false,
-   "score": "1-1",
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -86,8 +86,8 @@
    "home": "Hiroshima Sanfrecce",
    "away": "Vissel Kobe",
    "url": "https://www.365scores.com/football/match/j1-league-147/hiroshima-sanfrecce-vissel-kobe-2159-2151-147#id=4739535",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -128,8 +128,8 @@
    "home": "Daejeon Hana Citizen",
    "away": "Ulsan HD",
    "url": "https://www.365scores.com/football/match/k-league-1-618/daejeon-citizen-ulsan-hyundai-9816-8967-618#id=4885454",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -170,8 +170,8 @@
    "home": "Gangwon FC",
    "away": "FC Seoul",
    "url": "https://www.365scores.com/football/match/k-league-1-618/gangwon-fc-fc-seoul-9825-9820-618#id=4885456",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -212,8 +212,8 @@
    "home": "Jeonbuk Hyundai Motors",
    "away": "Incheon United",
    "url": "https://www.365scores.com/football/match/k-league-1-618/jeonbuk-motors-incheon-united-8592-9819-618#id=4885457",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -254,8 +254,8 @@
    "home": "Sydney FC",
    "away": "Melbourne Victory",
    "url": "https://www.365scores.com/football/match/a-league-151/sydney-fc-melbourne-victory-2206-2202-151#id=4773518",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -297,7 +297,7 @@
    "away": "Ayutthaya FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/chiangrai-united-ayutthaya-fc-8403-12092-475#id=4777457",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -339,7 +339,7 @@
    "away": "Atletico Baleares",
    "url": "https://www.365scores.com/football/match/segunda-rfef-7741/valencia-mestalla-atletico-baleares-9216-9237-7741#id=4752966",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "storico",
     "subisce"
@@ -399,7 +399,7 @@
    "away": "Puertollano",
    "url": "https://www.365scores.com/football/match/segunda-rfef-7741/navalcarnero-puertollano-22186-6183-7741#id=4754755",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "subisce"
    ],
@@ -444,7 +444,7 @@
    "away": "Rakow Czestochowa",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/radomiak-radom-rakow-czestochowa-12384-13058-153#id=4736320",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg",
     "subisce"
