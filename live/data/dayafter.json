@@ -1,20 +1,20 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-07 02:24",
+ "generated_at": "2026-12-07 11:10",
  "partial": false,
  "stats": {
-  "matches_day": 127,
+  "matches_day": 126,
   "candidates": 43,
   "evaluated": 43,
-  "qualified": 16,
+  "qualified": 15,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
    "storico": 3,
    "xg": 10,
    "segna": 1,
-   "subisce": 2,
-   "mai00": 1
+   "subisce": 1,
+   "mai00": 0
   },
   "requests": 0,
   "seconds": 4
@@ -115,63 +115,6 @@
      "scored": 6,
      "conceded": 4,
      "no00": 6
-    }
-   }
-  },
-  {
-   "matchId": 1004804770,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-09T15:00:00Z",
-   "league": "Premier League",
-   "country": "EGY",
-   "leagueId": 519,
-   "home": "Petrojet",
-   "away": "Pyramids",
-   "url": "https://www.365scores.com/football/match/premier-league-552/petrojet-pyramids-8302-22143-552#id=4804770",
-   "finished": false,
-   "score": null,
-   "types": [
-    "subisce",
-    "mai00"
-   ],
-   "reasons": {
-    "subisce": "Casa ha subito almeno 1 gol in 9/9 partite di campionato 2026/27 (Ospite: 4/9) [solo campionato in corso, min. 9 partite per squadra]",
-    "mai00": "Casa: over 0.5 totali (nessuno 0-0) in 9/9 partite di campionato 2026/27; Ospite: 9/9 senza 0-0 (100%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "subisce": {
-     "strong": "home",
-     "season": "2026/27",
-     "strong_k": 9,
-     "strong_n": 9,
-     "strong_pct": 100,
-     "other_k": 4,
-     "other_n": 9,
-     "other_pct": 44
-    },
-    "mai00": {
-     "strong": "home",
-     "season": "2026/27",
-     "strong_k": 9,
-     "strong_n": 9,
-     "strong_pct": 100,
-     "other_k": 9,
-     "other_n": 9,
-     "other_pct": 100
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 9,
-     "scored": 7,
-     "conceded": 9,
-     "no00": 9
-    },
-    "away": {
-     "n": 9,
-     "scored": 9,
-     "conceded": 4,
-     "no00": 9
     }
    }
   },
