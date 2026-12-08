@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-08 00:57",
+ "generated_at": "2026-12-08 10:38",
  "partial": false,
  "stats": {
   "matches_day": 135,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 5
+  "seconds": 4
  },
  "skipped_leagues": {},
  "rules": {
