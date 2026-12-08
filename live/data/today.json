@@ -1,16 +1,16 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08 10:38",
+ "generated_at": "2026-12-08 22:42",
  "partial": false,
  "stats": {
-  "matches_day": 143,
-  "candidates": 64,
-  "evaluated": 64,
-  "qualified": 15,
+  "matches_day": 146,
+  "candidates": 66,
+  "evaluated": 66,
+  "qualified": 16,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 7,
+   "storico": 8,
    "xg": 8,
    "segna": 0,
    "subisce": 1,
@@ -92,8 +92,8 @@
    "home": "Benevento",
    "away": "Padova",
    "url": "https://www.365scores.com/football/match/serie-b-18/benevento-padova-305-292-18#id=4784271",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "storico",
     "xg"
@@ -149,8 +149,8 @@
    "home": "National Bank Of Egypt",
    "away": "El Gounah",
    "url": "https://www.365scores.com/football/match/premier-league-552/national-bank-of-egypt-el-gounah-50527-8308-552#id=4804766",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "subisce"
    ],
@@ -185,6 +185,54 @@
    }
   },
   {
+   "matchId": 1004734163,
+   "kickoff": "18:45",
+   "kickoff_utc": "2026-12-08T17:45:00Z",
+   "league": "Eerste Divisie",
+   "country": "NED",
+   "leagueId": 111,
+   "home": "VVV-Venlo",
+   "away": "RKC Waalwijk",
+   "url": "https://www.365scores.com/football/match/eerste-divisie-58/vvv-venlo-rkc-waalwijk-704-709-58#id=4734163",
+   "finished": true,
+   "score": "0-3",
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: 58 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/04/2025 @ FC Den Bosch); Ospite: 1 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 58,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "18/04/2025",
+      "opp": "FC Den Bosch",
+      "home": false
+     },
+     "other_zz": 1,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 17,
+     "scored": 16,
+     "conceded": 13,
+     "no00": 17
+    },
+    "away": {
+     "n": 17,
+     "scored": 15,
+     "conceded": 14,
+     "no00": 17
+    }
+   }
+  },
+  {
    "matchId": 1004745987,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-08T19:45:00Z",
@@ -194,8 +242,8 @@
    "home": "Swansea",
    "away": "Bolton",
    "url": "https://www.365scores.com/football/match/championship-1/swansea-bolton-28-118-1#id=4745987",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -236,8 +284,8 @@
    "home": "West Brom",
    "away": "Cardiff",
    "url": "https://www.365scores.com/football/match/championship-1/west-brom-cardiff-5-14-1#id=4745988",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -278,8 +326,8 @@
    "home": "Millwall",
    "away": "Sheffield Utd",
    "url": "https://www.365scores.com/football/match/championship-1/millwall-sheffield-utd-45-20-1#id=4745989",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -320,8 +368,8 @@
    "home": "QPR",
    "away": "Wolves",
    "url": "https://www.365scores.com/football/match/championship-1/qpr-wolves-18-15-1#id=4745990",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -362,8 +410,8 @@
    "home": "Blackburn Rovers",
    "away": "Norwich",
    "url": "https://www.365scores.com/football/match/championship-1/blackburn-rovers-norwich-112-16-1#id=4745991",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -404,8 +452,8 @@
    "home": "Eastleigh",
    "away": "AFC Hornchurch",
    "url": "https://www.365scores.com/football/match/national-league-4/eastleigh-afc-hornchurch-10014-10015-4#id=4765396",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -452,8 +500,8 @@
    "home": "Worksop Town",
    "away": "Darlington",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/worksop-town-darlington-10439-56-7852#id=4766237",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "storico"
    ],
@@ -496,8 +544,8 @@
    "home": "Spalding United",
    "away": "Radcliffe Borough",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/spalding-united-radcliffe-borough-22068-13622-7852#id=4766239",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "storico"
    ],
@@ -544,8 +592,8 @@
    "home": "St Albans City",
    "away": "Eastbourne Borough",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/st-albans-city-eastbourne-borough-13189-103-5677#id=4877009",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "storico"
    ],
@@ -592,8 +640,8 @@
    "home": "Alvechurch",
    "away": "Bromsgrove Sporting",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/alvechurch-bromsgrove-sporting-21506-21490-5677#id=4903872",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-5",
    "types": [
     "storico"
    ],
@@ -641,7 +689,7 @@
    "away": "Middlesbrough",
    "url": "https://www.365scores.com/football/match/championship-1/west-ham-united-middlesbrough-113-115-1#id=4745986",
    "finished": false,
-   "score": null,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -683,7 +731,7 @@
    "away": "Watford FC",
    "url": "https://www.365scores.com/football/match/championship-1/birmingham-watford-fc-1-4-1#id=4745992",
    "finished": false,
-   "score": null,
+   "score": "3-3",
    "types": [
     "xg"
    ],

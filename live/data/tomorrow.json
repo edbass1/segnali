@@ -1,16 +1,16 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-08 10:38",
+ "generated_at": "2026-12-08 22:42",
  "partial": false,
  "stats": {
-  "matches_day": 135,
-  "candidates": 43,
-  "evaluated": 43,
-  "qualified": 15,
+  "matches_day": 134,
+  "candidates": 42,
+  "evaluated": 42,
+  "qualified": 14,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 3,
+   "storico": 2,
    "xg": 10,
    "segna": 1,
    "subisce": 1,
@@ -506,54 +506,6 @@
      "n": 20,
      "scored": 16,
      "conceded": 17,
-     "no00": 20
-    }
-   }
-  },
-  {
-   "matchId": 1004907238,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-09T19:45:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Farnborough FC",
-   "away": "Maidstone United",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/farnborough-fc-maidstone-united-10017-7213-7852#id=4907238",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 52 partite di campionato consecutive senza 0-0 (ultimo 0-0: 01/11/2025 @ Dagenham & Redbridge); Ospite: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 52,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "01/11/2025",
-      "opp": "Dagenham & Redbridge",
-      "home": false
-     },
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 20,
-     "scored": 12,
-     "conceded": 17,
-     "no00": 20
-    },
-    "away": {
-     "n": 20,
-     "scored": 18,
-     "conceded": 16,
      "no00": 20
     }
    }
