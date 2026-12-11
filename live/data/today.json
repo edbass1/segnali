@@ -1,11 +1,11 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11 04:01",
+ "generated_at": "2026-12-11 20:14",
  "partial": false,
  "stats": {
-  "matches_day": 200,
-  "candidates": 78,
-  "evaluated": 78,
+  "matches_day": 201,
+  "candidates": 76,
+  "evaluated": 76,
   "qualified": 24,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -44,8 +44,8 @@
    "home": "Adelaide United FC",
    "away": "Macarthur Fc",
    "url": "https://www.365scores.com/football/match/a-league-151/adelaide-united-fc-macarthur-fc-2200-67689-151#id=4773517",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -86,19 +86,19 @@
    "home": "Hapoel Petah Tikva",
    "away": "Ironi Tiberias",
    "url": "https://www.365scores.com/football/match/premier-league-42/hapoel-petah-tikva-ironi-tiberias-571-606-42#id=4739265",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-3",
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.34 (casa 1.53 + ospite 1.80) ≥ 2.7"
+    "xg": "xG atteso prematch 3.26 (casa 1.58 + ospite 1.68) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.34,
-     "exp_home": 1.53,
-     "exp_away": 1.8,
+     "total": 3.26,
+     "exp_home": 1.58,
+     "exp_away": 1.68,
      "method": "media generale",
      "season": "2026/2027"
     }
@@ -128,8 +128,8 @@
    "home": "Al-Kholood",
    "away": "Al Hilal Riyadh",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-khlood-al-hilal-riyadh-55800-5457-649#id=4789407",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg",
     "subisce"
@@ -182,8 +182,8 @@
    "home": "Wisla Plock",
    "away": "Rakow Czestochowa",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/wisla-plock-rakow-czestochowa-2231-13058-153#id=4736306",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -225,7 +225,7 @@
    "away": "FC Nürnberg",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/fc-magdeburg-fc-nurnberg-400-346-26#id=4757587",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -267,7 +267,7 @@
    "away": "Al Ahli Jeddah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/ittihad-jeddah-al-ahli-jeddah-8593-8946-649#id=4789408",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -309,7 +309,7 @@
    "away": "TSV Hartberg",
    "url": "https://www.365scores.com/football/match/bundesliga-111/austria-lustenau-tsv-hartberg-1753-5969-111#id=4747907",
    "finished": false,
-   "score": null,
+   "score": "0-3",
    "types": [
     "xg"
    ],
@@ -351,7 +351,7 @@
    "away": "RFC Liege",
    "url": "https://www.365scores.com/football/match/challenger-pro-league-6142/royal-excelsior-virton-rfc-liege-1193-26502-6142#id=4740390",
    "finished": false,
-   "score": null,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -393,7 +393,7 @@
    "away": "Helmond",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/vitesse-helmond-697-713-58#id=4734140",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -438,7 +438,7 @@
    "away": "Den Bosch",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/roda-jc-kerkrade-den-bosch-695-711-58#id=4734142",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -486,7 +486,7 @@
    "away": "VVV-Venlo",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/almere-city-vvv-venlo-7647-704-58#id=4734149",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "storico"
    ],
@@ -534,7 +534,7 @@
    "away": "Dunkerque",
    "url": "https://www.365scores.com/football/match/ligue-2-36/laval-dunkerque-5434-522-36#id=4735476",
    "finished": false,
-   "score": null,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -576,7 +576,7 @@
    "away": "Dijon",
    "url": "https://www.365scores.com/football/match/ligue-2-36/guingamp-dijon-496-502-36#id=4735477",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -618,7 +618,7 @@
    "away": "Rodez",
    "url": "https://www.365scores.com/football/match/ligue-2-36/boulogne-rodez-500-530-36#id=4735478",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
