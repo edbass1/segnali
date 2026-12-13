@@ -1,23 +1,23 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-12 11:15",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-13 03:12",
  "partial": false,
  "stats": {
-  "matches_day": 101,
-  "candidates": 53,
-  "evaluated": 53,
-  "qualified": 12,
+  "matches_day": 106,
+  "candidates": 36,
+  "evaluated": 36,
+  "qualified": 10,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 0,
-   "xg": 8,
-   "segna": 2,
-   "subisce": 3,
+   "storico": 2,
+   "xg": 6,
+   "segna": 0,
+   "subisce": 2,
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 4
+  "seconds": 3
  },
  "skipped_leagues": {},
  "rules": {
@@ -35,73 +35,70 @@
  },
  "matches": [
   {
-   "matchId": 1004808669,
-   "kickoff": "13:00",
-   "kickoff_utc": "2026-12-14T12:00:00Z",
-   "league": "Super League",
-   "country": "IDN",
-   "leagueId": 8983,
-   "home": "Persik Kediri",
-   "away": "Persijap Jepara",
-   "url": "https://www.365scores.com/football/match/super-league-5431/persik-kediri-persijap-jepara-18984-10393-5431#id=4808669",
-   "finished": false,
-   "score": null,
-   "types": [
-    "subisce"
-   ],
-   "reasons": {
-    "subisce": "Ospite ha subito almeno 1 gol in 13/13 partite di campionato 2026/27 (Casa: 10/12) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "subisce": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 13,
-     "strong_n": 13,
-     "strong_pct": 100,
-     "other_k": 10,
-     "other_n": 12,
-     "other_pct": 83
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 12,
-     "scored": 9,
-     "conceded": 10,
-     "no00": 12
-    },
-    "away": {
-     "n": 13,
-     "scored": 7,
-     "conceded": 13,
-     "no00": 13
-    }
-   }
-  },
-  {
-   "matchId": 1004902838,
-   "kickoff": "15:00",
-   "kickoff_utc": "2026-12-14T14:00:00Z",
-   "league": "Premier League",
-   "country": "KSA",
-   "leagueId": 536,
-   "home": "Ahli Wad Madani",
-   "away": "Al Shabab SC Al Managil",
-   "url": "https://www.365scores.com/football/match/premier-league-5481/ahli-wad-madani-al-shabab-sc-al-managil-15875-99105-5481#id=4902838",
+   "matchId": 1004773546,
+   "kickoff": "09:30",
+   "kickoff_utc": "2026-12-15T08:30:00Z",
+   "league": "A-League",
+   "country": "AUS",
+   "leagueId": 113,
+   "home": "Adelaide United FC",
+   "away": "Brisbane Roar FC",
+   "url": "https://www.365scores.com/football/match/a-league-151/adelaide-united-fc-brisbane-roar-fc-2200-6048-151#id=4773546",
    "finished": false,
    "score": null,
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.78 (casa 2.21 + ospite 1.57) ≥ 2.7"
+    "xg": "xG atteso prematch 3.32 (casa 1.28 + ospite 2.04) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.78,
-     "exp_home": 2.21,
-     "exp_away": 1.57,
+     "total": 3.32,
+     "exp_home": 1.28,
+     "exp_away": 2.04,
+     "method": "media generale",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 6,
+     "scored": 4,
+     "conceded": 6,
+     "no00": 6
+    },
+    "away": {
+     "n": 5,
+     "scored": 4,
+     "conceded": 3,
+     "no00": 4
+    }
+   }
+  },
+  {
+   "matchId": 1004902761,
+   "kickoff": "14:00",
+   "kickoff_utc": "2026-12-15T13:00:00Z",
+   "league": "Premier League",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Ahli Marawi",
+   "away": "Al Hilal Club Karma",
+   "url": "https://www.365scores.com/football/match/premier-league-5481/ahli-marawi-al-hilal-club-karma-51278-93094-5481#id=4902761",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 4.57 (casa 2.06 + ospite 2.51) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 4.57,
+     "exp_home": 2.06,
+     "exp_away": 2.51,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }
@@ -114,167 +111,206 @@
      "no00": 17
     },
     "away": {
-     "n": 13,
-     "scored": 10,
+     "n": 16,
+     "scored": 14,
      "conceded": 8,
-     "no00": 11
+     "no00": 16
     }
    }
   },
   {
-   "matchId": 1004884305,
-   "kickoff": "15:20",
-   "kickoff_utc": "2026-12-14T14:20:00Z",
-   "league": "Premier Division",
-   "country": "KUW",
-   "leagueId": 529,
-   "home": "Kuwait SC",
-   "away": "Fahaheel SC",
-   "url": "https://www.365scores.com/football/match/premier-division-5473/kuwait-sc-fahaheel-sc-10290-10552-5473#id=4884305",
-   "finished": false,
-   "score": null,
-   "types": [
-    "segna"
-   ],
-   "reasons": {
-    "segna": "Casa ha segnato almeno 1 gol in 10/10 partite di campionato 2026/27; Ospite in 8/10 (80%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "segna": {
-     "strong": "home",
-     "season": "2026/27",
-     "strong_k": 10,
-     "strong_n": 10,
-     "strong_pct": 100,
-     "other_k": 8,
-     "other_n": 10,
-     "other_pct": 80
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 10,
-     "scored": 10,
-     "conceded": 3,
-     "no00": 10
-    },
-    "away": {
-     "n": 10,
-     "scored": 8,
-     "conceded": 8,
-     "no00": 10
-    }
-   }
-  },
-  {
-   "matchId": 1004804784,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-14T15:00:00Z",
+   "matchId": 1004919521,
+   "kickoff": "14:00",
+   "kickoff_utc": "2026-12-15T13:00:00Z",
    "league": "Premier League",
-   "country": "EGY",
-   "leagueId": 519,
-   "home": "Zed FC",
-   "away": "Petrojet",
-   "url": "https://www.365scores.com/football/match/premier-league-552/zed-fc-petrojet-29732-8302-552#id=4804784",
-   "finished": false,
-   "score": null,
-   "types": [
-    "subisce"
-   ],
-   "reasons": {
-    "subisce": "Ospite ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Casa: 6/10) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "subisce": {
-     "strong": "away",
-     "season": "2026/27",
-     "strong_k": 10,
-     "strong_n": 10,
-     "strong_pct": 100,
-     "other_k": 6,
-     "other_n": 10,
-     "other_pct": 60
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 10,
-     "scored": 7,
-     "conceded": 6,
-     "no00": 8
-    },
-    "away": {
-     "n": 10,
-     "scored": 7,
-     "conceded": 10,
-     "no00": 10
-    }
-   }
-  },
-  {
-   "matchId": 1004732600,
-   "kickoff": "18:30",
-   "kickoff_utc": "2026-12-14T17:30:00Z",
-   "league": "Serie A",
-   "country": "ITA",
-   "leagueId": 55,
-   "home": "Atalanta",
-   "away": "Genoa",
-   "url": "https://www.365scores.com/football/match/serie-a-17/atalanta-genoa-232-231-17#id=4732600",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Ahli Khartoum",
+   "away": "Hilal Al Fashir",
+   "url": "https://www.365scores.com/football/match/premier-league-5481/ahli-khartoum-hilal-al-fashir-15884-19038-5481#id=4919521",
    "finished": false,
    "score": null,
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.23 (casa 1.79 + ospite 1.45) ≥ 2.7"
+    "xg": "xG atteso prematch 4.57 (casa 2.06 + ospite 2.51) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 4.57,
+     "exp_home": 2.06,
+     "exp_away": 2.51,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 17,
+     "scored": 15,
+     "conceded": 13,
+     "no00": 17
+    },
+    "away": {
+     "n": 16,
+     "scored": 14,
+     "conceded": 8,
+     "no00": 16
+    }
+   }
+  },
+  {
+   "matchId": 1004804785,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-15T15:00:00Z",
+   "league": "Premier League",
+   "country": "EGY",
+   "leagueId": 519,
+   "home": "El Gounah",
+   "away": "Abo Qir Semad",
+   "url": "https://www.365scores.com/football/match/premier-league-552/el-gounah-abo-qir-semad-8308-19480-552#id=4804785",
+   "finished": false,
+   "score": null,
+   "types": [
+    "subisce"
+   ],
+   "reasons": {
+    "subisce": "Casa ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Ospite: 7/10) [solo campionato in corso, min. 9 partite per squadra]"
+   },
+   "info": {
+    "subisce": {
+     "strong": "home",
+     "season": "2026/27",
+     "strong_k": 10,
+     "strong_n": 10,
+     "strong_pct": 100,
+     "other_k": 7,
+     "other_n": 10,
+     "other_pct": 70
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 10,
+     "scored": 6,
+     "conceded": 10,
+     "no00": 10
+    },
+    "away": {
+     "n": 10,
+     "scored": 4,
+     "conceded": 7,
+     "no00": 9
+    }
+   }
+  },
+  {
+   "matchId": 1004795367,
+   "kickoff": "18:30",
+   "kickoff_utc": "2026-12-15T17:30:00Z",
+   "league": "Premier League",
+   "country": "RSA",
+   "leagueId": 537,
+   "home": "Kruger United",
+   "away": "Siwelele",
+   "url": "https://www.365scores.com/football/match/premier-league-414/kruger-united-siwelele-82530-90073-414#id=4795367",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.80 (casa 1.51 + ospite 1.28) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.8,
+     "exp_home": 1.51,
+     "exp_away": 1.28,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 11,
+     "scored": 6,
+     "conceded": 8,
+     "no00": 10
+    },
+    "away": {
+     "n": 11,
+     "scored": 7,
+     "conceded": 8,
+     "no00": 10
+    }
+   }
+  },
+  {
+   "matchId": 1004789401,
+   "kickoff": "18:30",
+   "kickoff_utc": "2026-12-15T17:30:00Z",
+   "league": "Saudi League",
+   "country": "KSA",
+   "leagueId": 536,
+   "home": "Al Ahli Jeddah",
+   "away": "Al Ettifaq",
+   "url": "https://www.365scores.com/football/match/saudi-league-649/al-ahli-jeddah-al-ettifaq-8946-8943-649#id=4789401",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.64 (casa 2.40 + ospite 1.25) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.64,
+     "exp_home": 2.4,
+     "exp_away": 1.25,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 17,
+     "scored": 15,
+     "conceded": 13,
+     "no00": 17
+    },
+    "away": {
+     "n": 15,
+     "scored": 12,
+     "conceded": 10,
+     "no00": 14
+    }
+   }
+  },
+  {
+   "matchId": 1004746785,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-15T19:45:00Z",
+   "league": "League One",
+   "country": "ENG",
+   "leagueId": 108,
+   "home": "Doncaster",
+   "away": "Oxford United",
+   "url": "https://www.365scores.com/football/match/league-one-2/doncaster-oxford-united-30-87-2#id=4746785",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.23 (casa 1.68 + ospite 1.55) ≥ 2.7"
    },
    "info": {
     "xg": {
      "total": 3.23,
-     "exp_home": 1.79,
-     "exp_away": 1.45,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 14,
-     "scored": 12,
-     "conceded": 12,
-     "no00": 14
-    },
-    "away": {
-     "n": 14,
-     "scored": 10,
-     "conceded": 11,
-     "no00": 14
-    }
-   }
-  },
-  {
-   "matchId": 1004736307,
-   "kickoff": "19:00",
-   "kickoff_utc": "2026-12-14T18:00:00Z",
-   "league": "Ekstraklasa",
-   "country": "POL",
-   "leagueId": 196,
-   "home": "Piast Gliwice",
-   "away": "Zaglebie Lubin",
-   "url": "https://www.365scores.com/football/match/ekstraklasa-153/piast-gliwice-zaglebie-lubin-2226-2213-153#id=4736307",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.26 (casa 1.71 + ospite 1.55) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.26,
-     "exp_home": 1.71,
+     "exp_home": 1.68,
      "exp_away": 1.55,
      "method": "casa/trasferta",
      "season": "2026/2027"
@@ -283,282 +319,156 @@
    "cur": {
     "home": {
      "n": 17,
-     "scored": 13,
-     "conceded": 12,
+     "scored": 14,
+     "conceded": 13,
      "no00": 16
     },
     "away": {
-     "n": 17,
-     "scored": 13,
-     "conceded": 10,
-     "no00": 15
+     "n": 18,
+     "scored": 17,
+     "conceded": 13,
+     "no00": 17
     }
    }
   },
   {
-   "matchId": 1004739260,
-   "kickoff": "19:30",
-   "kickoff_utc": "2026-12-14T18:30:00Z",
-   "league": "Premier League",
-   "country": "ISR",
-   "leagueId": 127,
-   "home": "Beitar Jerusalem",
-   "away": "Hapoel Tel Aviv",
-   "url": "https://www.365scores.com/football/match/premier-league-42/beitar-jerusalem-hapoel-tel-aviv-559-567-42#id=4739260",
+   "matchId": 1004766347,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-15T19:45:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Torquay",
+   "away": "Dover Athletic",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/torquay-dover-athletic-78-7210-7852#id=4766347",
    "finished": false,
    "score": null,
    "types": [
-    "xg"
+    "storico"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.93 (casa 1.04 + ospite 1.89) ≥ 2.7"
+    "storico": "Ospite: 53 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Casa: 3 0-0 nelle ultime 50 di campionato"
    },
    "info": {
-    "xg": {
-     "total": 2.93,
-     "exp_home": 1.04,
-     "exp_away": 1.89,
-     "method": "media generale",
-     "season": "2026/2027"
+    "storico": {
+     "strong": "away",
+     "streak": 53,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "27/09/2025",
+      "opp": "Hornchurch",
+      "home": false
+     },
+     "other_zz": 3,
+     "other_n": 50
     }
    },
    "cur": {
     "home": {
-     "n": 13,
-     "scored": 10,
-     "conceded": 9,
-     "no00": 12
+     "n": 20,
+     "scored": 14,
+     "conceded": 15,
+     "no00": 18
     },
     "away": {
-     "n": 13,
-     "scored": 10,
-     "conceded": 5,
-     "no00": 11
+     "n": 17,
+     "scored": 13,
+     "conceded": 12,
+     "no00": 17
     }
    }
   },
   {
-   "matchId": 1004734162,
-   "kickoff": "20:00",
-   "kickoff_utc": "2026-12-14T19:00:00Z",
-   "league": "Eerste Divisie",
-   "country": "NED",
-   "leagueId": 111,
-   "home": "Emmen",
-   "away": "Helmond",
-   "url": "https://www.365scores.com/football/match/eerste-divisie-58/emmen-helmond-717-713-58#id=4734162",
+   "matchId": 1004780738,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-15T19:45:00Z",
+   "league": "Non League Premier",
+   "country": "ENG",
+   "leagueId": 8947,
+   "home": "Alvechurch",
+   "away": "Leighton Town",
+   "url": "https://www.365scores.com/football/match/non-league-premier-5677/alvechurch-leighton-town-21506-13374-5677#id=4780738",
    "finished": false,
    "score": null,
    "types": [
     "subisce"
    ],
    "reasons": {
-    "subisce": "Ospite ha subito almeno 1 gol in 18/18 partite di campionato 2026/27 (Casa: 14/18) [solo campionato in corso, min. 9 partite per squadra]"
+    "subisce": "Ospite ha subito almeno 1 gol in 20/20 partite di campionato 2026/27 (Casa: 13/22) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "subisce": {
      "strong": "away",
      "season": "2026/27",
-     "strong_k": 18,
-     "strong_n": 18,
+     "strong_k": 20,
+     "strong_n": 20,
      "strong_pct": 100,
-     "other_k": 14,
-     "other_n": 18,
-     "other_pct": 78
+     "other_k": 13,
+     "other_n": 22,
+     "other_pct": 59
     }
    },
    "cur": {
     "home": {
-     "n": 18,
-     "scored": 13,
-     "conceded": 14,
-     "no00": 18
-    },
-    "away": {
-     "n": 18,
-     "scored": 15,
-     "conceded": 18,
-     "no00": 18
-    }
-   }
-  },
-  {
-   "matchId": 1004751360,
-   "kickoff": "20:30",
-   "kickoff_utc": "2026-12-14T19:30:00Z",
-   "league": "LaLiga 2",
-   "country": "ESP",
-   "leagueId": 140,
-   "home": "CD Eldense",
-   "away": "Andorra CF",
-   "url": "https://www.365scores.com/football/match/laliga-2-12/cd-eldense-andorra-cf-18086-9256-12#id=4751360",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.70 (casa 1.59 + ospite 1.12) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.7,
-     "exp_home": 1.59,
-     "exp_away": 1.12,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 17,
-     "scored": 9,
-     "conceded": 14,
-     "no00": 16
-    },
-    "away": {
-     "n": 17,
-     "scored": 13,
+     "n": 22,
+     "scored": 16,
      "conceded": 13,
-     "no00": 16
+     "no00": 19
+    },
+    "away": {
+     "n": 20,
+     "scored": 15,
+     "conceded": 20,
+     "no00": 20
     }
    }
   },
   {
-   "matchId": 1004735470,
+   "matchId": 1004906090,
    "kickoff": "20:45",
-   "kickoff_utc": "2026-12-14T19:45:00Z",
-   "league": "Ligue 2",
-   "country": "FRA",
-   "leagueId": 110,
-   "home": "Sochaux",
-   "away": "Montpellier",
-   "url": "https://www.365scores.com/football/match/ligue-2-36/sochaux-montpellier-483-491-36#id=4735470",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.94 (casa 1.39 + ospite 1.55) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.94,
-     "exp_home": 1.39,
-     "exp_away": 1.55,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 14,
-     "scored": 8,
-     "conceded": 9,
-     "no00": 11
-    },
-    "away": {
-     "n": 14,
-     "scored": 12,
-     "conceded": 7,
-     "no00": 13
-    }
-   }
-  },
-  {
-   "matchId": 1004741956,
-   "kickoff": "21:00",
-   "kickoff_utc": "2026-12-14T20:00:00Z",
-   "league": "Premier League",
+   "kickoff_utc": "2026-12-15T19:45:00Z",
+   "league": "Non League Premier",
    "country": "ENG",
-   "leagueId": 47,
-   "home": "Hull City",
-   "away": "Tottenham",
-   "url": "https://www.365scores.com/football/match/premier-league-7/hull-city-tottenham-11-114-7#id=4741956",
+   "leagueId": 8947,
+   "home": "Chichester City",
+   "away": "Gloucester",
+   "url": "https://www.365scores.com/football/match/non-league-premier-5677/chichester-city-gloucester-21575-10027-5677#id=4906090",
    "finished": false,
    "score": null,
    "types": [
-    "xg"
+    "storico"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.72 (casa 1.38 + ospite 1.34) ≥ 2.7"
+    "storico": "Casa: 51 partite di campionato consecutive senza 0-0 (ultimo 0-0: 08/11/2025 @ Cray Wanderers); Ospite: 1 0-0 nelle ultime 50 di campionato"
    },
    "info": {
-    "xg": {
-     "total": 2.72,
-     "exp_home": 1.38,
-     "exp_away": 1.34,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 14,
-     "scored": 11,
-     "conceded": 9,
-     "no00": 13
-    },
-    "away": {
-     "n": 14,
-     "scored": 9,
-     "conceded": 8,
-     "no00": 12
-    }
-   }
-  },
-  {
-   "matchId": 1004757229,
-   "kickoff": "21:15",
-   "kickoff_utc": "2026-12-14T20:15:00Z",
-   "league": "Liga Portugal",
-   "country": "POR",
-   "leagueId": 61,
-   "home": "Benfica",
-   "away": "SC Braga",
-   "url": "https://www.365scores.com/football/match/liga-portugal-73/benfica-sc-braga-888-895-73#id=4757229",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg",
-    "segna"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.87 (casa 1.72 + ospite 1.15) ≥ 2.7",
-    "segna": "Casa ha segnato almeno 1 gol in 13/13 partite di campionato 2026/27; Ospite in 11/13 (85%) [solo campionato in corso, min. 9 partite per squadra]"
-   },
-   "info": {
-    "xg": {
-     "total": 2.87,
-     "exp_home": 1.72,
-     "exp_away": 1.15,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    },
-    "segna": {
+    "storico": {
      "strong": "home",
-     "season": "2026/27",
-     "strong_k": 13,
-     "strong_n": 13,
-     "strong_pct": 100,
-     "other_k": 11,
-     "other_n": 13,
-     "other_pct": 85
+     "streak": 51,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "08/11/2025",
+      "opp": "Cray Wanderers",
+      "home": false
+     },
+     "other_zz": 1,
+     "other_n": 50
     }
    },
    "cur": {
     "home": {
-     "n": 13,
-     "scored": 13,
-     "conceded": 6,
-     "no00": 13
+     "n": 21,
+     "scored": 18,
+     "conceded": 17,
+     "no00": 21
     },
     "away": {
-     "n": 13,
-     "scored": 11,
-     "conceded": 8,
-     "no00": 12
+     "n": 20,
+     "scored": 17,
+     "conceded": 16,
+     "no00": 19
     }
    }
   }
