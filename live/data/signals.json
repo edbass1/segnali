@@ -11478,8 +11478,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/premier-league-414/richards-bay-orlando-pirates-49250-5450-414#id=4795362",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -11494,7 +11494,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-16 16:28"
  },
  {
   "id": "1004795362-segna",
@@ -11542,8 +11543,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/premier-league-414/richards-bay-orlando-pirates-49250-5450-414#id=4795362",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -11563,6 +11564,7 @@
     "no00": 10
    }
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-16 16:28"
  }
 ]
