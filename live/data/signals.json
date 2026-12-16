@@ -11431,5 +11431,138 @@
   },
   "telegram": true,
   "resolved": "2026-12-07 00:19"
+ },
+ {
+  "id": "1004795362-xg",
+  "type": "xg",
+  "time": "2026-12-16 15:48",
+  "ts": 1797432509,
+  "league": "Premier League",
+  "country": "RSA",
+  "leagueId": 537,
+  "home": "Richards Bay",
+  "away": "Orlando Pirates",
+  "matchId": 1004795362,
+  "reason": "xG atteso prematch 3.14 (casa 1.06 + ospite 2.09) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    0,
+    10
+   ],
+   "sot": [
+    0,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    1,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/premier-league-414/richards-bay-orlando-pirates-49250-5450-414#id=4795362",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "total": 3.145,
+   "exp_home": 1.057,
+   "exp_away": 2.088,
+   "h_for": 1.228,
+   "h_ag": 2.016,
+   "a_for": 2.16,
+   "a_ag": 0.885,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004795362-segna",
+  "type": "segna",
+  "time": "2026-12-16 15:48",
+  "ts": 1797432509,
+  "league": "Premier League",
+  "country": "RSA",
+  "leagueId": 537,
+  "home": "Richards Bay",
+  "away": "Orlando Pirates",
+  "matchId": 1004795362,
+  "reason": "Casa ha segnato almeno 1 gol in 11/11 partite di campionato 2026/27; Ospite in 10/10 (100%) [solo campionato in corso, min. 9 partite per squadra]",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    0,
+    10
+   ],
+   "sot": [
+    0,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    1,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/premier-league-414/richards-bay-orlando-pirates-49250-5450-414#id=4795362",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "season": "2026/27",
+   "strong": "home",
+   "home": {
+    "n": 11,
+    "scored": 11,
+    "conceded": 10,
+    "no00": 11
+   },
+   "away": {
+    "n": 10,
+    "scored": 10,
+    "conceded": 2,
+    "no00": 10
+   }
+  },
+  "telegram": true
  }
 ]
