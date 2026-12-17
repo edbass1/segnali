@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-17 08:42",
+ "generated_at": "2026-12-17 15:51",
  "partial": false,
  "stats": {
-  "matches_day": 461,
+  "matches_day": 465,
   "candidates": 277,
   "evaluated": 277,
   "qualified": 101,
@@ -2686,6 +2686,50 @@
    }
   },
   {
+   "matchId": 1004766222,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-19T15:00:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Darlington",
+   "away": "Bedford Town",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/darlington-bedford-fc-56-14872-7852#id=4766222",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: almeno 67 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Ospite: 2 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 67,
+     "complete": false,
+     "capped": false,
+     "last00": null,
+     "other_zz": 2,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 21,
+     "scored": 17,
+     "conceded": 19,
+     "no00": 21
+    },
+    "away": {
+     "n": 21,
+     "scored": 17,
+     "conceded": 18,
+     "no00": 21
+    }
+   }
+  },
+  {
    "matchId": 1004766223,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-19T15:00:00Z",
@@ -2730,50 +2774,6 @@
      "scored": 18,
      "conceded": 15,
      "no00": 20
-    }
-   }
-  },
-  {
-   "matchId": 1004766222,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-19T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Darlington",
-   "away": "Bedford Town",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/darlington-bedford-fc-56-14872-7852#id=4766222",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: almeno 67 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Ospite: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 67,
-     "complete": false,
-     "capped": false,
-     "last00": null,
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 21,
-     "scored": 17,
-     "conceded": 19,
-     "no00": 21
-    },
-    "away": {
-     "n": 21,
-     "scored": 17,
-     "conceded": 18,
-     "no00": 21
     }
    }
   },

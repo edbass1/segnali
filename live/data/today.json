@@ -1,11 +1,11 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17 08:42",
+ "generated_at": "2026-12-17 15:50",
  "partial": false,
  "stats": {
-  "matches_day": 91,
-  "candidates": 15,
-  "evaluated": 15,
+  "matches_day": 93,
+  "candidates": 16,
+  "evaluated": 16,
   "qualified": 5,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -44,8 +44,8 @@
    "home": "Mumbai City",
    "away": "Mohun Bagan",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/mumbai-city-mohun-bagan-21987-15482-6172#id=4865203",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -87,7 +87,7 @@
    "away": "East Bengal",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/bengaluru-fc-east-bengal-15462-15458-6172#id=4865201",
    "finished": false,
-   "score": null,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -129,7 +129,7 @@
    "away": "Ittihad Jeddah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-12135-8593-649#id=4789395",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
