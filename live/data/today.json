@@ -1,9 +1,9 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17 15:50",
+ "generated_at": "2026-12-17 20:30",
  "partial": false,
  "stats": {
-  "matches_day": 93,
+  "matches_day": 96,
   "candidates": 16,
   "evaluated": 16,
   "qualified": 5,
@@ -86,8 +86,8 @@
    "home": "Bengaluru FC",
    "away": "East Bengal",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/bengaluru-fc-east-bengal-15462-15458-6172#id=4865201",
-   "finished": false,
-   "score": "2-3",
+   "finished": true,
+   "score": "3-3",
    "types": [
     "xg"
    ],
@@ -128,8 +128,8 @@
    "home": "Al Riyadh SC",
    "away": "Ittihad Jeddah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-ittihad-jeddah-12135-8593-649#id=4789395",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -170,8 +170,8 @@
    "home": "Al Hilal Riyadh",
    "away": "Abha Club",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-hilal-riyadh-abha-club-5457-14898-649#id=4789397",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -213,7 +213,7 @@
    "away": "Lech Poznan",
    "url": "https://www.365scores.com/football/match/ekstraklasa-153/wisla-plock-lech-poznan-2231-2211-153#id=4736432",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
