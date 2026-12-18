@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-18 15:37",
+ "generated_at": "2026-12-18 20:28",
  "partial": false,
  "stats": {
   "matches_day": 472,
@@ -1228,23 +1228,23 @@
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.28 (casa 1.53 + ospite 1.75) ≥ 2.7"
+    "xg": "xG atteso prematch 3.46 (casa 1.58 + ospite 1.88) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.28,
-     "exp_home": 1.53,
-     "exp_away": 1.75,
+     "total": 3.46,
+     "exp_home": 1.58,
+     "exp_away": 1.88,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }
    },
    "cur": {
     "home": {
-     "n": 16,
-     "scored": 11,
-     "conceded": 12,
-     "no00": 13
+     "n": 17,
+     "scored": 12,
+     "conceded": 13,
+     "no00": 14
     },
     "away": {
      "n": 20,

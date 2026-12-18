@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18 15:37",
+ "generated_at": "2026-12-18 20:27",
  "partial": false,
  "stats": {
   "matches_day": 190,
@@ -220,7 +220,7 @@
    "home": "Al Khaleej Club",
    "away": "Diriyah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-khaleej-club-diriyah-12138-13801-649#id=4789396",
-   "finished": false,
+   "finished": true,
    "score": "1-5",
    "types": [
     "xg"
@@ -262,8 +262,8 @@
    "home": "Al Taawoun",
    "away": "Al Faysaly",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-taawoun-al-faysaly-8941-8949-649#id=4789393",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -304,20 +304,20 @@
    "home": "Kuwait SC",
    "away": "Kazma SC",
    "url": "https://www.365scores.com/football/match/premier-division-5473/kuwait-sc-kazma-sc-10290-10293-5473#id=4884307",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "segna"
    ],
    "reasons": {
-    "segna": "Casa ha segnato almeno 1 gol in 12/12 partite di campionato 2026/27; Ospite in 8/10 (80%) [solo campionato in corso, min. 9 partite per squadra]"
+    "segna": "Casa ha segnato almeno 1 gol in 13/13 partite di campionato 2026/27; Ospite in 8/10 (80%) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "segna": {
      "strong": "home",
      "season": "2026/27",
-     "strong_k": 12,
-     "strong_n": 12,
+     "strong_k": 13,
+     "strong_n": 13,
      "strong_pct": 100,
      "other_k": 8,
      "other_n": 10,
@@ -326,10 +326,10 @@
    },
    "cur": {
     "home": {
-     "n": 12,
-     "scored": 12,
-     "conceded": 5,
-     "no00": 12
+     "n": 13,
+     "scored": 13,
+     "conceded": 6,
+     "no00": 13
     },
     "away": {
      "n": 10,
@@ -349,8 +349,8 @@
    "home": "Kasimpasa",
    "away": "Fenerbahçe SK",
    "url": "https://www.365scores.com/football/match/super-lig-78/kasimpasa-fenerbahce-sk-962-946-78#id=4764335",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -391,8 +391,8 @@
    "home": "Amed SK",
    "away": "Goztepe",
    "url": "https://www.365scores.com/football/match/super-lig-78/amedspor-goztepe-26968-6173-78#id=4764337",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -433,8 +433,8 @@
    "home": "Energie Cottbus",
    "away": "Holstein Kiel",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/energie-cottbus-holstein-kiel-9914-430-26#id=4757575",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -475,8 +475,8 @@
    "home": "FC Nürnberg",
    "away": "Osnabrück",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/fc-nurnberg-osnabruck-346-360-26#id=4757578",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -517,8 +517,8 @@
    "home": "Frosinone",
    "away": "Lazio",
    "url": "https://www.365scores.com/football/match/serie-a-17/frosinone-lazio-254-236-17#id=4732588",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-6",
    "types": [
     "xg",
     "segna"
@@ -572,7 +572,7 @@
    "away": "Waldhof Mannheim",
    "url": "https://www.365scores.com/football/match/3.-liga-34/viktoria-koln-sv-waldhof-mannheim-07-e.v.-9715-9930-34#id=4763346",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -620,7 +620,7 @@
    "away": "Royal Excelsior Virton",
    "url": "https://www.365scores.com/football/match/challenger-pro-league-6142/patro-eisden-royal-excelsior-virton-20657-1193-6142#id=4740379",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -662,7 +662,7 @@
    "away": "Den Bosch",
    "url": "https://www.365scores.com/football/match/eerste-divisie-58/fc-dordrecht-den-bosch-718-711-58#id=4734137",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico"
    ],
@@ -710,7 +710,7 @@
    "away": "FC Winterthur",
    "url": "https://www.365scores.com/football/match/challenge-league-96/aarau-fc-winterthur-1143-1153-96#id=4738535",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico"
    ],
