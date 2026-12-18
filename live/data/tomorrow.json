@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-18 03:01",
+ "generated_at": "2026-12-18 08:56",
  "partial": false,
  "stats": {
-  "matches_day": 464,
+  "matches_day": 465,
   "candidates": 277,
   "evaluated": 277,
   "qualified": 101,
@@ -679,48 +679,6 @@
    }
   },
   {
-   "matchId": 1004745968,
-   "kickoff": "13:30",
-   "kickoff_utc": "2026-12-19T12:30:00Z",
-   "league": "Championship",
-   "country": "ENG",
-   "leagueId": 48,
-   "home": "Birmingham",
-   "away": "West Ham United",
-   "url": "https://www.365scores.com/football/match/championship-1/birmingham-west-ham-united-1-113-1#id=4745968",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.17 (casa 1.53 + ospite 1.64) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.17,
-     "exp_home": 1.53,
-     "exp_away": 1.64,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 21,
-     "scored": 18,
-     "conceded": 14,
-     "no00": 20
-    },
-    "away": {
-     "n": 21,
-     "scored": 19,
-     "conceded": 15,
-     "no00": 21
-    }
-   }
-  },
-  {
    "matchId": 1004745967,
    "kickoff": "13:30",
    "kickoff_utc": "2026-12-19T12:30:00Z",
@@ -758,6 +716,48 @@
      "n": 21,
      "scored": 16,
      "conceded": 20,
+     "no00": 21
+    }
+   }
+  },
+  {
+   "matchId": 1004745968,
+   "kickoff": "13:30",
+   "kickoff_utc": "2026-12-19T12:30:00Z",
+   "league": "Championship",
+   "country": "ENG",
+   "leagueId": 48,
+   "home": "Birmingham",
+   "away": "West Ham United",
+   "url": "https://www.365scores.com/football/match/championship-1/birmingham-west-ham-united-1-113-1#id=4745968",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.17 (casa 1.53 + ospite 1.64) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.17,
+     "exp_home": 1.53,
+     "exp_away": 1.64,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 21,
+     "scored": 18,
+     "conceded": 14,
+     "no00": 20
+    },
+    "away": {
+     "n": 21,
+     "scored": 19,
+     "conceded": 15,
      "no00": 21
     }
    }
