@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18 08:56",
+ "generated_at": "2026-12-18 15:37",
  "partial": false,
  "stats": {
   "matches_day": 190,
@@ -44,8 +44,8 @@
    "home": "PSS Sleman",
    "away": "Persijap Jepara",
    "url": "https://www.365scores.com/football/match/super-league-5431/pss-sleman-persijap-jepara-47188-10393-5431#id=4808663",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "subisce"
    ],
@@ -89,8 +89,8 @@
    "home": "Sydney FC",
    "away": "Perth Glory FC",
    "url": "https://www.365scores.com/football/match/a-league-151/sydney-fc-perth-glory-fc-2206-2204-151#id=4773511",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -131,8 +131,8 @@
    "home": "Johor Darul Ta’zim",
    "away": "Sabah FA",
    "url": "https://www.365scores.com/football/match/liga-super-5432/johor-darul-ta’zim-sabah-fa-10080-18909-5432#id=4784478",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-0",
    "types": [
     "storico"
    ],
@@ -175,8 +175,8 @@
    "home": "Kheybar Khorramabad",
    "away": "Malavan",
    "url": "https://www.365scores.com/football/match/persian-gulf-pro-league-561/kheybar-khorramabad-malavan-26662-9346-561#id=4891612",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "subisce"
    ],
@@ -221,7 +221,7 @@
    "away": "Diriyah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-khaleej-club-diriyah-12138-13801-649#id=4789396",
    "finished": false,
-   "score": null,
+   "score": "1-5",
    "types": [
     "xg"
    ],
