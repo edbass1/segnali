@@ -11566,5 +11566,69 @@
   },
   "telegram": true,
   "resolved": "2026-12-16 16:28"
+ },
+ {
+  "id": "1004784246-xg",
+  "type": "xg",
+  "time": "2026-12-19 16:18",
+  "ts": 1797693528,
+  "league": "Serie B",
+  "country": "ITA",
+  "leagueId": 86,
+  "home": "Vicenza",
+  "away": "Sudtirol",
+  "matchId": 1004784246,
+  "reason": "xG atteso prematch 2.72 (casa 1.37 + ospite 1.35) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    32,
+    68
+   ],
+   "shots": [
+    5,
+    12
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    1,
+    2
+   ],
+   "box": null,
+   "corners": [
+    4,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/serie-b-18/vicenza-sudtirol-261-7576-18#id=4784246",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.719,
+   "exp_home": 1.367,
+   "exp_away": 1.352,
+   "h_for": 0.889,
+   "h_ag": 1.656,
+   "a_for": 1.048,
+   "a_ag": 1.845,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
