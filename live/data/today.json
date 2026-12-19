@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19 08:20",
+ "generated_at": "2026-12-19 14:30",
  "partial": false,
  "stats": {
-  "matches_day": 479,
+  "matches_day": 482,
   "candidates": 279,
   "evaluated": 279,
   "qualified": 101,
@@ -130,7 +130,7 @@
    "home": "V-Varen Nagasaki",
    "away": "Urawa Red Diamonds",
    "url": "https://www.365scores.com/football/match/j1-league-147/v-varen-nagasaki-urawa-red-diamonds-10304-2141-147#id=4739514",
-   "finished": false,
+   "finished": true,
    "score": "1-1",
    "types": [
     "xg"
@@ -172,7 +172,7 @@
    "home": "Vissel Kobe",
    "away": "Yokohama F. Marinos",
    "url": "https://www.365scores.com/football/match/j1-league-147/vissel-kobe-yokohama-f.-marinos-2151-2147-147#id=4739516",
-   "finished": false,
+   "finished": true,
    "score": "2-1",
    "types": [
     "xg"
@@ -214,8 +214,8 @@
    "home": "Gamba Osaka",
    "away": "Machida Zelvia",
    "url": "https://www.365scores.com/football/match/j1-league-147/gamba-osaka-machida-zelvia-2150-9133-147#id=4739517",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -256,8 +256,8 @@
    "home": "Kawasaki Frontale",
    "away": "Kashiwa Reysol",
    "url": "https://www.365scores.com/football/match/j1-league-147/kawasaki-frontale-kashiwa-reysol-2143-2145-147#id=4739520",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "4-0",
    "types": [
     "xg"
    ],
@@ -298,8 +298,8 @@
    "home": "Konyaspor",
    "away": "Eyupspor",
    "url": "https://www.365scores.com/football/match/super-lig-78/konyaspor-eyupspor-957-6174-78#id=4764339",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -340,8 +340,8 @@
    "home": "Chiangrai United",
    "away": "Rasisalai United",
    "url": "https://www.365scores.com/football/match/premier-league-475/chiangrai-united-rasi-salai-united-8403-96409-475#id=4778567",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg",
     "subisce"
@@ -395,7 +395,7 @@
    "away": "Dynamo Dresden",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/karlsruher-dynamo-dresden-336-396-26#id=4757576",
    "finished": false,
-   "score": null,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -437,7 +437,7 @@
    "away": "Hertha Berlin",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/st.-pauli-hertha-berlin-359-342-26#id=4757582",
    "finished": false,
-   "score": null,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -479,7 +479,7 @@
    "away": "Arminia Bielefeld",
    "url": "https://www.365scores.com/football/match/bundesliga-2-26/wolfsburg-arminia-bielefeld-339-345-26#id=4757583",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -521,7 +521,7 @@
    "away": "Sukhothai FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/sisaket-fc-sukhothai-fc-7756-19397-475#id=4777446",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -563,7 +563,7 @@
    "away": "Bolton",
    "url": "https://www.365scores.com/football/match/championship-1/watford-fc-bolton-4-118-1#id=4745959",
    "finished": false,
-   "score": null,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -605,7 +605,7 @@
    "away": "Preston",
    "url": "https://www.365scores.com/football/match/championship-1/swansea-preston-28-23-1#id=4745960",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -647,7 +647,7 @@
    "away": "Charlton",
    "url": "https://www.365scores.com/football/match/championship-1/millwall-charlton-45-8-1#id=4745963",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -689,7 +689,7 @@
    "away": "Cardiff",
    "url": "https://www.365scores.com/football/match/championship-1/bristol-city-cardiff-6-14-1#id=4745967",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -731,7 +731,7 @@
    "away": "West Ham United",
    "url": "https://www.365scores.com/football/match/championship-1/birmingham-west-ham-united-1-113-1#id=4745968",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -773,7 +773,7 @@
    "away": "Luton",
    "url": "https://www.365scores.com/football/match/league-one-2/sheffield-wed-luton-25-49-2#id=4746635",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -815,7 +815,7 @@
    "away": "Huddersfield",
    "url": "https://www.365scores.com/football/match/league-one-2/barnsley-huddersfield-17-41-2#id=4746642",
    "finished": false,
-   "score": null,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -857,7 +857,7 @@
    "away": "Eastleigh",
    "url": "https://www.365scores.com/football/match/national-league-4/woking-eastleigh-90-10014-4#id=4765381",
    "finished": false,
-   "score": null,
+   "score": "3-1",
    "types": [
     "storico"
    ],
@@ -905,7 +905,7 @@
    "away": "Newcastle United",
    "url": "https://www.365scores.com/football/match/premier-league-7/brentford-newcastle-united-63-116-7#id=4741949",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -947,7 +947,7 @@
    "away": "Uthai Thani",
    "url": "https://www.365scores.com/football/match/premier-league-475/prachuap-fc-uthai-thani-12453-29830-475#id=4777445",
    "finished": false,
-   "score": null,
+   "score": "3-0",
    "types": [
     "xg",
     "subisce"
@@ -1001,7 +1001,7 @@
    "away": "Racing Santander",
    "url": "https://www.365scores.com/football/match/laliga-11/sevilla-racing-santander-135-137-11#id=4750743",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg",
     "subisce"
@@ -1055,7 +1055,7 @@
    "away": "Las Palmas",
    "url": "https://www.365scores.com/football/match/laliga-2-12/sabadell-las-palmas-6160-167-12#id=4751375",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -1083,48 +1083,6 @@
      "scored": 14,
      "conceded": 11,
      "no00": 16
-    }
-   }
-  },
-  {
-   "matchId": 1004739257,
-   "kickoff": "14:00",
-   "kickoff_utc": "2026-12-19T13:00:00Z",
-   "league": "Premier League",
-   "country": "ISR",
-   "leagueId": 127,
-   "home": "Hapoel Tel Aviv",
-   "away": "Hapoel Haifa",
-   "url": "https://www.365scores.com/football/match/premier-league-42/hapoel-tel-aviv-hapoel-haifa-567-575-42#id=4739257",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.92 (casa 1.76 + ospite 1.16) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.92,
-     "exp_home": 1.76,
-     "exp_away": 1.16,
-     "method": "media generale",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 14,
-     "scored": 10,
-     "conceded": 6,
-     "no00": 12
-    },
-    "away": {
-     "n": 14,
-     "scored": 10,
-     "conceded": 13,
-     "no00": 13
     }
    }
   },
@@ -1171,6 +1129,48 @@
    }
   },
   {
+   "matchId": 1004739257,
+   "kickoff": "14:00",
+   "kickoff_utc": "2026-12-19T13:00:00Z",
+   "league": "Premier League",
+   "country": "ISR",
+   "leagueId": 127,
+   "home": "Hapoel Tel Aviv",
+   "away": "Hapoel Haifa",
+   "url": "https://www.365scores.com/football/match/premier-league-42/hapoel-tel-aviv-hapoel-haifa-567-575-42#id=4739257",
+   "finished": false,
+   "score": "0-0",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.92 (casa 1.76 + ospite 1.16) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.92,
+     "exp_home": 1.76,
+     "exp_away": 1.16,
+     "method": "media generale",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 14,
+     "scored": 10,
+     "conceded": 6,
+     "no00": 12
+    },
+    "away": {
+     "n": 14,
+     "scored": 10,
+     "conceded": 13,
+     "no00": 13
+    }
+   }
+  },
+  {
    "matchId": 1004764336,
    "kickoff": "14:00",
    "kickoff_utc": "2026-12-19T13:00:00Z",
@@ -1181,7 +1181,7 @@
    "away": "Erzurumspor FK",
    "url": "https://www.365scores.com/football/match/super-lig-78/basaksehir-erzurum-bb-958-14693-78#id=4764336",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
