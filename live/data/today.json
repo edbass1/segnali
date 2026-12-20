@@ -1,11 +1,11 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20 04:11",
+ "generated_at": "2026-12-20 10:39",
  "partial": false,
  "stats": {
-  "matches_day": 321,
-  "candidates": 146,
-  "evaluated": 146,
+  "matches_day": 322,
+  "candidates": 147,
+  "evaluated": 147,
   "qualified": 48,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 10
+  "seconds": 11
  },
  "skipped_leagues": {},
  "rules": {
@@ -45,7 +45,7 @@
    "away": "Newcastle Jets FC",
    "url": "https://www.365scores.com/football/match/a-league-151/adelaide-united-fc-newcastle-jets-fc-2200-2203-151#id=4773507",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -87,7 +87,7 @@
    "away": "Selangor",
    "url": "https://www.365scores.com/football/match/liga-super-5432/kuching-city-fc-selangor-51307-10087-5432#id=4784479",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico"
    ],
