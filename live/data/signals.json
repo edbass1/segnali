@@ -11631,5 +11631,69 @@
   },
   "telegram": true,
   "resolved": "2026-12-19 19:50"
+ },
+ {
+  "id": "1004740384-xg",
+  "type": "xg",
+  "time": "2026-12-20 17:17",
+  "ts": 1797783473,
+  "league": "Challenger Pro League",
+  "country": "BEL",
+  "leagueId": 264,
+  "home": "Sporting Hasselt",
+  "away": "K.S.C. Lokeren-Temse",
+  "matchId": 1004740384,
+  "reason": "xG atteso prematch 3.37 (casa 1.62 + ospite 1.75) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    44,
+    56
+   ],
+   "shots": [
+    11,
+    13
+   ],
+   "sot": [
+    1,
+    4
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    3,
+    5
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/challenger-pro-league-6142/sporting-hasselt-k.s.c.-lokeren-temse-21283-1180-6142#id=4740384",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "total": 3.374,
+   "exp_home": 1.622,
+   "exp_away": 1.752,
+   "h_for": 1.766,
+   "h_ag": 1.878,
+   "a_for": 1.626,
+   "a_ag": 1.478,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
