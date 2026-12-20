@@ -11743,8 +11743,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "0-1",
   "url": "https://www.365scores.com/football/match/super-league-95/fc-thun-fc-sion-1147-1145-95#id=4738648",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -11759,6 +11759,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-20 20:51"
  }
 ]
