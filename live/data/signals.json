@@ -11695,5 +11695,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004738648-xg",
+  "type": "xg",
+  "time": "2026-12-20 17:47",
+  "ts": 1797785274,
+  "league": "Super League",
+  "country": "SUI",
+  "leagueId": 69,
+  "home": "FC Thun",
+  "away": "FC Sion",
+  "matchId": 1004738648,
+  "reason": "xG atteso prematch 3.64 (casa 1.59 + ospite 2.06) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    43,
+    57
+   ],
+   "shots": [
+    8,
+    8
+   ],
+   "sot": [
+    1,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    1,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/super-league-95/fc-thun-fc-sion-1147-1145-95#id=4738648",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.643,
+   "exp_home": 1.586,
+   "exp_away": 2.056,
+   "h_for": 1.56,
+   "h_ag": 2.009,
+   "a_for": 2.104,
+   "a_ag": 1.613,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
