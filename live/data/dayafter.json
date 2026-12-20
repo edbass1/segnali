@@ -1,20 +1,20 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-20 20:33",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-21 00:01",
  "partial": false,
  "stats": {
-  "matches_day": 72,
-  "candidates": 27,
-  "evaluated": 27,
-  "qualified": 7,
+  "matches_day": 87,
+  "candidates": 34,
+  "evaluated": 34,
+  "qualified": 10,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 1,
-   "xg": 5,
-   "segna": 1,
-   "subisce": 1,
-   "mai00": 0
+   "storico": 3,
+   "xg": 4,
+   "segna": 0,
+   "subisce": 5,
+   "mai00": 1
   },
   "requests": 0,
   "seconds": 3
@@ -35,28 +35,28 @@
  },
  "matches": [
   {
-   "matchId": 1004777440,
+   "matchId": 1004778566,
    "kickoff": "12:00",
-   "kickoff_utc": "2026-12-22T11:00:00Z",
+   "kickoff_utc": "2026-12-23T11:00:00Z",
    "league": "Premier League",
    "country": "THA",
    "leagueId": 8984,
-   "home": "Rayong FC",
-   "away": "Sisaket FC",
-   "url": "https://www.365scores.com/football/match/premier-league-475/rayong-fc-sisaket-fc-12094-7756-475#id=4777440",
+   "home": "Rasisalai United",
+   "away": "Prachuap FC",
+   "url": "https://www.365scores.com/football/match/premier-league-475/rasi-salai-united-prachuap-fc-96409-12453-475#id=4778566",
    "finished": false,
    "score": null,
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.77 (casa 1.81 + ospite 0.96) ≥ 2.7"
+    "xg": "xG atteso prematch 2.81 (casa 1.10 + ospite 1.71) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 2.77,
-     "exp_home": 1.81,
-     "exp_away": 0.96,
+     "total": 2.81,
+     "exp_home": 1.1,
+     "exp_away": 1.71,
      "method": "casa/trasferta",
      "season": "2026/2027"
     }
@@ -64,77 +64,35 @@
    "cur": {
     "home": {
      "n": 13,
-     "scored": 11,
-     "conceded": 11,
+     "scored": 10,
+     "conceded": 12,
      "no00": 13
     },
     "away": {
      "n": 12,
      "scored": 10,
-     "conceded": 9,
+     "conceded": 7,
      "no00": 11
     }
    }
   },
   {
-   "matchId": 1004865197,
-   "kickoff": "12:30",
-   "kickoff_utc": "2026-12-22T11:30:00Z",
-   "league": "Indian Super League",
-   "country": "IND",
-   "leagueId": 9478,
-   "home": "Bengaluru FC",
-   "away": "Punjab FC",
-   "url": "https://www.365scores.com/football/match/indian-super-league-6172/bengaluru-fc-punjab-fc-15462-46373-6172#id=4865197",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.86 (casa 1.64 + ospite 1.22) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.86,
-     "exp_home": 1.64,
-     "exp_away": 1.22,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 8,
-     "scored": 8,
-     "conceded": 5,
-     "no00": 8
-    },
-    "away": {
-     "n": 8,
-     "scored": 6,
-     "conceded": 6,
-     "no00": 7
-    }
-   }
-  },
-  {
-   "matchId": 1004808654,
-   "kickoff": "13:00",
-   "kickoff_utc": "2026-12-22T12:00:00Z",
-   "league": "Super League",
-   "country": "IDN",
-   "leagueId": 8983,
-   "home": "Persijap Jepara",
-   "away": "Persija Jakarta",
-   "url": "https://www.365scores.com/football/match/super-league-5431/persijap-jepara-persija-jakarta-10393-10075-5431#id=4808654",
+   "matchId": 1004891605,
+   "kickoff": "12:45",
+   "kickoff_utc": "2026-12-23T11:45:00Z",
+   "league": "Persian Gulf Pro League",
+   "country": "IRN",
+   "leagueId": 523,
+   "home": "Malavan",
+   "away": "Esteghlal FC Tehran",
+   "url": "https://www.365scores.com/football/match/persian-gulf-pro-league-561/malavan-esteghlal-fc-tehran-9346-9358-561#id=4891605",
    "finished": false,
    "score": null,
    "types": [
     "subisce"
    ],
    "reasons": {
-    "subisce": "Casa ha subito almeno 1 gol in 15/15 partite di campionato 2026/27 (Ospite: 7/14) [solo campionato in corso, min. 9 partite per squadra]"
+    "subisce": "Casa ha subito almeno 1 gol in 15/15 partite di campionato 2026/27 (Ospite: 5/15) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "subisce": {
@@ -143,209 +101,411 @@
      "strong_k": 15,
      "strong_n": 15,
      "strong_pct": 100,
-     "other_k": 7,
-     "other_n": 14,
-     "other_pct": 50
+     "other_k": 5,
+     "other_n": 15,
+     "other_pct": 33
     }
    },
    "cur": {
     "home": {
      "n": 15,
-     "scored": 9,
+     "scored": 10,
      "conceded": 15,
      "no00": 15
     },
     "away": {
-     "n": 14,
-     "scored": 13,
-     "conceded": 7,
-     "no00": 13
+     "n": 15,
+     "scored": 12,
+     "conceded": 5,
+     "no00": 12
     }
    }
   },
   {
-   "matchId": 1004865196,
-   "kickoff": "15:00",
-   "kickoff_utc": "2026-12-22T14:00:00Z",
-   "league": "Indian Super League",
-   "country": "IND",
-   "leagueId": 9478,
-   "home": "Goa",
-   "away": "Mohun Bagan",
-   "url": "https://www.365scores.com/football/match/indian-super-league-6172/goa-mohun-bagan-21985-15482-6172#id=4865196",
+   "matchId": 1004777436,
+   "kickoff": "13:00",
+   "kickoff_utc": "2026-12-23T12:00:00Z",
+   "league": "Premier League",
+   "country": "THA",
+   "leagueId": 8984,
+   "home": "Uthai Thani",
+   "away": "Buriram United",
+   "url": "https://www.365scores.com/football/match/premier-league-475/uthai-thani-buriram-united-29830-7747-475#id=4777436",
    "finished": false,
    "score": null,
    "types": [
-    "segna"
+    "xg",
+    "subisce",
+    "mai00"
    ],
    "reasons": {
-    "segna": "Casa ha segnato almeno 1 gol in 9/9 partite di campionato 2026/27; Ospite in 8/10 (80%) [solo campionato in corso, min. 9 partite per squadra]"
+    "xg": "xG atteso prematch 2.86 (casa 1.18 + ospite 1.69) ≥ 2.7",
+    "subisce": "Casa ha subito almeno 1 gol in 13/13 partite di campionato 2026/27 (Ospite: 9/11) [solo campionato in corso, min. 9 partite per squadra]",
+    "mai00": "Casa: over 0.5 totali (nessuno 0-0) in 13/13 partite di campionato 2026/27; Ospite: 11/11 senza 0-0 (100%) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
-    "segna": {
+    "xg": {
+     "total": 2.86,
+     "exp_home": 1.18,
+     "exp_away": 1.69,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    },
+    "subisce": {
      "strong": "home",
      "season": "2026/27",
-     "strong_k": 9,
-     "strong_n": 9,
+     "strong_k": 13,
+     "strong_n": 13,
      "strong_pct": 100,
-     "other_k": 8,
-     "other_n": 10,
-     "other_pct": 80
+     "other_k": 9,
+     "other_n": 11,
+     "other_pct": 82
+    },
+    "mai00": {
+     "strong": "home",
+     "season": "2026/27",
+     "strong_k": 13,
+     "strong_n": 13,
+     "strong_pct": 100,
+     "other_k": 11,
+     "other_n": 11,
+     "other_pct": 100
     }
    },
    "cur": {
     "home": {
-     "n": 9,
-     "scored": 9,
-     "conceded": 7,
-     "no00": 9
+     "n": 13,
+     "scored": 10,
+     "conceded": 13,
+     "no00": 13
+    },
+    "away": {
+     "n": 11,
+     "scored": 11,
+     "conceded": 9,
+     "no00": 11
+    }
+   }
+  },
+  {
+   "matchId": 1004784477,
+   "kickoff": "13:15",
+   "kickoff_utc": "2026-12-23T12:15:00Z",
+   "league": "Liga Super - Regular Season",
+   "country": "MAS",
+   "leagueId": 8985,
+   "home": "Johor Darul Ta’zim",
+   "away": "Selangor",
+   "url": "https://www.365scores.com/football/match/liga-super-5432/johor-darul-ta’zim-selangor-10080-10087-5432#id=4784477",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: almeno 55 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Ospite: 3 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 55,
+     "complete": false,
+     "capped": false,
+     "last00": null,
+     "other_zz": 3,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 8,
+     "scored": 8,
+     "conceded": 0,
+     "no00": 8
     },
     "away": {
      "n": 10,
-     "scored": 8,
-     "conceded": 8,
+     "scored": 10,
+     "conceded": 6,
      "no00": 10
     }
    }
   },
   {
-   "matchId": 1004757236,
-   "kickoff": "19:45",
-   "kickoff_utc": "2026-12-22T18:45:00Z",
-   "league": "Liga Portugal",
-   "country": "POR",
-   "leagueId": 61,
-   "home": "SC Braga",
-   "away": "Viseu",
-   "url": "https://www.365scores.com/football/match/liga-portugal-73/sc-braga-viseu-895-11163-73#id=4757236",
+   "matchId": 1004866886,
+   "kickoff": "13:50",
+   "kickoff_utc": "2026-12-23T12:50:00Z",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "leagueId": 538,
+   "home": "Kalba",
+   "away": "Baniyas",
+   "url": "https://www.365scores.com/football/match/uae-pro-league-549/kalba-baniyas-8355-8345-549#id=4866886",
    "finished": false,
    "score": null,
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.81 (casa 1.72 + ospite 1.08) ≥ 2.7"
+    "xg": "xG atteso prematch 3.28 (casa 1.14 + ospite 2.14) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 2.81,
-     "exp_home": 1.72,
-     "exp_away": 1.08,
-     "method": "casa/trasferta",
+     "total": 3.28,
+     "exp_home": 1.14,
+     "exp_away": 2.14,
+     "method": "media generale",
      "season": "2026/2027"
     }
    },
    "cur": {
     "home": {
-     "n": 14,
-     "scored": 12,
+     "n": 10,
+     "scored": 7,
      "conceded": 9,
-     "no00": 13
+     "no00": 10
     },
     "away": {
-     "n": 14,
-     "scored": 11,
-     "conceded": 12,
-     "no00": 14
+     "n": 9,
+     "scored": 6,
+     "conceded": 7,
+     "no00": 8
     }
    }
   },
   {
-   "matchId": 1004746782,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-22T19:45:00Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Mansfield",
-   "away": "Leyton Orient",
-   "url": "https://www.365scores.com/football/match/league-one-2/mansfield-leyton-orient-74-35-2#id=4746782",
+   "matchId": 1004866887,
+   "kickoff": "13:50",
+   "kickoff_utc": "2026-12-23T12:50:00Z",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "leagueId": 538,
+   "home": "Hatta Club",
+   "away": "Dubai United",
+   "url": "https://www.365scores.com/football/match/uae-pro-league-549/hatta-club-dubai-united-11135-77221-549#id=4866887",
    "finished": false,
    "score": null,
    "types": [
-    "xg"
+    "subisce"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.77 (casa 1.57 + ospite 1.20) ≥ 2.7"
+    "subisce": "Ospite ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Casa: 9/10) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
-    "xg": {
-     "total": 2.77,
-     "exp_home": 1.57,
-     "exp_away": 1.2,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
+    "subisce": {
+     "strong": "away",
+     "season": "2026/27",
+     "strong_k": 10,
+     "strong_n": 10,
+     "strong_pct": 100,
+     "other_k": 9,
+     "other_n": 10,
+     "other_pct": 90
     }
    },
    "cur": {
     "home": {
-     "n": 18,
-     "scored": 10,
-     "conceded": 15,
-     "no00": 16
+     "n": 10,
+     "scored": 6,
+     "conceded": 9,
+     "no00": 10
     },
     "away": {
-     "n": 18,
-     "scored": 13,
-     "conceded": 12,
-     "no00": 17
+     "n": 10,
+     "scored": 9,
+     "conceded": 10,
+     "no00": 10
     }
    }
   },
   {
-   "matchId": 1004757240,
-   "kickoff": "21:45",
-   "kickoff_utc": "2026-12-22T20:45:00Z",
-   "league": "Liga Portugal",
-   "country": "POR",
-   "leagueId": 61,
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "url": "https://www.365scores.com/football/match/liga-portugal-73/sporting-cp-estoril-890-909-73#id=4757240",
+   "matchId": 1004784476,
+   "kickoff": "14:00",
+   "kickoff_utc": "2026-12-23T13:00:00Z",
+   "league": "Liga Super - Regular Season",
+   "country": "MAS",
+   "leagueId": 8985,
+   "home": "Terengganu FC",
+   "away": "Kuching City FC",
+   "url": "https://www.365scores.com/football/match/liga-super-5432/terengganu-fc-kuching-city-fc-10083-51307-5432#id=4784476",
    "finished": false,
    "score": null,
    "types": [
-    "storico",
-    "xg"
+    "storico"
    ],
    "reasons": {
-    "storico": "Casa: 67 partite di campionato consecutive senza 0-0 (ultimo 0-0: 22/12/2024 @ Gil Vicente); Ospite: 3 0-0 nelle ultime 50 di campionato",
-    "xg": "xG atteso prematch 2.89 (casa 1.96 + ospite 0.93) ≥ 2.7"
+    "storico": "Ospite: almeno 56 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 1 0-0 nelle ultime 50 di campionato"
    },
    "info": {
     "storico": {
-     "strong": "home",
-     "streak": 67,
-     "complete": true,
+     "strong": "away",
+     "streak": 56,
+     "complete": false,
      "capped": false,
-     "last00": {
-      "date": "22/12/2024",
-      "opp": "Gil Vicente",
-      "home": false
-     },
-     "other_zz": 3,
+     "last00": null,
+     "other_zz": 1,
      "other_n": 50
-    },
-    "xg": {
-     "total": 2.89,
-     "exp_home": 1.96,
-     "exp_away": 0.93,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
     }
    },
    "cur": {
     "home": {
-     "n": 14,
-     "scored": 13,
-     "conceded": 9,
-     "no00": 14
+     "n": 10,
+     "scored": 6,
+     "conceded": 8,
+     "no00": 9
     },
     "away": {
-     "n": 13,
-     "scored": 7,
-     "conceded": 10,
+     "n": 8,
+     "scored": 6,
+     "conceded": 4,
+     "no00": 8
+    }
+   }
+  },
+  {
+   "matchId": 1004804818,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-23T15:00:00Z",
+   "league": "Premier League",
+   "country": "EGY",
+   "leagueId": 519,
+   "home": "Al Masry",
+   "away": "El Gounah",
+   "url": "https://www.365scores.com/football/match/premier-league-552/al-masry-el-gounah-8303-8308-552#id=4804818",
+   "finished": false,
+   "score": null,
+   "types": [
+    "subisce"
+   ],
+   "reasons": {
+    "subisce": "Ospite ha subito almeno 1 gol in 11/11 partite di campionato 2026/27 (Casa: 9/11) [solo campionato in corso, min. 9 partite per squadra]"
+   },
+   "info": {
+    "subisce": {
+     "strong": "away",
+     "season": "2026/27",
+     "strong_k": 11,
+     "strong_n": 11,
+     "strong_pct": 100,
+     "other_k": 9,
+     "other_n": 11,
+     "other_pct": 82
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 11,
+     "scored": 9,
+     "conceded": 9,
      "no00": 11
+    },
+    "away": {
+     "n": 11,
+     "scored": 7,
+     "conceded": 11,
+     "no00": 11
+    }
+   }
+  },
+  {
+   "matchId": 1004866882,
+   "kickoff": "16:35",
+   "kickoff_utc": "2026-12-23T15:35:00Z",
+   "league": "UAE Pro League",
+   "country": "UAE",
+   "leagueId": 538,
+   "home": "Ajman Club",
+   "away": "Al Wasl",
+   "url": "https://www.365scores.com/football/match/uae-pro-league-549/ajman-club-al-wasl-8652-8346-549#id=4866882",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg",
+    "subisce"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.71 (casa 1.94 + ospite 1.77) ≥ 2.7",
+    "subisce": "Casa ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Ospite: 9/11) [solo campionato in corso, min. 9 partite per squadra]"
+   },
+   "info": {
+    "xg": {
+     "total": 3.71,
+     "exp_home": 1.94,
+     "exp_away": 1.77,
+     "method": "media generale",
+     "season": "2026/2027"
+    },
+    "subisce": {
+     "strong": "home",
+     "season": "2026/27",
+     "strong_k": 10,
+     "strong_n": 10,
+     "strong_pct": 100,
+     "other_k": 9,
+     "other_n": 11,
+     "other_pct": 82
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 10,
+     "scored": 9,
+     "conceded": 10,
+     "no00": 10
+    },
+    "away": {
+     "n": 11,
+     "scored": 10,
+     "conceded": 9,
+     "no00": 11
+    }
+   }
+  },
+  {
+   "matchId": 1004741214,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-23T19:45:00Z",
+   "league": "League One",
+   "country": "SCO",
+   "leagueId": 124,
+   "home": "Ross County",
+   "away": "Montrose",
+   "url": "https://www.365scores.com/football/match/league-one-66/ross-county-montrose-776-787-66#id=4741214",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Ospite: 63 partite di campionato consecutive senza 0-0 (ultimo 0-0: 08/03/2025 @ Kelty Hearts); Casa: 2 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "away",
+     "streak": 63,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "08/03/2025",
+      "opp": "Kelty Hearts",
+      "home": false
+     },
+     "other_zz": 2,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 19,
+     "scored": 19,
+     "conceded": 11,
+     "no00": 19
+    },
+    "away": {
+     "n": 19,
+     "scored": 12,
+     "conceded": 16,
+     "no00": 19
     }
    }
   }
