@@ -11678,8 +11678,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "2-0",
   "url": "https://www.365scores.com/football/match/challenger-pro-league-6142/sporting-hasselt-k.s.c.-lokeren-temse-21283-1180-6142#id=4740384",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -11694,7 +11694,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-20 17:53"
  },
  {
   "id": "1004738648-xg",
