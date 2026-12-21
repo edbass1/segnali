@@ -11811,8 +11811,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "0-1",
   "url": "https://www.365scores.com/football/match/super-lig-78/trabzonspor-kocaelispor-950-963-78#id=4764334",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -11827,6 +11827,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-21 19:53"
  }
 ]
