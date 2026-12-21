@@ -1,11 +1,11 @@
 {
  "date": "2026-12-21",
- "generated_at": "2026-12-21 09:22",
+ "generated_at": "2026-12-21 19:05",
  "partial": false,
  "stats": {
-  "matches_day": 78,
-  "candidates": 25,
-  "evaluated": 25,
+  "matches_day": 79,
+  "candidates": 26,
+  "evaluated": 26,
   "qualified": 8,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -44,8 +44,8 @@
    "home": "Mumbai City",
    "away": "Inter Kashi",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/mumbai-city-inter-kashi-21987-78303-6172#id=4865199",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "subisce"
    ],
@@ -89,8 +89,8 @@
    "home": "Al Riyadh SC",
    "away": "Al Hilal Riyadh",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-riyadh-sc-al-hilal-riyadh-12135-5457-649#id=4876161",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-4",
    "types": [
     "xg"
    ],
@@ -132,7 +132,7 @@
    "away": "Omonia Aradippou",
    "url": "https://www.365scores.com/football/match/cyta-championship-160/krasava-ypsonas-omonia-aradippou-67218-6295-160#id=4788663",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "subisce"
    ],
@@ -177,7 +177,7 @@
    "away": "Al Shabab Riyadh",
    "url": "https://www.365scores.com/football/match/saudi-league-649/ittihad-jeddah-al-shabab-riyadh-8593-8945-649#id=4876160",
    "finished": false,
-   "score": null,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -219,7 +219,7 @@
    "away": "Kocaelispor",
    "url": "https://www.365scores.com/football/match/super-lig-78/trabzonspor-kocaelispor-950-963-78#id=4764334",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
