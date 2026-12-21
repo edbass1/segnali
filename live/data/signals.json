@@ -11761,5 +11761,72 @@
   },
   "telegram": true,
   "resolved": "2026-12-20 20:51"
+ },
+ {
+  "id": "1004764334-xg",
+  "type": "xg",
+  "time": "2026-12-21 19:16",
+  "ts": 1797876995,
+  "league": "Super Lig",
+  "country": "TUR",
+  "leagueId": 71,
+  "home": "Trabzonspor",
+  "away": "Kocaelispor",
+  "matchId": 1004764334,
+  "reason": "xG atteso prematch 3.00 (casa 1.78 + ospite 1.22) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.74,
+    0.08
+   ],
+   "poss": [
+    56,
+    44
+   ],
+   "shots": [
+    7,
+    3
+   ],
+   "sot": [
+    3,
+    2
+   ],
+   "big": [
+    1,
+    0
+   ],
+   "box": null,
+   "corners": [
+    7,
+    3
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/super-lig-78/trabzonspor-kocaelispor-950-963-78#id=4764334",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.001,
+   "exp_home": 1.783,
+   "exp_away": 1.218,
+   "h_for": 2.274,
+   "h_ag": 1.076,
+   "a_for": 1.36,
+   "a_ag": 1.291,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
