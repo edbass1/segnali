@@ -1,9 +1,9 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22 08:15",
+ "generated_at": "2026-12-22 16:13",
  "partial": false,
  "stats": {
-  "matches_day": 72,
+  "matches_day": 74,
   "candidates": 26,
   "evaluated": 26,
   "qualified": 7,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 2
+  "seconds": 3
  },
  "skipped_leagues": {},
  "rules": {
@@ -44,8 +44,8 @@
    "home": "Rayong FC",
    "away": "Sisaket FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/rayong-fc-sisaket-fc-12094-7756-475#id=4777440",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-1",
    "types": [
     "xg"
    ],
@@ -86,8 +86,8 @@
    "home": "Bengaluru FC",
    "away": "Punjab FC",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/bengaluru-fc-punjab-fc-15462-46373-6172#id=4865197",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -128,8 +128,8 @@
    "home": "Persijap Jepara",
    "away": "Persija Jakarta",
    "url": "https://www.365scores.com/football/match/super-league-5431/persijap-jepara-persija-jakarta-10393-10075-5431#id=4808654",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-4",
    "types": [
     "subisce"
    ],
@@ -174,7 +174,7 @@
    "away": "Mohun Bagan",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/goa-mohun-bagan-21985-15482-6172#id=4865196",
    "finished": false,
-   "score": null,
+   "score": "2-1",
    "types": [
     "segna"
    ],
