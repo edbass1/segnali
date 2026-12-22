@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-22 16:38",
+ "last_scan": "2026-12-22 21:39",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -14,147 +14,11 @@
   "mai00_other": 90
  },
  "sent": {
-  "1004860945": {},
-  "1004918688": {},
-  "1004860942": {},
-  "1004860943": {},
-  "1004860944": {},
-  "1004740384": {
-   "xg": "2026-12-20 17:17"
-  },
-  "1004777190": {},
-  "1004908061": {},
-  "1004788959": {},
-  "1004751377": {},
-  "1004738648": {
-   "xg": "2026-12-20 17:47"
-  },
   "1004764334": {
    "xg": "2026-12-21 19:16"
   }
  },
  "checked": {
-  "1004860945": {
-   "t": 1797783291,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004918688": {
-   "t": 1797783292,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004860942": {
-   "t": 1797783352,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004860943": {
-   "t": 1797783352,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004860944": {
-   "t": 1797783352,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004740384": {
-   "t": 1797783473,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004777190": {
-   "t": 1797783591,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004908061": {
-   "t": 1797783711,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004788959": {
-   "t": 1797784013,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004751377": {
-   "t": 1797784313,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": false,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
-  "1004738648": {
-   "t": 1797785274,
-   "r": "valutata",
-   "res": {
-    "storico": false,
-    "xg": true,
-    "segna": false,
-    "subisce": false,
-    "mai00": false
-   }
-  },
   "1004764334": {
    "t": 1797876995,
    "r": "valutata",
@@ -167,11 +31,11 @@
    }
   }
  },
- "live_count": 15,
+ "live_count": 11,
  "candidates_last": 0,
  "requests_last": 0,
- "last_write": "2026-12-22 16:38",
- "last_write_ts": 1797953909,
+ "last_write": "2026-12-22 21:39",
+ "last_write_ts": 1797971972,
  "telegram": {
   "last_try": "2026-12-21 19:53",
   "ok": true,
