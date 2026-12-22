@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22 16:13",
+ "generated_at": "2026-12-22 21:57",
  "partial": false,
  "stats": {
   "matches_day": 74,
-  "candidates": 26,
-  "evaluated": 26,
+  "candidates": 27,
+  "evaluated": 27,
   "qualified": 7,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -173,7 +173,7 @@
    "home": "Goa",
    "away": "Mohun Bagan",
    "url": "https://www.365scores.com/football/match/indian-super-league-6172/goa-mohun-bagan-21985-15482-6172#id=4865196",
-   "finished": false,
+   "finished": true,
    "score": "2-1",
    "types": [
     "segna"
@@ -218,8 +218,8 @@
    "home": "SC Braga",
    "away": "Viseu",
    "url": "https://www.365scores.com/football/match/liga-portugal-73/sc-braga-viseu-895-11163-73#id=4757236",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "xg"
    ],
@@ -261,7 +261,7 @@
    "away": "Leyton Orient",
    "url": "https://www.365scores.com/football/match/league-one-2/mansfield-leyton-orient-74-35-2#id=4746782",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -303,7 +303,7 @@
    "away": "Estoril",
    "url": "https://www.365scores.com/football/match/liga-portugal-73/sporting-cp-estoril-890-909-73#id=4757240",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico",
     "xg"
