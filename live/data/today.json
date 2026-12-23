@@ -1,12 +1,12 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23 15:41",
+ "generated_at": "2026-12-23 21:24",
  "partial": false,
  "stats": {
-  "matches_day": 85,
+  "matches_day": 86,
   "candidates": 34,
   "evaluated": 34,
-  "qualified": 10,
+  "qualified": 9,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
@@ -232,48 +232,6 @@
    }
   },
   {
-   "matchId": 1004866886,
-   "kickoff": "13:50",
-   "kickoff_utc": "2026-12-23T12:50:00Z",
-   "league": "UAE Pro League",
-   "country": "UAE",
-   "leagueId": 538,
-   "home": "Kalba",
-   "away": "Baniyas",
-   "url": "https://www.365scores.com/football/match/uae-pro-league-549/kalba-baniyas-8355-8345-549#id=4866886",
-   "finished": false,
-   "score": "1-1",
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.28 (casa 1.14 + ospite 2.14) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.28,
-     "exp_home": 1.14,
-     "exp_away": 2.14,
-     "method": "media generale",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 10,
-     "scored": 7,
-     "conceded": 9,
-     "no00": 10
-    },
-    "away": {
-     "n": 9,
-     "scored": 6,
-     "conceded": 7,
-     "no00": 8
-    }
-   }
-  },
-  {
    "matchId": 1004866887,
    "kickoff": "13:50",
    "kickoff_utc": "2026-12-23T12:50:00Z",
@@ -283,15 +241,24 @@
    "home": "Hatta Club",
    "away": "Dubai United",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/hatta-club-dubai-united-11135-77221-549#id=4866887",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "1-0",
    "types": [
+    "xg",
     "subisce"
    ],
    "reasons": {
+    "xg": "xG atteso prematch 3.19 (casa 1.91 + ospite 1.27) ≥ 2.7",
     "subisce": "Ospite ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Casa: 9/10) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
+    "xg": {
+     "total": 3.19,
+     "exp_home": 1.91,
+     "exp_away": 1.27,
+     "method": "media generale",
+     "season": "2026/2027"
+    },
     "subisce": {
      "strong": "away",
      "season": "2026/27",
@@ -328,8 +295,8 @@
    "home": "Terengganu FC",
    "away": "Kuching City FC",
    "url": "https://www.365scores.com/football/match/liga-super-5432/terengganu-fc-kuching-city-fc-10083-51307-5432#id=4784476",
-   "finished": false,
-   "score": "2-2",
+   "finished": true,
+   "score": "3-2",
    "types": [
     "storico"
    ],
@@ -372,8 +339,8 @@
    "home": "Al Masry",
    "away": "El Gounah",
    "url": "https://www.365scores.com/football/match/premier-league-552/al-masry-el-gounah-8303-8308-552#id=4804818",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "5-2",
    "types": [
     "subisce"
    ],
@@ -417,21 +384,21 @@
    "home": "Ajman Club",
    "away": "Al Wasl",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/ajman-club-al-wasl-8652-8346-549#id=4866882",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg",
     "subisce"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.71 (casa 1.94 + ospite 1.77) ≥ 2.7",
+    "xg": "xG atteso prematch 3.48 (casa 1.84 + ospite 1.65) ≥ 2.7",
     "subisce": "Casa ha subito almeno 1 gol in 10/10 partite di campionato 2026/27 (Ospite: 9/11) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "xg": {
-     "total": 3.71,
-     "exp_home": 1.94,
-     "exp_away": 1.77,
+     "total": 3.48,
+     "exp_home": 1.84,
+     "exp_away": 1.65,
      "method": "media generale",
      "season": "2026/2027"
     },
@@ -472,7 +439,7 @@
    "away": "Montrose",
    "url": "https://www.365scores.com/football/match/league-one-66/ross-county-montrose-776-787-66#id=4741214",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "storico"
    ],
