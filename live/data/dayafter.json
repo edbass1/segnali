@@ -1,9 +1,9 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-23 02:00",
+ "generated_at": "2026-12-23 07:58",
  "partial": false,
  "stats": {
-  "matches_day": 75,
+  "matches_day": 73,
   "candidates": 11,
   "evaluated": 11,
   "qualified": 0,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 1
+  "seconds": 2
  },
  "skipped_leagues": {},
  "rules": {
