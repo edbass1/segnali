@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23 07:58",
+ "generated_at": "2026-12-23 15:41",
  "partial": false,
  "stats": {
   "matches_day": 85,
@@ -44,8 +44,8 @@
    "home": "Rasisalai United",
    "away": "Prachuap FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/rasi-salai-united-prachuap-fc-96409-12453-475#id=4778566",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -86,8 +86,8 @@
    "home": "Malavan",
    "away": "Esteghlal FC Tehran",
    "url": "https://www.365scores.com/football/match/persian-gulf-pro-league-561/malavan-esteghlal-fc-tehran-9346-9358-561#id=4891605",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "subisce"
    ],
@@ -131,8 +131,8 @@
    "home": "Uthai Thani",
    "away": "Buriram United",
    "url": "https://www.365scores.com/football/match/premier-league-475/uthai-thani-buriram-united-29830-7747-475#id=4777436",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg",
     "subisce",
@@ -197,8 +197,8 @@
    "home": "Johor Darul Ta’zim",
    "away": "Selangor",
    "url": "https://www.365scores.com/football/match/liga-super-5432/johor-darul-ta’zim-selangor-10080-10087-5432#id=4784477",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-0",
    "types": [
     "storico"
    ],
@@ -242,7 +242,7 @@
    "away": "Baniyas",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/kalba-baniyas-8355-8345-549#id=4866886",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -284,7 +284,7 @@
    "away": "Dubai United",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/hatta-club-dubai-united-11135-77221-549#id=4866887",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "subisce"
    ],
@@ -329,7 +329,7 @@
    "away": "Kuching City FC",
    "url": "https://www.365scores.com/football/match/liga-super-5432/terengganu-fc-kuching-city-fc-10083-51307-5432#id=4784476",
    "finished": false,
-   "score": null,
+   "score": "2-2",
    "types": [
     "storico"
    ],
