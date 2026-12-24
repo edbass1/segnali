@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24 07:58",
+ "generated_at": "2026-12-24 15:41",
  "partial": false,
  "stats": {
   "matches_day": 71,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 3
+  "seconds": 2
  },
  "skipped_leagues": {},
  "rules": {
@@ -44,8 +44,8 @@
    "home": "Lamphun Warrior",
    "away": "Ratchaburi FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/lamphun-warrior-ratchaburi-fc-24633-10318-475#id=4777434",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -87,7 +87,7 @@
    "away": "Khor Fakkan",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/al-nasr-dubai-khor-fakkan-8349-11134-549#id=4866885",
    "finished": false,
-   "score": null,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -129,7 +129,7 @@
    "away": "Al Hilal Al Manaqil",
    "url": "https://www.365scores.com/football/match/premier-league-5481/al-shabab-sc-al-managil-al-hilal-al-manaqil-99105-85949-5481#id=4902847",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
