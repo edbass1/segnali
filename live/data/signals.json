@@ -12486,8 +12486,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "2-0",
   "url": "https://www.365scores.com/football/match/non-league-premier-5677/real-bedford-hitchin-town-76500-13010-5677#id=4780556",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -12522,6 +12522,7 @@
   },
   "streak": 70,
   "streak_complete": true,
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 21:15"
  }
 ]
