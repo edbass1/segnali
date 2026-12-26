@@ -12524,5 +12524,69 @@
   "streak_complete": true,
   "telegram": true,
   "resolved": "2026-12-26 21:15"
+ },
+ {
+  "id": "1004740646-xg",
+  "type": "xg",
+  "time": "2026-12-26 22:01",
+  "ts": 1798318871,
+  "league": "Jupiler Pro League",
+  "country": "BEL",
+  "leagueId": 40,
+  "home": "La Louvière Centre",
+  "away": "SK Beveren",
+  "matchId": 1004740646,
+  "reason": "xG atteso prematch 3.67 (casa 2.19 + ospite 1.48) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    41,
+    59
+   ],
+   "shots": [
+    7,
+    8
+   ],
+   "sot": [
+    1,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    3,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/raa-la-louviere-beveren-21273-1200-98#id=4740646",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.671,
+   "exp_home": 2.189,
+   "exp_away": 1.483,
+   "h_for": 2.002,
+   "h_ag": 2.028,
+   "a_for": 0.937,
+   "a_ag": 2.376,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
