@@ -11961,8 +11961,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-1",
   "url": "https://www.365scores.com/football/match/scottish-premiership-61/celtic-motherwell-754-755-61#id=4741577",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -11977,7 +11977,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:53"
  },
  {
   "id": "1004741935-xg",
@@ -12302,8 +12303,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/championship-1/lincoln-west-brom-67-5-1#id=4745952",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12318,7 +12319,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:53"
  },
  {
   "id": "1004746630-xg",
@@ -12366,8 +12368,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-1",
   "url": "https://www.365scores.com/football/match/league-one-2/burton-albion-sheffield-wed-81-25-2#id=4746630",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12382,7 +12384,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:53"
  },
  {
   "id": "1004740650-xg",
