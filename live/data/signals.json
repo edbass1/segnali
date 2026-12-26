@@ -12029,8 +12029,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/premier-league-7/ipswich-brentford-9-63-7#id=4741935",
   "over05": 1.4,
   "over05_note": null,
@@ -12045,7 +12045,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:56"
  },
  {
   "id": "1004741935-subisce",
@@ -12096,8 +12097,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/premier-league-7/ipswich-brentford-9-63-7#id=4741935",
   "over05": 1.4,
   "over05_note": null,
@@ -12117,7 +12118,8 @@
     "no00": 16
    }
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:56"
  },
  {
   "id": "1004745949-xg",
@@ -12236,8 +12238,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-1",
   "url": "https://www.365scores.com/football/match/championship-1/preston-derby-23-3-1#id=4745950",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12252,7 +12254,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:56"
  },
  {
   "id": "1004745952-xg",
