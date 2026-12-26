@@ -11829,5 +11829,557 @@
   },
   "telegram": true,
   "resolved": "2026-12-21 19:53"
+ },
+ {
+  "id": "1004741401-storico",
+  "type": "storico",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302077,
+  "league": "League Two",
+  "country": "SCO",
+  "leagueId": 125,
+  "home": "Kelty Hearts",
+  "away": "Stirling",
+  "matchId": 1004741401,
+  "reason": "Ospite: 52 partite di campionato consecutive senza 0-0 (ultimo 0-0: 09/08/2025 vs Annan Athletic); Casa: 2 0-0 nelle ultime 50 di campionato",
+  "minute": 64,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 64,
+   "phase": "64'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    41,
+    59
+   ],
+   "shots": [
+    5,
+    5
+   ],
+   "sot": [
+    2,
+    3
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    2,
+    3
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/league-two-67/kelty-hearts-stirling-27016-774-67#id=4741401",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "home": {
+    "streak": 28,
+    "complete": true,
+    "capped": false,
+    "last00": {
+     "date": "28/02/2026",
+     "opp": "Inverness Caledonian Thistle",
+     "home": true
+    },
+    "n": 50,
+    "zz": 2,
+    "avail": 126
+   },
+   "away": {
+    "streak": 52,
+    "complete": true,
+    "capped": false,
+    "last00": {
+     "date": "09/08/2025",
+     "opp": "Annan Athletic",
+     "home": true
+    },
+    "n": 50,
+    "zz": 0,
+    "avail": 126
+   },
+   "strong": "away"
+  },
+  "streak": 52,
+  "streak_complete": true,
+  "telegram": true
+ },
+ {
+  "id": "1004741577-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302078,
+  "league": "Scottish Premiership",
+  "country": "SCO",
+  "leagueId": 64,
+  "home": "Celtic",
+  "away": "Motherwell",
+  "matchId": 1004741577,
+  "reason": "xG atteso prematch 3.77 (casa 2.30 + ospite 1.47) ≥ 2.7",
+  "minute": 65,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 65,
+   "phase": "65'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    68,
+    32
+   ],
+   "shots": [
+    13,
+    7
+   ],
+   "sot": [
+    3,
+    1
+   ],
+   "big": [
+    2,
+    1
+   ],
+   "box": null,
+   "corners": [
+    4,
+    3
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/scottish-premiership-61/celtic-motherwell-754-755-61#id=4741577",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.766,
+   "exp_home": 2.296,
+   "exp_away": 1.47,
+   "h_for": 2.385,
+   "h_ag": 1.156,
+   "a_for": 1.783,
+   "a_ag": 2.207,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004741935-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302079,
+  "league": "Premier League",
+  "country": "ENG",
+  "leagueId": 47,
+  "home": "Ipswich",
+  "away": "Brentford",
+  "matchId": 1004741935,
+  "reason": "xG atteso prematch 2.99 (casa 1.49 + ospite 1.49) ≥ 2.7",
+  "minute": 63,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 63,
+   "phase": "63'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    1.07,
+    0.7
+   ],
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    7,
+    9
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    1,
+    1
+   ],
+   "box": null,
+   "corners": [
+    2,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/premier-league-7/ipswich-brentford-9-63-7#id=4741935",
+  "over05": 1.4,
+  "over05_note": null,
+  "details": {
+   "total": 2.989,
+   "exp_home": 1.494,
+   "exp_away": 1.494,
+   "h_for": 1.016,
+   "h_ag": 1.563,
+   "a_for": 1.426,
+   "a_ag": 1.973,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004741935-subisce",
+  "type": "subisce",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302079,
+  "league": "Premier League",
+  "country": "ENG",
+  "leagueId": 47,
+  "home": "Ipswich",
+  "away": "Brentford",
+  "matchId": 1004741935,
+  "reason": "Casa ha subito almeno 1 gol in 16/16 partite di campionato 2026/27 (Ospite: 10/16) [solo campionato in corso, min. 9 partite per squadra]",
+  "minute": 63,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 63,
+   "phase": "63'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    1.07,
+    0.7
+   ],
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    7,
+    9
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    1,
+    1
+   ],
+   "box": null,
+   "corners": [
+    2,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/premier-league-7/ipswich-brentford-9-63-7#id=4741935",
+  "over05": 1.4,
+  "over05_note": null,
+  "details": {
+   "season": "2026/27",
+   "strong": "home",
+   "home": {
+    "n": 16,
+    "scored": 10,
+    "conceded": 16,
+    "no00": 16
+   },
+   "away": {
+    "n": 16,
+    "scored": 15,
+    "conceded": 10,
+    "no00": 16
+   }
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004745949-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302082,
+  "league": "Championship",
+  "country": "ENG",
+  "leagueId": 48,
+  "home": "QPR",
+  "away": "Bristol City",
+  "matchId": 1004745949,
+  "reason": "xG atteso prematch 2.94 (casa 1.72 + ospite 1.21) ≥ 2.7",
+  "minute": 65,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 65,
+   "phase": "65'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.9,
+    0.85
+   ],
+   "poss": [
+    50,
+    50
+   ],
+   "shots": [
+    9,
+    15
+   ],
+   "sot": [
+    2,
+    3
+   ],
+   "big": [
+    3,
+    0
+   ],
+   "box": null,
+   "corners": [
+    7,
+    8
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/championship-1/qpr-bristol-city-18-6-1#id=4745949",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.935,
+   "exp_home": 1.721,
+   "exp_away": 1.215,
+   "h_for": 1.899,
+   "h_ag": 1.082,
+   "a_for": 1.347,
+   "a_ag": 1.543,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004745950-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302083,
+  "league": "Championship",
+  "country": "ENG",
+  "leagueId": 48,
+  "home": "Preston",
+  "away": "Derby",
+  "matchId": 1004745950,
+  "reason": "xG atteso prematch 3.02 (casa 1.76 + ospite 1.27) ≥ 2.7",
+  "minute": 61,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 61,
+   "phase": "61'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.67,
+    0.56
+   ],
+   "poss": [
+    41,
+    59
+   ],
+   "shots": [
+    12,
+    9
+   ],
+   "sot": [
+    1,
+    4
+   ],
+   "big": [
+    1,
+    1
+   ],
+   "box": null,
+   "corners": [
+    3,
+    2
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/championship-1/preston-derby-23-3-1#id=4745950",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.023,
+   "exp_home": 1.756,
+   "exp_away": 1.267,
+   "h_for": 1.225,
+   "h_ag": 1.681,
+   "a_for": 0.853,
+   "a_ag": 2.287,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004745952-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302084,
+  "league": "Championship",
+  "country": "ENG",
+  "leagueId": 48,
+  "home": "Lincoln",
+  "away": "West Brom",
+  "matchId": 1004745952,
+  "reason": "xG atteso prematch 2.95 (casa 1.45 + ospite 1.50) ≥ 2.7",
+  "minute": 64,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 64,
+   "phase": "64'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.7,
+    0.86
+   ],
+   "poss": [
+    24,
+    76
+   ],
+   "shots": [
+    10,
+    11
+   ],
+   "sot": [
+    1,
+    3
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": null,
+   "corners": [
+    1,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/championship-1/lincoln-west-brom-67-5-1#id=4745952",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.951,
+   "exp_home": 1.447,
+   "exp_away": 1.504,
+   "h_for": 1.415,
+   "h_ag": 1.3,
+   "a_for": 1.708,
+   "a_ag": 1.479,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
+ },
+ {
+  "id": "1004746630-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:21",
+  "ts": 1798302085,
+  "league": "League One",
+  "country": "ENG",
+  "leagueId": 108,
+  "home": "Burton Albion",
+  "away": "Sheffield Wed",
+  "matchId": 1004746630,
+  "reason": "xG atteso prematch 2.97 (casa 1.39 + ospite 1.58) ≥ 2.7",
+  "minute": 64,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 64,
+   "phase": "64'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    27,
+    73
+   ],
+   "shots": [
+    4,
+    11
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": null,
+   "corners": [
+    5,
+    3
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/league-one-2/burton-albion-sheffield-wed-81-25-2#id=4746630",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.972,
+   "exp_home": 1.391,
+   "exp_away": 1.581,
+   "h_for": 1.139,
+   "h_ag": 1.63,
+   "a_for": 1.531,
+   "a_ag": 1.644,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]

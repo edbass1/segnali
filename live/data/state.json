@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-26 11:59",
+ "last_scan": "2026-12-26 17:21",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -14,12 +14,72 @@
   "mai00_other": 90
  },
  "sent": {
-  "1004806908": {},
-  "1004923011": {}
+  "1004741401": {
+   "storico": "2026-12-26 17:21"
+  },
+  "1004741577": {
+   "xg": "2026-12-26 17:21"
+  },
+  "1004741935": {
+   "xg": "2026-12-26 17:21",
+   "subisce": "2026-12-26 17:21"
+  },
+  "1004745171": {},
+  "1004745949": {
+   "xg": "2026-12-26 17:21"
+  },
+  "1004745950": {
+   "xg": "2026-12-26 17:21"
+  },
+  "1004745952": {
+   "xg": "2026-12-26 17:21"
+  },
+  "1004746630": {
+   "xg": "2026-12-26 17:21"
+  },
+  "1004765365": {},
+  "1004766199": {},
+  "1004780562": {},
+  "1004780573": {},
+  "1004783034": {},
+  "1004783035": {}
  },
  "checked": {
-  "1004806908": {
-   "t": 1798122151,
+  "1004741401": {
+   "t": 1798302077,
+   "r": "valutata",
+   "res": {
+    "storico": true,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004741577": {
+   "t": 1798302078,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004741935": {
+   "t": 1798302079,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": true,
+    "mai00": false
+   }
+  },
+  "1004745171": {
+   "t": 1798302080,
    "r": "valutata",
    "res": {
     "storico": false,
@@ -29,8 +89,107 @@
     "mai00": false
    }
   },
-  "1004923011": {
-   "t": 1798122151,
+  "1004745949": {
+   "t": 1798302082,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004745950": {
+   "t": 1798302083,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004745952": {
+   "t": 1798302084,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004746630": {
+   "t": 1798302085,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004765365": {
+   "t": 1798302085,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004766199": {
+   "t": 1798302085,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004780562": {
+   "t": 1798302085,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004780573": {
+   "t": 1798302086,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004783034": {
+   "t": 1798302086,
+   "r": "valutata",
+   "res": {
+    "storico": false,
+    "xg": false,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
+  },
+  "1004783035": {
+   "t": 1798302086,
    "r": "valutata",
    "res": {
     "storico": false,
@@ -41,20 +200,20 @@
    }
   }
  },
- "live_count": 5,
- "candidates_last": 0,
+ "live_count": 140,
+ "candidates_last": 14,
  "requests_last": 0,
- "last_write": "2026-12-26 11:59",
- "last_write_ts": 1798282774,
+ "last_write": "2026-12-26 17:21",
+ "last_write_ts": 1798302086,
  "telegram": {
-  "last_try": "2026-12-21 19:53",
+  "last_try": "2026-12-26 17:21",
   "ok": true,
   "error": ""
  },
  "odds_api": {
-  "remaining": "499",
-  "used": "1",
+  "remaining": "498",
+  "used": "2",
   "last_cost": "0",
-  "time": "2026-12-21 19:16"
+  "time": "2026-12-26 17:21"
  }
 }
