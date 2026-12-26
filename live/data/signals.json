@@ -12571,8 +12571,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "0-1",
   "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/raa-la-louviere-beveren-21273-1200-98#id=4740646",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12587,7 +12587,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-27 00:41"
  },
  {
   "id": "1004740645-xg",
@@ -12635,8 +12636,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "0-3",
   "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/standard-de-liege-union-st.-gilloise-1170-1204-98#id=4740645",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12651,6 +12652,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-27 00:41"
  }
 ]
