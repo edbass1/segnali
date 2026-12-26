@@ -12381,5 +12381,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004740650-xg",
+  "type": "xg",
+  "time": "2026-12-26 17:24",
+  "ts": 1798302258,
+  "league": "Jupiler Pro League",
+  "country": "BEL",
+  "leagueId": 40,
+  "home": "KV Kortrijk",
+  "away": "Cercle Brugge",
+  "matchId": 1004740650,
+  "reason": "xG atteso prematch 3.07 (casa 1.71 + ospite 1.36) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    33,
+    67
+   ],
+   "shots": [
+    4,
+    6
+   ],
+   "sot": [
+    1,
+    2
+   ],
+   "big": [
+    0,
+    0
+   ],
+   "box": null,
+   "corners": [
+    2,
+    3
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kv-kortrijk-cercle-brugge-1187-1171-98#id=4740650",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.069,
+   "exp_home": 1.712,
+   "exp_away": 1.358,
+   "h_for": 1.183,
+   "h_ag": 1.303,
+   "a_for": 1.412,
+   "a_ag": 2.24,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
