@@ -12588,5 +12588,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004740645-xg",
+  "type": "xg",
+  "time": "2026-12-26 22:02",
+  "ts": 1798318931,
+  "league": "Jupiler Pro League",
+  "country": "BEL",
+  "leagueId": 40,
+  "home": "Standard de Liège",
+  "away": "Union St. Gilloise",
+  "matchId": 1004740645,
+  "reason": "xG atteso prematch 3.21 (casa 1.55 + ospite 1.66) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    36,
+    64
+   ],
+   "shots": [
+    1,
+    15
+   ],
+   "sot": [
+    0,
+    3
+   ],
+   "big": [
+    1,
+    0
+   ],
+   "box": null,
+   "corners": [
+    1,
+    7
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/standard-de-liege-union-st.-gilloise-1170-1204-98#id=4740645",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.212,
+   "exp_home": 1.554,
+   "exp_away": 1.658,
+   "h_for": 2.209,
+   "h_ag": 1.457,
+   "a_for": 1.858,
+   "a_ag": 0.9,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
