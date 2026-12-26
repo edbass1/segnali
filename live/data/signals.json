@@ -11876,8 +11876,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-0",
   "url": "https://www.365scores.com/football/match/league-two-67/kelty-hearts-stirling-27016-774-67#id=4741401",
   "over05": null,
   "over05_note": "campionato non coperto",
@@ -11912,7 +11912,8 @@
   },
   "streak": 52,
   "streak_complete": true,
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:51"
  },
  {
   "id": "1004741577-xg",
@@ -12444,6 +12445,75 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
+  "telegram": true
+ },
+ {
+  "id": "1004780556-storico",
+  "type": "storico",
+  "time": "2026-12-26 17:51",
+  "ts": 1798303878,
+  "league": "Non League Premier",
+  "country": "ENG",
+  "leagueId": 8947,
+  "home": "Real Bedford",
+  "away": "Hitchin Town",
+  "matchId": 1004780556,
+  "reason": "Ospite: 70 partite di campionato consecutive senza 0-0 (ultimo 0-0: 26/03/2022 @ Alvechurch); Casa: 1 0-0 nelle ultime 50 di campionato",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": null,
+   "shots": null,
+   "sot": null,
+   "big": null,
+   "box": null,
+   "corners": null,
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/non-league-premier-5677/real-bedford-hitchin-town-76500-13010-5677#id=4780556",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "home": {
+    "streak": 35,
+    "complete": true,
+    "capped": false,
+    "last00": {
+     "date": "17/03/2026",
+     "opp": "Worcester",
+     "home": true
+    },
+    "n": 50,
+    "zz": 1,
+    "avail": 68
+   },
+   "away": {
+    "streak": 70,
+    "complete": true,
+    "capped": false,
+    "last00": {
+     "date": "26/03/2022",
+     "opp": "Alvechurch",
+     "home": false
+    },
+    "n": 50,
+    "zz": 0,
+    "avail": 105
+   },
+   "strong": "away"
+  },
+  "streak": 70,
+  "streak_complete": true,
   "telegram": true
  }
 ]
