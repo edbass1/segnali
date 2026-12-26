@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-26 11:10",
+ "last_scan": "2026-12-26 11:15",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -41,11 +41,11 @@
    }
   }
  },
- "live_count": 9,
+ "live_count": 10,
  "candidates_last": 0,
  "requests_last": 0,
- "last_write": "2026-12-26 11:10",
- "last_write_ts": 1798279835,
+ "last_write": "2026-12-26 11:15",
+ "last_write_ts": 1798280134,
  "telegram": {
   "last_try": "2026-12-21 19:53",
   "ok": true,
