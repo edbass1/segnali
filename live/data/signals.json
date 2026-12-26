@@ -12167,8 +12167,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-1",
   "url": "https://www.365scores.com/football/match/championship-1/qpr-bristol-city-18-6-1#id=4745949",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12183,7 +12183,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:52"
  },
  {
   "id": "1004745950-xg",
