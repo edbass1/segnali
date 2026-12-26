@@ -12436,8 +12436,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "0-1",
   "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kv-kortrijk-cercle-brugge-1187-1171-98#id=4740650",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12452,7 +12452,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2026-12-26 17:58"
  },
  {
   "id": "1004780556-storico",
