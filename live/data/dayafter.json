@@ -1,11 +1,11 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-26 12:12",
+ "generated_at": "2026-12-26 18:00",
  "partial": false,
  "stats": {
-  "matches_day": 88,
-  "candidates": 62,
-  "evaluated": 62,
+  "matches_day": 89,
+  "candidates": 63,
+  "evaluated": 63,
   "qualified": 13,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -113,10 +113,10 @@
      "no00": 22
     },
     "away": {
-     "n": 22,
-     "scored": 13,
-     "conceded": 21,
-     "no00": 22
+     "n": 23,
+     "scored": 14,
+     "conceded": 22,
+     "no00": 23
     }
    }
   },
@@ -157,57 +157,9 @@
      "no00": 21
     },
     "away": {
-     "n": 21,
-     "scored": 19,
-     "conceded": 16,
-     "no00": 20
-    }
-   }
-  },
-  {
-   "matchId": 1004766161,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-28T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Dover Athletic",
-   "away": "Ebbsfleet United",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-ebbsfleet-united-7210-85-7852#id=4766161",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 55 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 1 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 55,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "27/09/2025",
-      "opp": "Hornchurch",
-      "home": false
-     },
-     "other_zz": 1,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 19,
-     "scored": 14,
-     "conceded": 14,
-     "no00": 19
-    },
-    "away": {
      "n": 22,
      "scored": 20,
-     "conceded": 11,
+     "conceded": 17,
      "no00": 21
     }
    }
@@ -228,12 +180,12 @@
     "storico"
    ],
    "reasons": {
-    "storico": "Casa: 56 partite di campionato consecutive senza 0-0 (ultimo 0-0: 11/10/2025 @ Maidstone United); Ospite: 2 0-0 nelle ultime 50 di campionato"
+    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 11/10/2025 @ Maidstone United); Ospite: 2 0-0 nelle ultime 50 di campionato"
    },
    "info": {
     "storico": {
      "strong": "home",
-     "streak": 56,
+     "streak": 57,
      "complete": true,
      "capped": false,
      "last00": {
@@ -247,15 +199,63 @@
    },
    "cur": {
     "home": {
-     "n": 21,
-     "scored": 14,
-     "conceded": 16,
-     "no00": 21
+     "n": 22,
+     "scored": 15,
+     "conceded": 17,
+     "no00": 22
     },
     "away": {
      "n": 22,
      "scored": 17,
      "conceded": 19,
+     "no00": 22
+    }
+   }
+  },
+  {
+   "matchId": 1004766161,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-28T15:00:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Dover Athletic",
+   "away": "Ebbsfleet United",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-ebbsfleet-united-7210-85-7852#id=4766161",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: 56 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 1 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 56,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "27/09/2025",
+      "opp": "Hornchurch",
+      "home": false
+     },
+     "other_zz": 1,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 20,
+     "scored": 15,
+     "conceded": 14,
+     "no00": 20
+    },
+    "away": {
+     "n": 23,
+     "scored": 21,
+     "conceded": 12,
      "no00": 22
     }
    }
@@ -276,12 +276,12 @@
     "storico"
    ],
    "reasons": {
-    "storico": "Casa: 72 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/04/2025 @ Basingstoke); Ospite: 0 0-0 nelle ultime 50 di campionato"
+    "storico": "Casa: 73 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/04/2025 @ Basingstoke); Ospite: 0 0-0 nelle ultime 50 di campionato"
    },
    "info": {
     "storico": {
      "strong": "home",
-     "streak": 72,
+     "streak": 73,
      "complete": true,
      "capped": false,
      "last00": {
@@ -295,10 +295,10 @@
    },
    "cur": {
     "home": {
-     "n": 22,
+     "n": 23,
      "scored": 14,
-     "conceded": 19,
-     "no00": 22
+     "conceded": 20,
+     "no00": 23
     },
     "away": {
      "n": 22,
@@ -324,12 +324,12 @@
     "storico"
    ],
    "reasons": {
-    "storico": "Ospite: 56 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/10/2025 vs Bedford Town); Casa: 2 0-0 nelle ultime 50 di campionato"
+    "storico": "Ospite: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/10/2025 vs Bedford Town); Casa: 2 0-0 nelle ultime 50 di campionato"
    },
    "info": {
     "storico": {
      "strong": "away",
-     "streak": 56,
+     "streak": 57,
      "complete": true,
      "capped": false,
      "last00": {
@@ -343,16 +343,16 @@
    },
    "cur": {
     "home": {
-     "n": 22,
-     "scored": 18,
-     "conceded": 18,
-     "no00": 22
+     "n": 23,
+     "scored": 19,
+     "conceded": 19,
+     "no00": 23
     },
     "away": {
-     "n": 22,
-     "scored": 13,
-     "conceded": 19,
-     "no00": 22
+     "n": 23,
+     "scored": 14,
+     "conceded": 20,
+     "no00": 23
     }
    }
   },

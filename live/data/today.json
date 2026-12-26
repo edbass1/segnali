@@ -1,16 +1,16 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26 12:12",
+ "generated_at": "2026-12-26 18:00",
  "partial": false,
  "stats": {
   "matches_day": 243,
-  "candidates": 158,
-  "evaluated": 158,
-  "qualified": 65,
+  "candidates": 154,
+  "evaluated": 154,
+  "qualified": 64,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 17,
+   "storico": 16,
    "xg": 47,
    "segna": 1,
    "subisce": 6,
@@ -86,8 +86,8 @@
    "home": "Prachuap FC",
    "away": "Ayutthaya FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/prachuap-fc-ayutthaya-fc-12453-12092-475#id=4777432",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -128,8 +128,8 @@
    "home": "Thai Port FC",
    "away": "Uthai Thani",
    "url": "https://www.365scores.com/football/match/premier-league-475/thai-port-fc-uthai-thani-7769-29830-475#id=4777433",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg",
     "subisce",
@@ -194,8 +194,8 @@
    "home": "Persijap Jepara",
    "away": "PSM Makassar",
    "url": "https://www.365scores.com/football/match/super-league-5431/persijap-jepara-psm-makassar-10393-10400-5431#id=4808647",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "subisce"
    ],
@@ -239,8 +239,8 @@
    "home": "Sheffield Utd",
    "away": "Middlesbrough",
    "url": "https://www.365scores.com/football/match/championship-1/sheffield-utd-middlesbrough-20-115-1#id=4745948",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -281,8 +281,8 @@
    "home": "Bolton",
    "away": "Burnley",
    "url": "https://www.365scores.com/football/match/championship-1/bolton-burnley-118-12-1#id=4745955",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -323,8 +323,8 @@
    "home": "Club Brugge",
    "away": "Charleroi",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/club-brugge-charleroi-1169-1178-98#id=4740653",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "storico",
     "xg",
@@ -392,8 +392,8 @@
    "home": "Eastleigh",
    "away": "Worthing United",
    "url": "https://www.365scores.com/football/match/national-league-4/eastleigh-worthing-united-10014-21588-4#id=4765370",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -440,8 +440,8 @@
    "home": "Chiangrai United",
    "away": "Rayong FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/chiangrai-united-rayong-fc-8403-12094-475#id=4777430",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -484,8 +484,8 @@
    "home": "Trefelin",
    "away": "Briton Ferry",
    "url": "https://www.365scores.com/football/match/cymru-premier-5577/trefelin-briton-ferry-22664-21837-5577#id=4758087",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "subisce"
    ],
@@ -529,8 +529,8 @@
    "home": "Folkestone Invicta",
    "away": "Dover Athletic",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/folkestone-invicta-dover-athletic-13581-7210-7852#id=4766185",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "storico"
    ],
@@ -577,8 +577,8 @@
    "home": "Holywell Town",
    "away": "Flint Town United",
    "url": "https://www.365scores.com/football/match/cymru-premier-5577/holywell-town-flint-town-united-17008-27662-5577#id=4758090",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "subisce"
    ],
@@ -622,8 +622,8 @@
    "home": "Wolves",
    "away": "Swansea",
    "url": "https://www.365scores.com/football/match/championship-1/wolves-swansea-15-28-1#id=4745945",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -664,8 +664,8 @@
    "home": "West Ham United",
    "away": "Norwich",
    "url": "https://www.365scores.com/football/match/championship-1/west-ham-united-norwich-113-16-1#id=4745946",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "storico",
     "xg"
@@ -721,8 +721,8 @@
    "home": "QPR",
    "away": "Bristol City",
    "url": "https://www.365scores.com/football/match/championship-1/qpr-bristol-city-18-6-1#id=4745949",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -763,8 +763,8 @@
    "home": "Preston",
    "away": "Derby",
    "url": "https://www.365scores.com/football/match/championship-1/preston-derby-23-3-1#id=4745950",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -805,8 +805,8 @@
    "home": "Portsmouth",
    "away": "Watford FC",
    "url": "https://www.365scores.com/football/match/championship-1/portsmouth-watford-fc-111-4-1#id=4745951",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-4",
    "types": [
     "xg"
    ],
@@ -847,8 +847,8 @@
    "home": "Lincoln",
    "away": "West Brom",
    "url": "https://www.365scores.com/football/match/championship-1/lincoln-west-brom-67-5-1#id=4745952",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -889,8 +889,8 @@
    "home": "Charlton",
    "away": "Southampton",
    "url": "https://www.365scores.com/football/match/championship-1/charlton-southampton-8-21-1#id=4745953",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -931,8 +931,8 @@
    "home": "Cardiff",
    "away": "Millwall",
    "url": "https://www.365scores.com/football/match/championship-1/cardiff-millwall-14-45-1#id=4745954",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -973,8 +973,8 @@
    "home": "Blackburn Rovers",
    "away": "Birmingham",
    "url": "https://www.365scores.com/football/match/championship-1/blackburn-rovers-birmingham-112-1-1#id=4745956",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1015,8 +1015,8 @@
    "home": "KV Kortrijk",
    "away": "Cercle Brugge",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kv-kortrijk-cercle-brugge-1187-1171-98#id=4740650",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -1057,8 +1057,8 @@
    "home": "East Kilbride Fc",
    "away": "Queen Of The South",
    "url": "https://www.365scores.com/football/match/league-one-66/east-kilbride-fc-queen-of-south-22113-768-66#id=4741216",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "7-0",
    "types": [
     "storico"
    ],
@@ -1101,8 +1101,8 @@
    "home": "Peterborough",
    "away": "Wycombe Wanderers",
    "url": "https://www.365scores.com/football/match/league-one-2/peterborough-wycombe-wanderers-54-58-2#id=4746621",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -1143,8 +1143,8 @@
    "home": "Oxford United",
    "away": "Plymouth",
    "url": "https://www.365scores.com/football/match/league-one-2/oxford-united-plymouth-87-13-2#id=4746622",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1185,8 +1185,8 @@
    "home": "Mansfield",
    "away": "Barnsley",
    "url": "https://www.365scores.com/football/match/league-one-2/mansfield-barnsley-74-17-2#id=4746625",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "xg"
    ],
@@ -1227,8 +1227,8 @@
    "home": "Luton",
    "away": "Bromley",
    "url": "https://www.365scores.com/football/match/league-one-2/luton-bromley-49-5998-2#id=4746626",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "5-0",
    "types": [
     "xg"
    ],
@@ -1269,8 +1269,8 @@
    "home": "Leicester City",
    "away": "AFC Wimbledon",
    "url": "https://www.365scores.com/football/match/league-one-2/leicester-city-afc-wimbledon-22-6054-2#id=4746627",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-1",
    "types": [
     "xg"
    ],
@@ -1311,8 +1311,8 @@
    "home": "Huddersfield",
    "away": "Blackpool",
    "url": "https://www.365scores.com/football/match/league-one-2/huddersfield-blackpool-41-19-2#id=4746628",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1353,8 +1353,8 @@
    "home": "Doncaster",
    "away": "Wigan",
    "url": "https://www.365scores.com/football/match/league-one-2/doncaster-wigan-30-119-2#id=4746629",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -1395,8 +1395,8 @@
    "home": "Burton Albion",
    "away": "Sheffield Wed",
    "url": "https://www.365scores.com/football/match/league-one-2/burton-albion-sheffield-wed-81-25-2#id=4746630",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1437,8 +1437,8 @@
    "home": "Bradford",
    "away": "Stockport",
    "url": "https://www.365scores.com/football/match/league-one-2/bradford-stockport-64-55-2#id=4746631",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1479,8 +1479,8 @@
    "home": "Tranmere",
    "away": "Accrington",
    "url": "https://www.365scores.com/football/match/league-two-3/tranmere-accrington-33-68-3#id=4747172",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -1521,8 +1521,8 @@
    "home": "Kelty Hearts",
    "away": "Stirling",
    "url": "https://www.365scores.com/football/match/league-two-67/kelty-hearts-stirling-27016-774-67#id=4741401",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -1569,8 +1569,8 @@
    "home": "Salford City",
    "away": "Grimsby",
    "url": "https://www.365scores.com/football/match/league-two-3/salford-city-grimsby-22047-62-3#id=4747174",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -1602,48 +1602,6 @@
    }
   },
   {
-   "matchId": 1004747175,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-26T15:00:00Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Rotherham",
-   "away": "Rochdale",
-   "url": "https://www.365scores.com/football/match/league-two-3/rotherham-rochdale-57-60-3#id=4747175",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.95 (casa 1.82 + ospite 1.13) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.95,
-     "exp_home": 1.82,
-     "exp_away": 1.13,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 19,
-     "scored": 13,
-     "conceded": 16,
-     "no00": 18
-    },
-    "away": {
-     "n": 20,
-     "scored": 15,
-     "conceded": 15,
-     "no00": 19
-    }
-   }
-  },
-  {
    "matchId": 1004747176,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -1653,8 +1611,8 @@
    "home": "Oldham",
    "away": "York",
    "url": "https://www.365scores.com/football/match/league-two-3/oldham-york-39-86-3#id=4747176",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "5-1",
    "types": [
     "xg"
    ],
@@ -1695,8 +1653,8 @@
    "home": "Crawley Town",
    "away": "Gillingham",
    "url": "https://www.365scores.com/football/match/league-two-3/crawley-town-gillingham-91-47-3#id=4747179",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -1737,8 +1695,8 @@
    "home": "Chesterfield",
    "away": "Northampton",
    "url": "https://www.365scores.com/football/match/league-two-3/chesterfield-northampton-59-37-3#id=4747181",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -1779,8 +1737,8 @@
    "home": "Bristol Rovers",
    "away": "Walsall",
    "url": "https://www.365scores.com/football/match/league-two-3/bristol-rovers-walsall-42-32-3#id=4747182",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -1821,8 +1779,8 @@
    "home": "Barnet",
    "away": "Colchester",
    "url": "https://www.365scores.com/football/match/league-two-3/barnet-colchester-69-27-3#id=4747183",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -1854,6 +1812,48 @@
    }
   },
   {
+   "matchId": 1004747175,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "league": "League Two",
+   "country": "ENG",
+   "leagueId": 109,
+   "home": "Rotherham",
+   "away": "Rochdale",
+   "url": "https://www.365scores.com/football/match/league-two-3/rotherham-rochdale-57-60-3#id=4747175",
+   "finished": false,
+   "score": "1-2",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.95 (casa 1.82 + ospite 1.13) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.95,
+     "exp_home": 1.82,
+     "exp_away": 1.13,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 19,
+     "scored": 13,
+     "conceded": 16,
+     "no00": 18
+    },
+    "away": {
+     "n": 20,
+     "scored": 15,
+     "conceded": 15,
+     "no00": 19
+    }
+   }
+  },
+  {
    "matchId": 1004765371,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -1863,8 +1863,8 @@
    "home": "Boreham Wood",
    "away": "Wealdstone",
    "url": "https://www.365scores.com/football/match/national-league-4/boreham-wood-wealdstone-10009-13431-4#id=4765371",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "storico"
    ],
@@ -1902,50 +1902,6 @@
    }
   },
   {
-   "matchId": 1004765372,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-26T15:00:00Z",
-   "league": "National League",
-   "country": "ENG",
-   "leagueId": 117,
-   "home": "Barrow",
-   "away": "AFC Fylde",
-   "url": "https://www.365scores.com/football/match/national-league-4/barrow-afc-fylde-101-10426-4#id=4765372",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: almeno 68 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 68,
-     "complete": false,
-     "capped": false,
-     "last00": null,
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 22,
-     "scored": 19,
-     "conceded": 15,
-     "no00": 22
-    },
-    "away": {
-     "n": 22,
-     "scored": 18,
-     "conceded": 19,
-     "no00": 22
-    }
-   }
-  },
-  {
    "matchId": 1004766180,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -1955,8 +1911,8 @@
    "home": "Tonbridge Angels",
    "away": "AFC Totton",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/tonbridge-angels-afc-totton-10012-8748-7852#id=4766180",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "storico"
    ],
@@ -1994,50 +1950,6 @@
    }
   },
   {
-   "matchId": 1004766186,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-26T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Farnborough FC",
-   "away": "Farnham Town",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/farnborough-fc-farnham-town-10017-21566-7852#id=4766186",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: almeno 65 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 0 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 65,
-     "complete": false,
-     "capped": false,
-     "last00": null,
-     "other_zz": 0,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 22,
-     "scored": 14,
-     "conceded": 19,
-     "no00": 22
-    },
-    "away": {
-     "n": 21,
-     "scored": 18,
-     "conceded": 15,
-     "no00": 21
-    }
-   }
-  },
-  {
    "matchId": 1004766191,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -2047,8 +1959,8 @@
    "home": "Radcliffe Borough",
    "away": "Spennymoor Town",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/radcliffe-borough-spennymoor-town-13622-12888-7852#id=4766191",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "storico"
    ],
@@ -2086,54 +1998,6 @@
    }
   },
   {
-   "matchId": 1004780553,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-26T15:00:00Z",
-   "league": "Non League Premier",
-   "country": "ENG",
-   "leagueId": 8947,
-   "home": "Stourbridge",
-   "away": "Bromsgrove Sporting",
-   "url": "https://www.365scores.com/football/match/non-league-premier-5677/stourbridge-bromsgrove-sporting-8745-21490-5677#id=4780553",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: 90 partite di campionato consecutive senza 0-0 (ultimo 0-0: 09/11/2024 @ Leiston); Casa: 3 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 90,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "09/11/2024",
-      "opp": "Leiston",
-      "home": false
-     },
-     "other_zz": 3,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 24,
-     "scored": 16,
-     "conceded": 21,
-     "no00": 23
-    },
-    "away": {
-     "n": 21,
-     "scored": 21,
-     "conceded": 17,
-     "no00": 21
-    }
-   }
-  },
-  {
    "matchId": 1004780566,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -2143,8 +2007,8 @@
    "home": "Plymouth Parkway",
    "away": "Taunton Town",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/plymouth-parkway-taunton-town-21649-22039-5677#id=4780566",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -2191,8 +2055,8 @@
    "home": "Gloucester",
    "away": "Chippenham",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/gloucester-chippenham-10027-12903-5677#id=4780569",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "5-1",
    "types": [
     "storico"
    ],
@@ -2235,8 +2099,8 @@
    "home": "Leek Town",
    "away": "Quorn",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/leek-town-quorn-13060-21658-5677#id=4783037",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "storico",
     "subisce"
@@ -2282,6 +2146,54 @@
    }
   },
   {
+   "matchId": 1004780553,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-26T15:00:00Z",
+   "league": "Non League Premier",
+   "country": "ENG",
+   "leagueId": 8947,
+   "home": "Stourbridge",
+   "away": "Bromsgrove Sporting",
+   "url": "https://www.365scores.com/football/match/non-league-premier-5677/stourbridge-bromsgrove-sporting-8745-21490-5677#id=4780553",
+   "finished": false,
+   "score": "0-2",
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Ospite: 90 partite di campionato consecutive senza 0-0 (ultimo 0-0: 09/11/2024 @ Leiston); Casa: 3 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "away",
+     "streak": 90,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "09/11/2024",
+      "opp": "Leiston",
+      "home": false
+     },
+     "other_zz": 3,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 24,
+     "scored": 16,
+     "conceded": 21,
+     "no00": 23
+    },
+    "away": {
+     "n": 21,
+     "scored": 21,
+     "conceded": 17,
+     "no00": 21
+    }
+   }
+  },
+  {
    "matchId": 1004741932,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-26T15:00:00Z",
@@ -2291,8 +2203,8 @@
    "home": "Tottenham",
    "away": "Bournemouth",
    "url": "https://www.365scores.com/football/match/premier-league-7/tottenham-bournemouth-114-50-7#id=4741932",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -2333,8 +2245,8 @@
    "home": "Ipswich",
    "away": "Brentford",
    "url": "https://www.365scores.com/football/match/premier-league-7/ipswich-brentford-9-63-7#id=4741935",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg",
     "subisce"
@@ -2387,8 +2299,8 @@
    "home": "Fulham",
    "away": "Brighton",
    "url": "https://www.365scores.com/football/match/premier-league-7/fulham-brighton-120-38-7#id=4741937",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-4",
    "types": [
     "xg"
    ],
@@ -2429,8 +2341,8 @@
    "home": "Everton",
    "away": "Sunderland",
    "url": "https://www.365scores.com/football/match/premier-league-7/everton-sunderland-107-117-7#id=4741938",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -2471,8 +2383,8 @@
    "home": "St. Johnstone",
    "away": "Aberdeen",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/st.-johnstone-aberdeen-767-761-61#id=4741574",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -2513,8 +2425,8 @@
    "home": "Falkirk",
    "away": "Dundee United",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/falkirk-dundee-united-758-756-61#id=4741575",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -2555,8 +2467,8 @@
    "home": "Dundee",
    "away": "St. Mirren",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/dundee-st.-mirren-766-762-61#id=4741576",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "xg"
    ],
@@ -2597,8 +2509,8 @@
    "home": "Celtic",
    "away": "Motherwell",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/celtic-motherwell-754-755-61#id=4741577",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -2630,6 +2542,50 @@
    }
   },
   {
+   "matchId": 1004766186,
+   "kickoff": "16:15",
+   "kickoff_utc": "2026-12-26T15:15:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Farnborough FC",
+   "away": "Farnham Town",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/farnborough-fc-farnham-town-10017-21566-7852#id=4766186",
+   "finished": false,
+   "score": "2-1",
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Ospite: almeno 65 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 0 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "away",
+     "streak": 65,
+     "complete": false,
+     "capped": false,
+     "last00": null,
+     "other_zz": 0,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 22,
+     "scored": 14,
+     "conceded": 19,
+     "no00": 22
+    },
+    "away": {
+     "n": 21,
+     "scored": 18,
+     "conceded": 15,
+     "no00": 21
+    }
+   }
+  },
+  {
    "matchId": 1004780556,
    "kickoff": "16:30",
    "kickoff_utc": "2026-12-26T15:30:00Z",
@@ -2640,7 +2596,7 @@
    "away": "Hitchin Town",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/real-bedford-hitchin-town-76500-13010-5677#id=4780556",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "storico"
    ],
