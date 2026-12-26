@@ -1,9 +1,9 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26 05:07",
+ "generated_at": "2026-12-26 12:12",
  "partial": false,
  "stats": {
-  "matches_day": 239,
+  "matches_day": 243,
   "candidates": 158,
   "evaluated": 158,
   "qualified": 65,
@@ -44,8 +44,8 @@
    "home": "Western Sydney Wanderers",
    "away": "Newcastle Jets FC",
    "url": "https://www.365scores.com/football/match/a-league-151/western-sydney-wanderers-newcastle-jets-fc-9949-2203-151#id=4773505",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-2",
    "types": [
     "xg"
    ],
