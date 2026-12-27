@@ -1,11 +1,11 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27 07:16",
+ "generated_at": "2026-12-27 14:49",
  "partial": false,
  "stats": {
-  "matches_day": 90,
-  "candidates": 63,
-  "evaluated": 63,
+  "matches_day": 93,
+  "candidates": 66,
+  "evaluated": 66,
   "qualified": 13,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 5
+  "seconds": 6
  },
  "skipped_leagues": {},
  "rules": {
@@ -165,54 +165,6 @@
    }
   },
   {
-   "matchId": 1004766162,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-28T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Chesham United",
-   "away": "Slough",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/chesham-united-slough-10437-10433-7852#id=4766162",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 11/10/2025 @ Maidstone United); Ospite: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 57,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "11/10/2025",
-      "opp": "Maidstone United",
-      "home": false
-     },
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 22,
-     "scored": 15,
-     "conceded": 17,
-     "no00": 22
-    },
-    "away": {
-     "n": 23,
-     "scored": 18,
-     "conceded": 19,
-     "no00": 23
-    }
-   }
-  },
-  {
    "matchId": 1004766161,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-28T15:00:00Z",
@@ -257,6 +209,54 @@
      "scored": 21,
      "conceded": 12,
      "no00": 22
+    }
+   }
+  },
+  {
+   "matchId": 1004766162,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-28T15:00:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Chesham United",
+   "away": "Slough",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/chesham-united-slough-10437-10433-7852#id=4766162",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 11/10/2025 @ Maidstone United); Ospite: 2 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 57,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "11/10/2025",
+      "opp": "Maidstone United",
+      "home": false
+     },
+     "other_zz": 2,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 22,
+     "scored": 15,
+     "conceded": 17,
+     "no00": 22
+    },
+    "away": {
+     "n": 23,
+     "scored": 18,
+     "conceded": 19,
+     "no00": 23
     }
    }
   },

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27 07:16",
+ "generated_at": "2026-12-27 14:49",
  "partial": false,
  "stats": {
   "matches_day": 99,
@@ -44,8 +44,8 @@
    "home": "Adelaide United FC",
    "away": "Central Coast Mariners",
    "url": "https://www.365scores.com/football/match/a-league-151/adelaide-united-fc-central-coast-mariners-2200-2201-151#id=4773503",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -86,8 +86,8 @@
    "home": "Chonburi FC",
    "away": "Sukhothai FC",
    "url": "https://www.365scores.com/football/match/premier-league-475/chonburi-fc-sukhothai-fc-7752-19397-475#id=4777429",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -128,8 +128,8 @@
    "home": "Modena",
    "away": "Palermo",
    "url": "https://www.365scores.com/football/match/serie-b-18/modena-palermo-255-233-18#id=4784237",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg",
     "segna"
@@ -183,7 +183,7 @@
    "away": "Hibernian",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/hearts-hibernian-759-757-61#id=4741573",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -225,7 +225,7 @@
    "away": "Star City",
    "url": "https://www.365scores.com/football/match/liga-super-5432/kuching-city-fc-imigresen-51307-74101-5432#id=4784485",
    "finished": false,
-   "score": null,
+   "score": "2-2",
    "types": [
     "subisce"
    ],
@@ -270,7 +270,7 @@
    "away": "Melaka FC",
    "url": "https://www.365scores.com/football/match/liga-super-5432/kelantan-united-fc-melaka-10079-89560-5432#id=4846849",
    "finished": false,
-   "score": null,
+   "score": "0-1",
    "types": [
     "subisce"
    ],
@@ -404,48 +404,6 @@
    }
   },
   {
-   "matchId": 1004784241,
-   "kickoff": "15:00",
-   "kickoff_utc": "2026-12-27T14:00:00Z",
-   "league": "Serie B",
-   "country": "ITA",
-   "leagueId": 86,
-   "home": "Catanzaro",
-   "away": "Empoli",
-   "url": "https://www.365scores.com/football/match/serie-b-18/catanzaro-empoli-9947-237-18#id=4784241",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.83 (casa 1.42 + ospite 1.41) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.83,
-     "exp_home": 1.42,
-     "exp_away": 1.41,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 18,
-     "scored": 15,
-     "conceded": 17,
-     "no00": 18
-    },
-    "away": {
-     "n": 18,
-     "scored": 13,
-     "conceded": 15,
-     "no00": 18
-    }
-   }
-  },
-  {
    "matchId": 1004784239,
    "kickoff": "15:00",
    "kickoff_utc": "2026-12-27T14:00:00Z",
@@ -484,6 +442,48 @@
      "scored": 14,
      "conceded": 13,
      "no00": 16
+    }
+   }
+  },
+  {
+   "matchId": 1004784241,
+   "kickoff": "15:00",
+   "kickoff_utc": "2026-12-27T14:00:00Z",
+   "league": "Serie B",
+   "country": "ITA",
+   "leagueId": 86,
+   "home": "Catanzaro",
+   "away": "Empoli",
+   "url": "https://www.365scores.com/football/match/serie-b-18/catanzaro-empoli-9947-237-18#id=4784241",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.83 (casa 1.42 + ospite 1.41) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.83,
+     "exp_home": 1.42,
+     "exp_away": 1.41,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 18,
+     "scored": 15,
+     "conceded": 17,
+     "no00": 18
+    },
+    "away": {
+     "n": 18,
+     "scored": 13,
+     "conceded": 15,
+     "no00": 18
     }
    }
   },
