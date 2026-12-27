@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27 19:42",
+ "generated_at": "2026-12-27 23:46",
  "partial": false,
  "stats": {
   "matches_day": 94,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 6
+  "seconds": 5
  },
  "skipped_leagues": {},
  "rules": {
@@ -357,54 +357,6 @@
    }
   },
   {
-   "matchId": 1004780571,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-28T15:00:00Z",
-   "league": "Non League Premier",
-   "country": "ENG",
-   "leagueId": 8947,
-   "home": "Chichester City",
-   "away": "Gosport Borough",
-   "url": "https://www.365scores.com/football/match/non-league-premier-5677/chichester-city-gosport-borough-21575-12968-5677#id=4780571",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Ospite: 75 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/02/2025 @ Frome Town); Casa: 0 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "away",
-     "streak": 75,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "18/02/2025",
-      "opp": "Frome Town",
-      "home": false
-     },
-     "other_zz": 0,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 23,
-     "scored": 20,
-     "conceded": 19,
-     "no00": 23
-    },
-    "away": {
-     "n": 22,
-     "scored": 16,
-     "conceded": 21,
-     "no00": 22
-    }
-   }
-  },
-  {
    "matchId": 1004783023,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-28T15:00:00Z",
@@ -448,6 +400,54 @@
      "n": 22,
      "scored": 18,
      "conceded": 19,
+     "no00": 22
+    }
+   }
+  },
+  {
+   "matchId": 1004780571,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-28T15:00:00Z",
+   "league": "Non League Premier",
+   "country": "ENG",
+   "leagueId": 8947,
+   "home": "Chichester City",
+   "away": "Gosport Borough",
+   "url": "https://www.365scores.com/football/match/non-league-premier-5677/chichester-city-gosport-borough-21575-12968-5677#id=4780571",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Ospite: 75 partite di campionato consecutive senza 0-0 (ultimo 0-0: 18/02/2025 @ Frome Town); Casa: 0 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "away",
+     "streak": 75,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "18/02/2025",
+      "opp": "Frome Town",
+      "home": false
+     },
+     "other_zz": 0,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 23,
+     "scored": 20,
+     "conceded": 19,
+     "no00": 23
+    },
+    "away": {
+     "n": 22,
+     "scored": 16,
+     "conceded": 21,
      "no00": 22
     }
    }

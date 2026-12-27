@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27 19:42",
+ "generated_at": "2026-12-27 23:45",
  "partial": false,
  "stats": {
   "matches_day": 98,
@@ -593,8 +593,8 @@
    "home": "KAA Gent",
    "away": "Royal Antwerp FC",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kaa-gent-royal-antwerp-fc-1174-1191-98#id=4740651",
-   "finished": false,
-   "score": "1-0",
+   "finished": true,
+   "score": "3-0",
    "types": [
     "xg"
    ],
@@ -635,8 +635,8 @@
    "home": "KV Mechelen",
    "away": "Zulte Waregem",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kv-mechelen-zulte-waregem-1182-1175-98#id=4740647",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -677,8 +677,8 @@
    "home": "Sampdoria",
    "away": "Hellas Verona",
    "url": "https://www.365scores.com/football/match/serie-b-18/sampdoria-hellas-verona-230-316-18#id=4784236",
-   "finished": false,
-   "score": "0-0",
+   "finished": true,
+   "score": "2-3",
    "types": [
     "xg"
    ],
@@ -719,8 +719,8 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "url": "https://www.365scores.com/football/match/premier-league-7/crystal-palace-arsenal-10-104-7#id=4741939",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
