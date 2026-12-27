@@ -1,9 +1,9 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27 14:49",
+ "generated_at": "2026-12-27 19:42",
  "partial": false,
  "stats": {
-  "matches_day": 99,
+  "matches_day": 98,
   "candidates": 44,
   "evaluated": 44,
   "qualified": 16,
@@ -182,7 +182,7 @@
    "home": "Hearts",
    "away": "Hibernian",
    "url": "https://www.365scores.com/football/match/scottish-premiership-61/hearts-hibernian-759-757-61#id=4741573",
-   "finished": false,
+   "finished": true,
    "score": "1-0",
    "types": [
     "xg"
@@ -224,8 +224,8 @@
    "home": "Kuching City FC",
    "away": "Star City",
    "url": "https://www.365scores.com/football/match/liga-super-5432/kuching-city-fc-imigresen-51307-74101-5432#id=4784485",
-   "finished": false,
-   "score": "2-2",
+   "finished": true,
+   "score": "3-2",
    "types": [
     "subisce"
    ],
@@ -269,8 +269,8 @@
    "home": "Kelantan The Real Warriors Football Club",
    "away": "Melaka FC",
    "url": "https://www.365scores.com/football/match/liga-super-5432/kelantan-united-fc-melaka-10079-89560-5432#id=4846849",
-   "finished": false,
-   "score": "0-1",
+   "finished": true,
+   "score": "1-3",
    "types": [
     "subisce"
    ],
@@ -314,8 +314,8 @@
    "home": "Coventry",
    "away": "Chelsea",
    "url": "https://www.365scores.com/football/match/premier-league-7/coventry-chelsea-24-106-7#id=4741940",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "xg"
    ],
@@ -356,8 +356,8 @@
    "home": "Mantova",
    "away": "Padova",
    "url": "https://www.365scores.com/football/match/serie-b-18/mantova-padova-251-292-18#id=4784238",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "storico",
     "xg"
@@ -413,8 +413,8 @@
    "home": "Cremonese",
    "away": "Ascoli",
    "url": "https://www.365scores.com/football/match/serie-b-18/cremonese-ascoli-290-253-18#id=4784239",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -455,8 +455,8 @@
    "home": "Catanzaro",
    "away": "Empoli",
    "url": "https://www.365scores.com/football/match/serie-b-18/catanzaro-empoli-9947-237-18#id=4784241",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -497,8 +497,8 @@
    "home": "KRC Genk",
    "away": "Lommel United",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/krc-genk-lommel-united-1177-1190-98#id=4740652",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -539,8 +539,8 @@
    "home": "Manchester United",
    "away": "Nottingham Forest",
    "url": "https://www.365scores.com/football/match/premier-league-7/manchester-united-nottingham-forest-105-29-7#id=4741934",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg",
     "subisce"
@@ -594,7 +594,7 @@
    "away": "Royal Antwerp FC",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kaa-gent-royal-antwerp-fc-1174-1191-98#id=4740651",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -636,7 +636,7 @@
    "away": "Zulte Waregem",
    "url": "https://www.365scores.com/football/match/jupiler-pro-league-98/kv-mechelen-zulte-waregem-1182-1175-98#id=4740647",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -678,7 +678,7 @@
    "away": "Hellas Verona",
    "url": "https://www.365scores.com/football/match/serie-b-18/sampdoria-hellas-verona-230-316-18#id=4784236",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
