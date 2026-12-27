@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27 01:19",
+ "generated_at": "2026-12-27 07:16",
  "partial": false,
  "stats": {
   "matches_day": 90,
@@ -165,54 +165,6 @@
    }
   },
   {
-   "matchId": 1004766161,
-   "kickoff": "16:00",
-   "kickoff_utc": "2026-12-28T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Dover Athletic",
-   "away": "Ebbsfleet United",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-ebbsfleet-united-7210-85-7852#id=4766161",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 56 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 1 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 56,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "27/09/2025",
-      "opp": "Hornchurch",
-      "home": false
-     },
-     "other_zz": 1,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 20,
-     "scored": 15,
-     "conceded": 14,
-     "no00": 20
-    },
-    "away": {
-     "n": 23,
-     "scored": 21,
-     "conceded": 12,
-     "no00": 22
-    }
-   }
-  },
-  {
    "matchId": 1004766162,
    "kickoff": "16:00",
    "kickoff_utc": "2026-12-28T15:00:00Z",
@@ -257,6 +209,54 @@
      "scored": 18,
      "conceded": 19,
      "no00": 23
+    }
+   }
+  },
+  {
+   "matchId": 1004766161,
+   "kickoff": "16:00",
+   "kickoff_utc": "2026-12-28T15:00:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Dover Athletic",
+   "away": "Ebbsfleet United",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-ebbsfleet-united-7210-85-7852#id=4766161",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: 56 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 1 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 56,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "27/09/2025",
+      "opp": "Hornchurch",
+      "home": false
+     },
+     "other_zz": 1,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 20,
+     "scored": 15,
+     "conceded": 14,
+     "no00": 20
+    },
+    "away": {
+     "n": 23,
+     "scored": 21,
+     "conceded": 12,
+     "no00": 22
     }
    }
   },
