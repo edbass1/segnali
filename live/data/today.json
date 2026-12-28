@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-28 11:44",
+ "generated_at": "2026-12-28 22:20",
  "partial": false,
  "stats": {
   "matches_day": 94,
@@ -86,8 +86,8 @@
    "home": "AFC Fylde",
    "away": "Gateshead",
    "url": "https://www.365scores.com/football/match/national-league-4/afc-fylde-gateshead-10426-6053-4#id=4765361",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "storico"
    ],
@@ -130,8 +130,8 @@
    "home": "Farnham Town",
    "away": "Dorking Wanderers",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/farnham-town-dorking-wanderers-21566-21695-7852#id=4766159",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "storico"
    ],
@@ -174,8 +174,8 @@
    "home": "Dover Athletic",
    "away": "Ebbsfleet United",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-ebbsfleet-united-7210-85-7852#id=4766161",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "storico"
    ],
@@ -222,8 +222,8 @@
    "home": "Chesham United",
    "away": "Slough",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/chesham-united-slough-10437-10433-7852#id=4766162",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "storico"
    ],
@@ -270,8 +270,8 @@
    "home": "AFC Totton",
    "away": "Farnborough FC",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/afc-totton-farnborough-fc-8748-10017-7852#id=4766166",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "storico"
    ],
@@ -318,8 +318,8 @@
    "home": "Buxton FC",
    "away": "Radcliffe Borough",
    "url": "https://www.365scores.com/football/match/national-league-n-s-7852/buxton-fc-radcliffe-borough-10438-13622-7852#id=4766175",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-3",
    "types": [
     "storico"
    ],
@@ -366,8 +366,8 @@
    "home": "Chichester City",
    "away": "Gosport Borough",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/chichester-city-gosport-borough-21575-12968-5677#id=4780571",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "storico"
    ],
@@ -414,8 +414,8 @@
    "home": "Wingate & Finchley",
    "away": "St Albans City",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/wingate-&-finchley-st-albans-city-22104-13189-5677#id=4783023",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "storico"
    ],
@@ -462,8 +462,8 @@
    "home": "Dartford",
    "away": "Dulwich Hamlet",
    "url": "https://www.365scores.com/football/match/non-league-premier-5677/dartford-dulwich-hamlet-9783-13183-5677#id=4783030",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-3",
    "types": [
     "storico"
    ],
@@ -510,8 +510,8 @@
    "home": "El Gounah",
    "away": "Ghazl El-Mehalla",
    "url": "https://www.365scores.com/football/match/premier-league-552/el-gounah-ghazl-el-mehalla-8308-8610-552#id=4804933",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "subisce"
    ],
@@ -555,8 +555,8 @@
    "home": "El Qanah FC",
    "away": "Petrojet",
    "url": "https://www.365scores.com/football/match/premier-league-552/el-qanah-fc-petrojet-12252-8302-552#id=4804926",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-0",
    "types": [
     "xg",
     "subisce"
@@ -610,7 +610,7 @@
    "away": "Nacional Madeira",
    "url": "https://www.365scores.com/football/match/liga-portugal-73/fc-porto-nacional-madeira-887-894-73#id=4757246",
    "finished": false,
-   "score": null,
+   "score": "1-1",
    "types": [
     "xg"
    ],
