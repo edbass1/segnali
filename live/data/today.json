@@ -1,9 +1,9 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29 12:57",
+ "generated_at": "2026-12-29 20:31",
  "partial": false,
  "stats": {
-  "matches_day": 98,
+  "matches_day": 96,
   "candidates": 69,
   "evaluated": 69,
   "qualified": 35,
@@ -11,13 +11,13 @@
   "not_evaluated_budget": 0,
   "by_type": {
    "storico": 5,
-   "xg": 31,
+   "xg": 30,
    "segna": 1,
    "subisce": 3,
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 6
+  "seconds": 5
  },
  "skipped_leagues": {},
  "rules": {
@@ -44,19 +44,19 @@
    "home": "Sharjah SC",
    "away": "Al Nasr Dubai",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/sharjah-sc-al-nasr-dubai-8351-8349-549#id=4866916",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "4-0",
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 2.85 (casa 0.99 + ospite 1.86) ≥ 2.7"
+    "xg": "xG atteso prematch 2.71 (casa 1.29 + ospite 1.42) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 2.85,
-     "exp_home": 0.99,
-     "exp_away": 1.86,
+     "total": 2.71,
+     "exp_home": 1.29,
+     "exp_away": 1.42,
      "method": "media generale",
      "season": "2026/2027"
     }
@@ -86,21 +86,21 @@
    "home": "Dubai United",
    "away": "Khor Fakkan",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/dubai-united-khor-fakkan-77221-11134-549#id=4866921",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg",
     "subisce"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.01 (casa 1.42 + ospite 1.59) ≥ 2.7",
+    "xg": "xG atteso prematch 2.73 (casa 1.42 + ospite 1.32) ≥ 2.7",
     "subisce": "Casa ha subito almeno 1 gol in 11/11 partite di campionato 2026/27 (Ospite: 9/11) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
     "xg": {
-     "total": 3.01,
+     "total": 2.73,
      "exp_home": 1.42,
-     "exp_away": 1.59,
+     "exp_away": 1.32,
      "method": "media generale",
      "season": "2026/2027"
     },
@@ -140,24 +140,15 @@
    "home": "Al Ain",
    "away": "Ajman Club",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/al-ain-ajman-club-8353-8652-549#id=4866922",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
-    "xg",
     "subisce"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.02 (casa 1.69 + ospite 1.32) ≥ 2.7",
     "subisce": "Ospite ha subito almeno 1 gol in 11/11 partite di campionato 2026/27 (Casa: 7/11) [solo campionato in corso, min. 9 partite per squadra]"
    },
    "info": {
-    "xg": {
-     "total": 3.02,
-     "exp_home": 1.69,
-     "exp_away": 1.32,
-     "method": "media generale",
-     "season": "2026/2027"
-    },
     "subisce": {
      "strong": "away",
      "season": "2026/27",
@@ -195,7 +186,7 @@
    "away": "Solihull Moors",
    "url": "https://www.365scores.com/football/match/national-league-4/forest-green-solihull-moors-83-10018-4#id=4765356",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "storico"
    ],
@@ -243,7 +234,7 @@
    "away": "Brighton",
    "url": "https://www.365scores.com/football/match/premier-league-7/tottenham-brighton-114-38-7#id=4741922",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -285,7 +276,7 @@
    "away": "Leeds United",
    "url": "https://www.365scores.com/football/match/premier-league-7/hull-city-leeds-united-11-36-7#id=4741926",
    "finished": false,
-   "score": null,
+   "score": "0-0",
    "types": [
     "xg"
    ],
@@ -313,48 +304,6 @@
      "scored": 11,
      "conceded": 10,
      "no00": 14
-    }
-   }
-  },
-  {
-   "matchId": 1004745934,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-29T19:45:00Z",
-   "league": "Championship",
-   "country": "ENG",
-   "leagueId": 48,
-   "home": "West Brom",
-   "away": "Preston",
-   "url": "https://www.365scores.com/football/match/championship-1/west-brom-preston-5-23-1#id=4745934",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.93 (casa 1.83 + ospite 1.10) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.93,
-     "exp_home": 1.83,
-     "exp_away": 1.1,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 23,
-     "scored": 19,
-     "conceded": 16,
-     "no00": 22
-    },
-    "away": {
-     "n": 23,
-     "scored": 17,
-     "conceded": 21,
-     "no00": 23
     }
    }
   },
@@ -397,6 +346,48 @@
      "scored": 21,
      "conceded": 16,
      "no00": 22
+    }
+   }
+  },
+  {
+   "matchId": 1004745934,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "country": "ENG",
+   "leagueId": 48,
+   "home": "West Brom",
+   "away": "Preston",
+   "url": "https://www.365scores.com/football/match/championship-1/west-brom-preston-5-23-1#id=4745934",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.93 (casa 1.83 + ospite 1.10) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.93,
+     "exp_home": 1.83,
+     "exp_away": 1.1,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 23,
+     "scored": 19,
+     "conceded": 16,
+     "no00": 22
+    },
+    "away": {
+     "n": 23,
+     "scored": 17,
+     "conceded": 21,
+     "no00": 23
     }
    }
   },
