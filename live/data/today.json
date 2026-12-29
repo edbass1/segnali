@@ -1,9 +1,9 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29 04:52",
+ "generated_at": "2026-12-29 12:57",
  "partial": false,
  "stats": {
-  "matches_day": 97,
+  "matches_day": 98,
   "candidates": 69,
   "evaluated": 69,
   "qualified": 35,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 5
+  "seconds": 6
  },
  "skipped_leagues": {},
  "rules": {
@@ -317,48 +317,6 @@
    }
   },
   {
-   "matchId": 1004745935,
-   "kickoff": "20:45",
-   "kickoff_utc": "2026-12-29T19:45:00Z",
-   "league": "Championship",
-   "country": "ENG",
-   "leagueId": 48,
-   "home": "Watford FC",
-   "away": "Wolves",
-   "url": "https://www.365scores.com/football/match/championship-1/watford-fc-wolves-4-15-1#id=4745935",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 2.79 (casa 1.16 + ospite 1.63) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 2.79,
-     "exp_home": 1.16,
-     "exp_away": 1.63,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 23,
-     "scored": 14,
-     "conceded": 19,
-     "no00": 21
-    },
-    "away": {
-     "n": 23,
-     "scored": 21,
-     "conceded": 16,
-     "no00": 22
-    }
-   }
-  },
-  {
    "matchId": 1004745934,
    "kickoff": "20:45",
    "kickoff_utc": "2026-12-29T19:45:00Z",
@@ -397,6 +355,48 @@
      "scored": 17,
      "conceded": 21,
      "no00": 23
+    }
+   }
+  },
+  {
+   "matchId": 1004745935,
+   "kickoff": "20:45",
+   "kickoff_utc": "2026-12-29T19:45:00Z",
+   "league": "Championship",
+   "country": "ENG",
+   "leagueId": 48,
+   "home": "Watford FC",
+   "away": "Wolves",
+   "url": "https://www.365scores.com/football/match/championship-1/watford-fc-wolves-4-15-1#id=4745935",
+   "finished": false,
+   "score": null,
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 2.79 (casa 1.16 + ospite 1.63) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 2.79,
+     "exp_home": 1.16,
+     "exp_away": 1.63,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 23,
+     "scored": 14,
+     "conceded": 19,
+     "no00": 21
+    },
+    "away": {
+     "n": 23,
+     "scored": 21,
+     "conceded": 16,
+     "no00": 22
     }
    }
   },
