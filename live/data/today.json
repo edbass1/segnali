@@ -1,9 +1,9 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30 08:36",
+ "generated_at": "2026-12-30 16:44",
  "partial": false,
  "stats": {
-  "matches_day": 73,
+  "matches_day": 71,
   "candidates": 36,
   "evaluated": 36,
   "qualified": 18,
@@ -17,7 +17,7 @@
    "mai00": 0
   },
   "requests": 0,
-  "seconds": 3
+  "seconds": 4
  },
  "skipped_leagues": {},
  "rules": {
@@ -44,8 +44,8 @@
    "home": "Buriram United",
    "away": "BG Pathum United",
    "url": "https://www.365scores.com/football/match/premier-league-475/buriram-united-bg-pathum-united-7747-7767-475#id=4777473",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "storico"
    ],
@@ -92,19 +92,19 @@
    "home": "Al-Wahda",
    "away": "Hatta Club",
    "url": "https://www.365scores.com/football/match/uae-pro-league-549/wahda-abu-dhabi-hatta-club-8350-11135-549#id=4866918",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
    "reasons": {
-    "xg": "xG atteso prematch 3.36 (casa 1.87 + ospite 1.49) ≥ 2.7"
+    "xg": "xG atteso prematch 2.96 (casa 1.53 + ospite 1.43) ≥ 2.7"
    },
    "info": {
     "xg": {
-     "total": 3.36,
-     "exp_home": 1.87,
-     "exp_away": 1.49,
+     "total": 2.96,
+     "exp_home": 1.53,
+     "exp_away": 1.43,
      "method": "media generale",
      "season": "2026/2027"
     }

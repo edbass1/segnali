@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-30 08:36",
+ "generated_at": "2026-12-30 16:44",
  "partial": false,
  "stats": {
-  "matches_day": 51,
-  "candidates": 12,
-  "evaluated": 12,
+  "matches_day": 49,
+  "candidates": 11,
+  "evaluated": 11,
   "qualified": 6,
   "errors": 0,
   "not_evaluated_budget": 0,
