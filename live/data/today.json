@@ -1,11 +1,11 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31 03:06",
+ "generated_at": "2026-12-31 10:43",
  "partial": false,
  "stats": {
-  "matches_day": 56,
-  "candidates": 12,
-  "evaluated": 12,
+  "matches_day": 58,
+  "candidates": 13,
+  "evaluated": 13,
   "qualified": 6,
   "errors": 0,
   "not_evaluated_budget": 0,
@@ -45,7 +45,7 @@
    "away": "Melbourne City",
    "url": "https://www.365scores.com/football/match/a-league-151/central-coast-mariners-melbourne-city-2201-7550-151#id=4773499",
    "finished": false,
-   "score": null,
+   "score": "2-5",
    "types": [
     "xg"
    ],
