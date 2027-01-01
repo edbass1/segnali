@@ -12718,5 +12718,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004746602-xg",
+  "type": "xg",
+  "time": "2027-01-01 17:17",
+  "ts": 1798820270,
+  "league": "League One",
+  "country": "ENG",
+  "leagueId": 108,
+  "home": "Leyton Orient",
+  "away": "Oxford United",
+  "matchId": 1004746602,
+  "reason": "xG atteso prematch 3.26 (casa 1.59 + ospite 1.66) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    43,
+    57
+   ],
+   "shots": [
+    9,
+    10
+   ],
+   "sot": [
+    3,
+    2
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": null,
+   "corners": [
+    2,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/league-one-2/leyton-orient-oxford-united-35-87-2#id=4746602",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.256,
+   "exp_home": 1.593,
+   "exp_away": 1.663,
+   "h_for": 1.274,
+   "h_ag": 1.792,
+   "a_for": 1.534,
+   "a_ag": 1.911,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
