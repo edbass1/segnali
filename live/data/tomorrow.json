@@ -1,9 +1,9 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-01 00:03",
+ "generated_at": "2027-01-01 04:55",
  "partial": false,
  "stats": {
-  "matches_day": 245,
+  "matches_day": 249,
   "candidates": 181,
   "evaluated": 181,
   "qualified": 63,
