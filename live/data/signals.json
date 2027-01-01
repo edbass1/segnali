@@ -12701,8 +12701,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-1",
   "url": "https://www.365scores.com/football/match/league-one-2/sheffield-wed-huddersfield-25-41-2#id=4746598",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12717,7 +12717,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2027-01-01 22:49"
  },
  {
   "id": "1004746602-xg",
@@ -12765,8 +12766,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-0",
   "url": "https://www.365scores.com/football/match/league-one-2/leyton-orient-oxford-united-35-87-2#id=4746602",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12781,7 +12782,8 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2027-01-01 22:49"
  },
  {
   "id": "1004747159-xg",
@@ -12829,8 +12831,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "won",
+  "final": "1-0",
   "url": "https://www.365scores.com/football/match/league-two-3/accrington-shrewsbury-68-65-3#id=4747159",
   "over05": null,
   "over05_note": "quota non offerta",
@@ -12845,6 +12847,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2027-01-01 22:49"
  }
 ]
