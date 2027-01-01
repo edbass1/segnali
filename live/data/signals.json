@@ -12782,5 +12782,69 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004747159-xg",
+  "type": "xg",
+  "time": "2027-01-01 17:20",
+  "ts": 1798820450,
+  "league": "League Two",
+  "country": "ENG",
+  "leagueId": 109,
+  "home": "Accrington",
+  "away": "Shrewsbury",
+  "matchId": 1004747159,
+  "reason": "xG atteso prematch 2.78 (casa 1.61 + ospite 1.17) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    44,
+    56
+   ],
+   "shots": [
+    4,
+    4
+   ],
+   "sot": [
+    0,
+    1
+   ],
+   "big": [
+    0,
+    1
+   ],
+   "box": null,
+   "corners": [
+    0,
+    4
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/league-two-3/accrington-shrewsbury-68-65-3#id=4747159",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 2.78,
+   "exp_home": 1.614,
+   "exp_away": 1.166,
+   "h_for": 1.927,
+   "h_ag": 0.865,
+   "a_for": 1.466,
+   "a_ag": 1.301,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
