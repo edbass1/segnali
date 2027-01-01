@@ -1,17 +1,17 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01 13:04",
+ "generated_at": "2027-01-01 21:14",
  "partial": false,
  "stats": {
   "matches_day": 90,
-  "candidates": 48,
-  "evaluated": 48,
-  "qualified": 30,
+  "candidates": 46,
+  "evaluated": 46,
+  "qualified": 29,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
    "storico": 2,
-   "xg": 30,
+   "xg": 29,
    "segna": 0,
    "subisce": 0,
    "mai00": 0
@@ -128,8 +128,8 @@
    "home": "Millwall",
    "away": "Wolves",
    "url": "https://www.365scores.com/football/match/championship-1/millwall-wolves-45-15-1#id=4745927",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -170,8 +170,8 @@
    "home": "Abha Club",
    "away": "Al Fateh",
    "url": "https://www.365scores.com/football/match/saudi-league-649/abha-club-al-fateh-14898-8942-649#id=4789392",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -212,8 +212,8 @@
    "home": "NEOM SC",
    "away": "Al Ahli Jeddah",
    "url": "https://www.365scores.com/football/match/saudi-league-649/neom-sc-al-ahli-jeddah-55793-8946-649#id=4789384",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-2",
    "types": [
     "xg"
    ],
@@ -254,8 +254,8 @@
    "home": "Wrexham",
    "away": "Bolton",
    "url": "https://www.365scores.com/football/match/championship-1/wrexham-bolton-75-118-1#id=4745921",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -296,8 +296,8 @@
    "home": "West Brom",
    "away": "Stoke City",
    "url": "https://www.365scores.com/football/match/championship-1/west-brom-stoke-city-5-7-1#id=4745922",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -338,8 +338,8 @@
    "home": "Swansea",
    "away": "Charlton",
    "url": "https://www.365scores.com/football/match/championship-1/swansea-charlton-28-8-1#id=4745924",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-1",
    "types": [
     "xg"
    ],
@@ -380,8 +380,8 @@
    "home": "Southampton",
    "away": "Cardiff",
    "url": "https://www.365scores.com/football/match/championship-1/southampton-cardiff-21-14-1#id=4745925",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -422,8 +422,8 @@
    "home": "Norwich",
    "away": "Lincoln",
    "url": "https://www.365scores.com/football/match/championship-1/norwich-lincoln-16-67-1#id=4745926",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-0",
    "types": [
     "storico",
     "xg"
@@ -479,8 +479,8 @@
    "home": "Middlesbrough",
    "away": "Preston",
    "url": "https://www.365scores.com/football/match/championship-1/middlesbrough-preston-115-23-1#id=4745928",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "7-1",
    "types": [
     "xg"
    ],
@@ -521,8 +521,8 @@
    "home": "Derby",
    "away": "Blackburn Rovers",
    "url": "https://www.365scores.com/football/match/championship-1/derby-blackburn-rovers-3-112-1#id=4745929",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -563,8 +563,8 @@
    "home": "Bristol City",
    "away": "West Ham United",
    "url": "https://www.365scores.com/football/match/championship-1/bristol-city-west-ham-united-6-113-1#id=4745931",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -605,8 +605,8 @@
    "home": "Birmingham",
    "away": "Portsmouth",
    "url": "https://www.365scores.com/football/match/championship-1/birmingham-portsmouth-1-111-1#id=4745932",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-1",
    "types": [
     "xg"
    ],
@@ -647,8 +647,8 @@
    "home": "Wycombe Wanderers",
    "away": "Leicester City",
    "url": "https://www.365scores.com/football/match/league-one-2/wycombe-wanderers-leicester-city-58-22-2#id=4746596",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -689,8 +689,8 @@
    "home": "Sheffield Wed",
    "away": "Huddersfield",
    "url": "https://www.365scores.com/football/match/league-one-2/sheffield-wed-huddersfield-25-41-2#id=4746598",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-1",
    "types": [
     "xg"
    ],
@@ -731,8 +731,8 @@
    "home": "Leyton Orient",
    "away": "Oxford United",
    "url": "https://www.365scores.com/football/match/league-one-2/leyton-orient-oxford-united-35-87-2#id=4746602",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -764,48 +764,6 @@
    }
   },
   {
-   "matchId": 1004746604,
-   "kickoff": "16:00",
-   "kickoff_utc": "2027-01-01T15:00:00Z",
-   "league": "League One",
-   "country": "ENG",
-   "leagueId": 108,
-   "home": "Blackpool",
-   "away": "Doncaster",
-   "url": "https://www.365scores.com/football/match/league-one-2/blackpool-doncaster-19-30-2#id=4746604",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.35 (casa 1.74 + ospite 1.61) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.35,
-     "exp_home": 1.74,
-     "exp_away": 1.61,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 21,
-     "scored": 14,
-     "conceded": 18,
-     "no00": 20
-    },
-    "away": {
-     "n": 21,
-     "scored": 17,
-     "conceded": 14,
-     "no00": 20
-    }
-   }
-  },
-  {
    "matchId": 1004746606,
    "kickoff": "16:00",
    "kickoff_utc": "2027-01-01T15:00:00Z",
@@ -815,8 +773,8 @@
    "home": "Barnsley",
    "away": "Notts County",
    "url": "https://www.365scores.com/football/match/league-one-2/barnsley-notts-county-17-71-2#id=4746606",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -857,8 +815,8 @@
    "home": "AFC Wimbledon",
    "away": "Peterborough",
    "url": "https://www.365scores.com/football/match/league-one-2/afc-wimbledon-peterborough-6054-54-2#id=4746607",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-3",
    "types": [
     "xg"
    ],
@@ -899,8 +857,8 @@
    "home": "Walsall",
    "away": "Cheltenham",
    "url": "https://www.365scores.com/football/match/league-two-3/walsall-cheltenham-32-46-3#id=4747149",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "xg"
    ],
@@ -932,48 +890,6 @@
    }
   },
   {
-   "matchId": 1004747150,
-   "kickoff": "16:00",
-   "kickoff_utc": "2027-01-01T15:00:00Z",
-   "league": "League Two",
-   "country": "ENG",
-   "leagueId": 109,
-   "home": "Swindon",
-   "away": "Crawley Town",
-   "url": "https://www.365scores.com/football/match/league-two-3/swindon-crawley-town-40-91-3#id=4747150",
-   "finished": false,
-   "score": null,
-   "types": [
-    "xg"
-   ],
-   "reasons": {
-    "xg": "xG atteso prematch 3.14 (casa 1.62 + ospite 1.52) ≥ 2.7"
-   },
-   "info": {
-    "xg": {
-     "total": 3.14,
-     "exp_home": 1.62,
-     "exp_away": 1.52,
-     "method": "casa/trasferta",
-     "season": "2026/2027"
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 22,
-     "scored": 10,
-     "conceded": 19,
-     "no00": 20
-    },
-    "away": {
-     "n": 21,
-     "scored": 14,
-     "conceded": 17,
-     "no00": 19
-    }
-   }
-  },
-  {
    "matchId": 1004747151,
    "kickoff": "16:00",
    "kickoff_utc": "2027-01-01T15:00:00Z",
@@ -983,8 +899,8 @@
    "home": "Rochdale",
    "away": "Chesterfield",
    "url": "https://www.365scores.com/football/match/league-two-3/rochdale-chesterfield-60-59-3#id=4747151",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-2",
    "types": [
     "xg"
    ],
@@ -1025,8 +941,8 @@
    "home": "Port Vale",
    "away": "Fleetwood Town",
    "url": "https://www.365scores.com/football/match/league-two-3/port-vale-fleetwood-town-51-126-3#id=4747152",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "xg"
    ],
@@ -1067,8 +983,8 @@
    "home": "Newport County",
    "away": "Barnet",
    "url": "https://www.365scores.com/football/match/league-two-3/newport-county-barnet-7196-69-3#id=4747154",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "2-0",
    "types": [
     "xg"
    ],
@@ -1109,8 +1025,8 @@
    "home": "Grimsby",
    "away": "Tranmere",
    "url": "https://www.365scores.com/football/match/league-two-3/grimsby-tranmere-62-33-3#id=4747155",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "3-2",
    "types": [
     "xg"
    ],
@@ -1151,8 +1067,8 @@
    "home": "Crewe",
    "away": "Oldham",
    "url": "https://www.365scores.com/football/match/league-two-3/crewe-oldham-48-39-3#id=4747157",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-2",
    "types": [
     "xg"
    ],
@@ -1193,8 +1109,8 @@
    "home": "Accrington",
    "away": "Shrewsbury",
    "url": "https://www.365scores.com/football/match/league-two-3/accrington-shrewsbury-68-65-3#id=4747159",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "1-0",
    "types": [
     "xg"
    ],
@@ -1226,6 +1142,48 @@
    }
   },
   {
+   "matchId": 1004746604,
+   "kickoff": "16:10",
+   "kickoff_utc": "2027-01-01T15:10:00Z",
+   "league": "League One",
+   "country": "ENG",
+   "leagueId": 108,
+   "home": "Blackpool",
+   "away": "Doncaster",
+   "url": "https://www.365scores.com/football/match/league-one-2/blackpool-doncaster-19-30-2#id=4746604",
+   "finished": true,
+   "score": "2-2",
+   "types": [
+    "xg"
+   ],
+   "reasons": {
+    "xg": "xG atteso prematch 3.35 (casa 1.74 + ospite 1.61) ≥ 2.7"
+   },
+   "info": {
+    "xg": {
+     "total": 3.35,
+     "exp_home": 1.74,
+     "exp_away": 1.61,
+     "method": "casa/trasferta",
+     "season": "2026/2027"
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 21,
+     "scored": 14,
+     "conceded": 18,
+     "no00": 20
+    },
+    "away": {
+     "n": 21,
+     "scored": 17,
+     "conceded": 14,
+     "no00": 20
+    }
+   }
+  },
+  {
    "matchId": 1004789387,
    "kickoff": "17:30",
    "kickoff_utc": "2027-01-01T16:30:00Z",
@@ -1235,8 +1193,8 @@
    "home": "Al Nassr FC Riyadh",
    "away": "Al Hilal Riyadh",
    "url": "https://www.365scores.com/football/match/saudi-league-649/al-nassr-fc-riyadh-al-hilal-riyadh-7549-5457-649#id=4789387",
-   "finished": false,
-   "score": null,
+   "finished": true,
+   "score": "0-1",
    "types": [
     "storico",
     "xg"
@@ -1289,7 +1247,7 @@
    "away": "Everton",
    "url": "https://www.365scores.com/football/match/premier-league-7/leeds-united-everton-36-107-7#id=4741916",
    "finished": false,
-   "score": null,
+   "score": "1-0",
    "types": [
     "xg"
    ],

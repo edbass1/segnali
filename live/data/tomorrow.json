@@ -1,23 +1,23 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-01 13:05",
+ "generated_at": "2027-01-01 21:15",
  "partial": false,
  "stats": {
-  "matches_day": 251,
-  "candidates": 181,
-  "evaluated": 181,
-  "qualified": 63,
+  "matches_day": 252,
+  "candidates": 179,
+  "evaluated": 179,
+  "qualified": 62,
   "errors": 0,
   "not_evaluated_budget": 0,
   "by_type": {
-   "storico": 23,
+   "storico": 22,
    "xg": 37,
    "segna": 3,
    "subisce": 7,
    "mai00": 1
   },
   "requests": 0,
-  "seconds": 12
+  "seconds": 13
  },
  "skipped_leagues": {},
  "rules": {
@@ -949,54 +949,6 @@
    }
   },
   {
-   "matchId": 1004765344,
-   "kickoff": "16:00",
-   "kickoff_utc": "2027-01-02T15:00:00Z",
-   "league": "National League",
-   "country": "ENG",
-   "leagueId": 117,
-   "home": "Forest Green",
-   "away": "Barrow",
-   "url": "https://www.365scores.com/football/match/national-league-4/forest-green-barrow-83-101-4#id=4765344",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 01/10/2025 @ Boston United); Ospite: 2 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 57,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "01/10/2025",
-      "opp": "Boston United",
-      "home": false
-     },
-     "other_zz": 2,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 23,
-     "scored": 19,
-     "conceded": 18,
-     "no00": 23
-    },
-    "away": {
-     "n": 23,
-     "scored": 20,
-     "conceded": 16,
-     "no00": 23
-    }
-   }
-  },
-  {
    "matchId": 1004765345,
    "kickoff": "16:00",
    "kickoff_utc": "2027-01-02T15:00:00Z",
@@ -1274,54 +1226,6 @@
    }
   },
   {
-   "matchId": 1004766136,
-   "kickoff": "16:00",
-   "kickoff_utc": "2027-01-02T15:00:00Z",
-   "league": "National League N/S - Regular Season",
-   "country": "ENG",
-   "leagueId": 8944,
-   "home": "Dover Athletic",
-   "away": "Maidstone United",
-   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-maidstone-united-7210-7213-7852#id=4766136",
-   "finished": false,
-   "score": null,
-   "types": [
-    "storico"
-   ],
-   "reasons": {
-    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 3 0-0 nelle ultime 50 di campionato"
-   },
-   "info": {
-    "storico": {
-     "strong": "home",
-     "streak": 57,
-     "complete": true,
-     "capped": false,
-     "last00": {
-      "date": "27/09/2025",
-      "opp": "Hornchurch",
-      "home": false
-     },
-     "other_zz": 3,
-     "other_n": 50
-    }
-   },
-   "cur": {
-    "home": {
-     "n": 21,
-     "scored": 16,
-     "conceded": 15,
-     "no00": 21
-    },
-    "away": {
-     "n": 24,
-     "scored": 21,
-     "conceded": 19,
-     "no00": 23
-    }
-   }
-  },
-  {
    "matchId": 1004766138,
    "kickoff": "16:00",
    "kickoff_utc": "2027-01-02T15:00:00Z",
@@ -1366,6 +1270,54 @@
      "scored": 21,
      "conceded": 17,
      "no00": 22
+    }
+   }
+  },
+  {
+   "matchId": 1004766136,
+   "kickoff": "16:00",
+   "kickoff_utc": "2027-01-02T15:00:00Z",
+   "league": "National League N/S - Regular Season",
+   "country": "ENG",
+   "leagueId": 8944,
+   "home": "Dover Athletic",
+   "away": "Maidstone United",
+   "url": "https://www.365scores.com/football/match/national-league-n-s-7852/dover-athletic-maidstone-united-7210-7213-7852#id=4766136",
+   "finished": false,
+   "score": null,
+   "types": [
+    "storico"
+   ],
+   "reasons": {
+    "storico": "Casa: 57 partite di campionato consecutive senza 0-0 (ultimo 0-0: 27/09/2025 @ Hornchurch); Ospite: 3 0-0 nelle ultime 50 di campionato"
+   },
+   "info": {
+    "storico": {
+     "strong": "home",
+     "streak": 57,
+     "complete": true,
+     "capped": false,
+     "last00": {
+      "date": "27/09/2025",
+      "opp": "Hornchurch",
+      "home": false
+     },
+     "other_zz": 3,
+     "other_n": 50
+    }
+   },
+   "cur": {
+    "home": {
+     "n": 21,
+     "scored": 16,
+     "conceded": 15,
+     "no00": 21
+    },
+    "away": {
+     "n": 24,
+     "scored": 21,
+     "conceded": 19,
+     "no00": 23
     }
    }
   },
