@@ -1,9 +1,9 @@
 {
  "date": "2027-01-02",
- "generated_at": "2027-01-01 04:55",
+ "generated_at": "2027-01-01 13:05",
  "partial": false,
  "stats": {
-  "matches_day": 249,
+  "matches_day": 251,
   "candidates": 181,
   "evaluated": 181,
   "qualified": 63,
@@ -17,7 +17,7 @@
    "mai00": 1
   },
   "requests": 0,
-  "seconds": 13
+  "seconds": 12
  },
  "skipped_leagues": {},
  "rules": {
