@@ -12654,5 +12654,69 @@
   },
   "telegram": true,
   "resolved": "2026-12-27 00:41"
+ },
+ {
+  "id": "1004746598-xg",
+  "type": "xg",
+  "time": "2027-01-01 17:14",
+  "ts": 1798820090,
+  "league": "League One",
+  "country": "ENG",
+  "leagueId": 108,
+  "home": "Sheffield Wed",
+  "away": "Huddersfield",
+  "matchId": 1004746598,
+  "reason": "xG atteso prematch 3.14 (casa 1.34 + ospite 1.80) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    64,
+    36
+   ],
+   "shots": [
+    8,
+    9
+   ],
+   "sot": [
+    0,
+    1
+   ],
+   "big": [
+    0,
+    2
+   ],
+   "box": null,
+   "corners": [
+    2,
+    5
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/league-one-2/sheffield-wed-huddersfield-25-41-2#id=4746598",
+  "over05": null,
+  "over05_note": "quota non offerta",
+  "details": {
+   "total": 3.137,
+   "exp_home": 1.339,
+   "exp_away": 1.798,
+   "h_for": 1.67,
+   "h_ag": 1.549,
+   "a_for": 2.048,
+   "a_ag": 1.007,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
