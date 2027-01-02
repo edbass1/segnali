@@ -12917,5 +12917,155 @@
   },
   "telegram": true,
   "resolved": "2027-01-02 18:08"
+ },
+ {
+  "id": "1004735172-storico",
+  "type": "storico",
+  "time": "2027-01-02 18:17",
+  "ts": 1798910249,
+  "league": "Ligue 1",
+  "country": "FRA",
+  "leagueId": 53,
+  "home": "Brest",
+  "away": "Olympique de Marseille",
+  "matchId": 1004735172,
+  "reason": "Ospite: almeno 82 partite di campionato consecutive senza 0-0 (dati disponibili finiti, nessuno 0-0 trovato); Casa: 2 0-0 nelle ultime 50 di campionato",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.37,
+    0.84
+   ],
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    6,
+    6
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    0,
+    2
+   ],
+   "box": null,
+   "corners": [
+    3,
+    0
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/ligue-1-35/brest-olympique-de-marseille-534-469-35#id=4735172",
+  "over05": 1.33,
+  "over05_note": null,
+  "details": {
+   "home": {
+    "streak": 37,
+    "complete": true,
+    "capped": false,
+    "last00": {
+     "date": "02/11/2025",
+     "opp": "Lyon",
+     "home": true
+    },
+    "n": 50,
+    "zz": 2,
+    "avail": 82
+   },
+   "away": {
+    "streak": 82,
+    "complete": false,
+    "capped": false,
+    "last00": null,
+    "n": 50,
+    "zz": 0,
+    "avail": 82
+   },
+   "strong": "away"
+  },
+  "streak": 82,
+  "streak_complete": false,
+  "telegram": true
+ },
+ {
+  "id": "1004735172-xg",
+  "type": "xg",
+  "time": "2027-01-02 18:17",
+  "ts": 1798910249,
+  "league": "Ligue 1",
+  "country": "FRA",
+  "leagueId": 53,
+  "home": "Brest",
+  "away": "Olympique de Marseille",
+  "matchId": 1004735172,
+  "reason": "xG atteso prematch 3.37 (casa 1.90 + ospite 1.48) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    0.37,
+    0.84
+   ],
+   "poss": [
+    38,
+    62
+   ],
+   "shots": [
+    6,
+    6
+   ],
+   "sot": [
+    1,
+    1
+   ],
+   "big": [
+    0,
+    2
+   ],
+   "box": null,
+   "corners": [
+    3,
+    0
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/ligue-1-35/brest-olympique-de-marseille-534-469-35#id=4735172",
+  "over05": 1.33,
+  "over05_note": null,
+  "details": {
+   "total": 3.374,
+   "exp_home": 1.896,
+   "exp_away": 1.479,
+   "h_for": 2.214,
+   "h_ag": 1.17,
+   "a_for": 1.787,
+   "a_ag": 1.577,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]

@@ -1,5 +1,5 @@
 {
- "last_scan": "2027-01-02 18:13",
+ "last_scan": "2027-01-02 18:17",
  "rules": {
   "window": "60-70'",
   "hist_n": 50,
@@ -29,6 +29,10 @@
   "1004783001": {},
   "1004750738": {
    "xg": "2027-01-02 17:34"
+  },
+  "1004735172": {
+   "storico": "2027-01-02 18:17",
+   "xg": "2027-01-02 18:17"
   }
  },
  "checked": {
@@ -119,22 +123,33 @@
     "subisce": false,
     "mai00": false
    }
+  },
+  "1004735172": {
+   "t": 1798910249,
+   "r": "valutata",
+   "res": {
+    "storico": true,
+    "xg": true,
+    "segna": false,
+    "subisce": false,
+    "mai00": false
+   }
   }
  },
- "live_count": 25,
- "candidates_last": 0,
+ "live_count": 24,
+ "candidates_last": 1,
  "requests_last": 0,
- "last_write": "2027-01-02 18:13",
- "last_write_ts": 1798910008,
+ "last_write": "2027-01-02 18:17",
+ "last_write_ts": 1798910249,
  "telegram": {
-  "last_try": "2027-01-02 18:08",
+  "last_try": "2027-01-02 18:17",
   "ok": true,
   "error": ""
  },
  "odds_api": {
-  "remaining": "499",
-  "used": "1",
+  "remaining": "498",
+  "used": "2",
   "last_cost": "1",
-  "time": "2027-01-02 17:34"
+  "time": "2027-01-02 18:17"
  }
 }
