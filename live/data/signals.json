@@ -12849,5 +12849,72 @@
   },
   "telegram": true,
   "resolved": "2027-01-01 22:49"
+ },
+ {
+  "id": "1004750738-xg",
+  "type": "xg",
+  "time": "2027-01-02 17:34",
+  "ts": 1798907668,
+  "league": "LaLiga",
+  "country": "ESP",
+  "leagueId": 87,
+  "home": "Levante",
+  "away": "Valencia",
+  "matchId": 1004750738,
+  "reason": "xG atteso prematch 2.85 (casa 1.44 + ospite 1.41) ≥ 2.7",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": [
+    1.39,
+    0.52
+   ],
+   "poss": [
+    50,
+    50
+   ],
+   "shots": [
+    7,
+    6
+   ],
+   "sot": [
+    2,
+    2
+   ],
+   "big": [
+    1,
+    2
+   ],
+   "box": null,
+   "corners": [
+    2,
+    1
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/laliga-11/levante-valencia-150-139-11#id=4750738",
+  "over05": 1.6,
+  "over05_note": null,
+  "details": {
+   "total": 2.846,
+   "exp_home": 1.436,
+   "exp_away": 1.41,
+   "h_for": 1.816,
+   "h_ag": 1.726,
+   "a_for": 1.094,
+   "a_ag": 1.055,
+   "method": "casa/trasferta",
+   "season": "2026/2027"
+  },
+  "telegram": true
  }
 ]
