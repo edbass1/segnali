@@ -12899,8 +12899,8 @@
     0
    ]
   },
-  "status": "pending",
-  "final": null,
+  "status": "lost",
+  "final": "0-0",
   "url": "https://www.365scores.com/football/match/laliga-11/levante-valencia-150-139-11#id=4750738",
   "over05": 1.6,
   "over05_note": null,
@@ -12915,6 +12915,7 @@
    "method": "casa/trasferta",
    "season": "2026/2027"
   },
-  "telegram": true
+  "telegram": true,
+  "resolved": "2027-01-02 18:08"
  }
 ]
