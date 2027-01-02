@@ -13067,5 +13067,71 @@
    "season": "2026/2027"
   },
   "telegram": true
+ },
+ {
+  "id": "1004932960-subisce",
+  "type": "subisce",
+  "time": "2027-01-02 18:19",
+  "ts": 1798910369,
+  "league": "Botola Pro",
+  "country": "MAR",
+  "leagueId": 530,
+  "home": "Hassania Agadir",
+  "away": "Amal Tiznit",
+  "matchId": 1004932960,
+  "reason": "Casa ha subito almeno 1 gol in 12/12 partite di campionato 2026/27 (Ospite: 8/10) [solo campionato in corso, min. 9 partite per squadra]",
+  "minute": 60,
+  "score_at_signal": "0 - 0",
+  "stats": {
+   "minute": 60,
+   "phase": "60'",
+   "finished": false,
+   "score": "0 - 0",
+   "xg": null,
+   "poss": [
+    51,
+    49
+   ],
+   "shots": [
+    8,
+    5
+   ],
+   "sot": [
+    2,
+    0
+   ],
+   "big": null,
+   "box": null,
+   "corners": [
+    2,
+    0
+   ],
+   "red": [
+    0,
+    0
+   ]
+  },
+  "status": "pending",
+  "final": null,
+  "url": "https://www.365scores.com/football/match/botola-pro-557/hassania-agadir-amal-tiznit-8323-30489-557#id=4932960",
+  "over05": null,
+  "over05_note": "campionato non coperto",
+  "details": {
+   "season": "2026/27",
+   "strong": "home",
+   "home": {
+    "n": 12,
+    "scored": 9,
+    "conceded": 12,
+    "no00": 12
+   },
+   "away": {
+    "n": 10,
+    "scored": 8,
+    "conceded": 8,
+    "no00": 10
+   }
+  },
+  "telegram": true
  }
 ]
